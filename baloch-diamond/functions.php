@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Theme version constant
-define( 'BD_VERSION', '1.6.2' );
+define( 'BD_VERSION', '1.7.2' );
 
 /**
  * ============================================
@@ -608,21 +608,35 @@ function bd_enqueue_scripts() {
     $bd_style_ver  = file_exists( $bd_style_path ) ? BD_VERSION . '.' . filemtime( $bd_style_path ) : BD_VERSION;
     wp_enqueue_style( 'bd-style', get_stylesheet_uri(), array(), $bd_style_ver );
 
+    // Divider animations (only when at least one location is enabled).
+    if ( function_exists( 'bd_any_divider_enabled' ) && bd_any_divider_enabled() ) {
+        $bd_div_path = get_template_directory() . '/assets/css/dividers.css';
+        $bd_div_ver  = file_exists( $bd_div_path ) ? BD_VERSION . '.' . filemtime( $bd_div_path ) : BD_VERSION;
+        wp_enqueue_style( 'bd-dividers', get_template_directory_uri() . '/assets/css/dividers.css', array( 'bd-style' ), $bd_div_ver );
+    }
+
     // Main JavaScript
+    $bd_main_path = get_template_directory() . '/assets/js/main.js';
+    $bd_main_ver  = file_exists( $bd_main_path ) ? BD_VERSION . '.' . filemtime( $bd_main_path ) : BD_VERSION;
     wp_enqueue_script(
         'bd-main',
         get_template_directory_uri() . '/assets/js/main.js',
         array(),
-        BD_VERSION,
+        $bd_main_ver,
         true
     );
 
     // Pass PHP data to JavaScript
+    $bd_badge = function_exists( 'bd_get_discount_badge_settings' ) ? bd_get_discount_badge_settings() : array(
+        'style' => 'bookmark', 'position' => 'top-right', 'size' => 52,
+        'color' => '#e11d48', 'text' => '#ffffff', 'accent' => '#fde68a',
+    );
     wp_localize_script( 'bd-main', 'bdData', array(
         'ajaxUrl'   => admin_url( 'admin-ajax.php' ),
         'nonce'     => wp_create_nonce( 'bd_nonce' ),
         'homeUrl'   => home_url( '/' ),
         'themeUrl'  => get_template_directory_uri(),
+        'discountBadge' => $bd_badge,
         'i18n'      => array(
             'searchPlaceholder' => esc_html__( 'Search posts, projects, docs...', 'baloch-diamond' ),
             'noResults'         => esc_html__( 'No results found for', 'baloch-diamond' ),
@@ -679,6 +693,13 @@ add_action( 'widgets_init', 'bd_widgets_init' );
 
 /**
  * ============================================
+ * DIVIDERS / ANIMATED SEPARATORS
+ * ============================================
+ */
+require_once get_template_directory() . '/inc/dividers.php';
+
+/**
+ * ============================================
  * CUSTOMIZER
  * ============================================
  */
@@ -690,6 +711,13 @@ require_once get_template_directory() . '/inc/customizer.php';
  * ============================================
  */
 require_once get_template_directory() . '/inc/template-functions.php';
+
+/**
+ * ============================================
+ * CARD ANIMATIONS
+ * ============================================
+ */
+require_once get_template_directory() . '/inc/card-animations.php';
 
 /**
  * ============================================
@@ -882,6 +910,42 @@ function bd_dynamic_css() {
         $overlay_rgb = array( 0, 0, 0 );
     }
     $overlay_alpha = max( 0, min( 100, absint( get_theme_mod( 'bd_slider_overlay_opacity', 80 ) ) ) ) / 100;
+
+    // Background pattern
+    $bd_pattern_style      = get_theme_mod( 'bd_bg_pattern_style', 'balochi' );
+    $bd_pattern_color_mode = get_theme_mod( 'bd_bg_pattern_color_mode', 'theme' );
+    if ( ! in_array( $bd_pattern_color_mode, array( 'theme', 'custom' ), true ) ) {
+        $bd_pattern_color_mode = 'theme';
+    }
+    $bd_pattern_color1_raw = sanitize_hex_color( get_theme_mod( 'bd_bg_pattern_color1', '' ) );
+    $bd_pattern_color2_raw = sanitize_hex_color( get_theme_mod( 'bd_bg_pattern_color2', '' ) );
+    if ( $bd_pattern_color_mode === 'custom' ) {
+        $bd_pattern_color1 = $bd_pattern_color1_raw ?: $primary;
+        $bd_pattern_color2 = $bd_pattern_color2_raw ?: $secondary;
+    } else {
+        $bd_pattern_color1 = $primary;
+        $bd_pattern_color2 = $secondary;
+    }
+    $bd_pattern_opacity = absint( get_theme_mod( 'bd_bg_pattern_opacity', 15 ) );
+    $bd_pattern_size    = absint( get_theme_mod( 'bd_bg_pattern_size', 60 ) );
+    $bd_pattern_speed   = floatval( get_theme_mod( 'bd_bg_pattern_animation_speed', 12 ) );
+    if ( $bd_pattern_speed < 1 ) $bd_pattern_speed = 1;
+    if ( $bd_pattern_speed > 60 ) $bd_pattern_speed = 60;
+    $bd_pattern_anim_type = get_theme_mod( 'bd_bg_pattern_animation_type', 'stitchPulse' );
+    $bd_allowed_anim_types = array( 'stitchPulse', 'stitchPan', 'stitchDrift', 'stitchBreathe', 'stitchFloat' );
+    if ( ! in_array( $bd_pattern_anim_type, $bd_allowed_anim_types, true ) ) $bd_pattern_anim_type = 'stitchPulse';
+    $bd_pattern_apply   = get_theme_mod( 'bd_bg_pattern_apply', 'all_sections' );
+    if ( ! in_array( $bd_pattern_apply, array( 'sections', 'all_sections', 'page' ), true ) ) $bd_pattern_apply = 'all_sections';
+    $bd_pattern = function_exists( 'bd_get_bg_pattern_css' )
+        ? bd_get_bg_pattern_css( $bd_pattern_style, $bd_pattern_color1, $bd_pattern_color2, $bd_pattern_opacity, $bd_pattern_size )
+        : array( 'image' => 'none', 'size' => '60px 60px' );
+    $bd_pattern_selector = '.balochi-pattern::before, body.balochi-pattern-animated .bd-zone--sidebar::before';
+    if ( $bd_pattern_apply === 'all_sections' ) {
+        // Target the actual section element inside front-page wrappers (sits above section background) + balochi-pattern elsewhere.
+        $bd_pattern_selector = '.bd-fp-section > *::before, .section::before, .balochi-pattern::before, body.balochi-pattern-animated .bd-zone--sidebar::before';
+    } elseif ( $bd_pattern_apply === 'page' ) {
+        $bd_pattern_selector = 'body::before, .balochi-pattern::before, body.balochi-pattern-animated .bd-zone--sidebar::before';
+    }
     ?>
     <style id="bd-dynamic-css">
         :root {
@@ -983,6 +1047,97 @@ function bd_dynamic_css() {
         .site-header { background: linear-gradient(<?php echo esc_attr( $header_grad_direction ); ?>, <?php echo esc_attr( $header_grad_1 ); ?>, <?php echo esc_attr( $header_grad_2 ); ?>); }
         .site-header .header-icon, .site-header .site-name { color: white; -webkit-text-fill-color: white; }
         <?php endif; ?>
+
+        /* Background pattern (customizable) */
+        .balochi-pattern { isolation: isolate; }
+        .section { isolation: isolate; }
+        .bd-zone--sidebar { position: relative; isolation: isolate; }
+        <?php echo $bd_pattern_selector; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> {
+            background-image: <?php echo $bd_pattern['image']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> !important;
+            background-size: <?php echo esc_attr( $bd_pattern['size'] ); ?> !important;
+            z-index: -1 !important;
+        }
+        <?php if ( $bd_pattern_apply === 'all_sections' ) : ?>
+        .section { position: relative; overflow: hidden; isolation: isolate; }
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+        .bd-fp-section { position: relative; }
+        .bd-fp-section > * { position: relative; isolation: isolate; }
+        .bd-fp-section > *::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+        /* Hide hardcoded newsletter pattern when theme pattern system manages backgrounds */
+        .newsletter-pattern { display: none !important; }
+        <?php elseif ( $bd_pattern_apply === 'page' ) : ?>
+        body { position: relative; isolation: isolate; }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+        <?php endif; ?>
+        <?php if ( $bd_pattern_style === 'none' ) : ?>
+        <?php echo $bd_pattern_selector; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> { display: none !important; }
+        <?php endif; ?>
+        .balochi-pattern-animated::before,
+        body.balochi-pattern-animated .balochi-pattern::before,
+        body.balochi-pattern-animated .bd-zone--sidebar::before<?php echo ( $bd_pattern_apply === 'all_sections' ) ? ', body.balochi-pattern-animated .bd-fp-section > *::before, body.balochi-pattern-animated .section::before' : ''; ?><?php echo ( $bd_pattern_apply === 'page' ) ? ', body.balochi-pattern-animated::before' : ''; ?> {
+            animation: <?php echo esc_attr( $bd_pattern_anim_type ); ?> <?php echo esc_attr( $bd_pattern_speed ); ?>s <?php echo ( $bd_pattern_anim_type === 'stitchBreathe' || $bd_pattern_anim_type === 'stitchFloat' ) ? 'ease-in-out' : 'linear'; ?> infinite !important;
+        }
+
+        <?php
+        // Per-section background pattern overrides (front page sections).
+        if ( function_exists( 'bd_get_bg_pattern_section_keys' ) && function_exists( 'bd_get_bg_pattern_section_settings' ) ) :
+            foreach ( array_keys( bd_get_bg_pattern_section_keys() ) as $bd_sec_key ) :
+                $bd_sec_pattern = bd_get_bg_pattern_section_settings( $bd_sec_key );
+                if ( ! $bd_sec_pattern ) { continue; }
+                $bd_sel = '.bd-fp-section--' . sanitize_key( $bd_sec_key );
+        ?>
+        <?php echo $bd_sel; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> > * {
+            position: relative;
+            isolation: isolate;
+        }
+        <?php echo $bd_sel; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> > *::before {
+            content: '' !important;
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            pointer-events: none;
+            z-index: -1 !important;
+            background-image: <?php echo $bd_sec_pattern['image']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> !important;
+            background-size: <?php echo esc_attr( $bd_sec_pattern['size'] ); ?> !important;
+        }
+        <?php if ( $bd_sec_pattern['style'] === 'none' ) : ?>
+        <?php echo $bd_sel; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> > *::before {
+            display: none !important;
+            background-image: none !important;
+        }
+        <?php endif; ?>
+        /* Hide hardcoded newsletter pattern if this section is newsletter */
+        <?php echo $bd_sel; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> .newsletter-pattern { display: none !important; }
+        <?php if ( $bd_sec_pattern['animated'] ) : ?>
+        <?php echo $bd_sel; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> > *::before {
+            animation: <?php echo esc_attr( $bd_sec_pattern['anim_type'] ); ?> <?php echo esc_attr( $bd_sec_pattern['speed'] ); ?>s <?php echo ( $bd_sec_pattern['anim_type'] === 'stitchBreathe' || $bd_sec_pattern['anim_type'] === 'stitchFloat' ) ? 'ease-in-out' : 'linear'; ?> infinite !important;
+        }
+        <?php else : ?>
+        <?php echo $bd_sel; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?> > *::before {
+            animation: none !important;
+        }
+        <?php endif; ?>
+        <?php
+            endforeach;
+        endif;
+        ?>
     </style>
     <?php
 }

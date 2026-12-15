@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Indonesian (id_ID)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Indonesian\nLanguage: id_ID\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Indonesian\nLanguage: id_ID\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "Tersesat di Gurun"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "Halaman yang Anda cari telah mengembara ke gurun Balochi yang luas. Biarkan kami memandu Anda kembali ke rumah."
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "Kembali ke Rumah"
+
+#: archive.php:20
+msgid "Category"
+msgstr "Kategori"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "Menandai"
+
+#: archive.php:53
+msgid "Author"
+msgstr "Penulis"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "Arsip Tahunan"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "Arsip Bulanan"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "Arsip Harian"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "Arsip"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "Komentar ditutup."
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "Tinggalkan Komentar"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "Jadilah yang Pertama Berkomentar"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← Batalkan Balasan"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "Nama Anda *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "Surel Anda *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "Situs web (opsional)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "Tulis komentar Anda..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "Masuk sebagai %s."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "Keluar?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "Posting Komentar"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "Tema WordPress premium yang terinspirasi oleh keindahan seni menjahit Balochi yang abadi. Dimana tradisi bertemu dengan keunggulan desain web modern."
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {tahun} Baloch Diamond. Dibuat dengan cinta dan warisan."
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "Didukung oleh WordPress & Tema Baloch Diamond."
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "Tautan Cepat"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "Kategori"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "Terhubung Dengan Kami"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "Sumber daya"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "Kontak"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "Rumah"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "Dibuat dengan 💎 oleh Baloch Diamond. Semua hak dilindungi undang-undang."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "Beralih tema"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "Bagian sidebar kiri"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "Bagian sidebar kanan"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "Menu Utama"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "Menu Catatan Kaki"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "Rumah"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "blog"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "Berlian Baloch:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "Untuk pengalaman terbaik, atur halaman Depan statis dan halaman Postingan (misalnya \"Blog\") sehingga tombol \"Lihat Semua Postingan\" memiliki tujuan."
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "Buka Pengaturan → Membaca"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "Singkirkan"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "Komentar Anda terlalu pendek. Harap tulis setidaknya %d karakter."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "Komentar Ditolak"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "Komentar Anda terlalu panjang. Harap simpan di bawah %d karakter."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "Komentar yang mengandung link tidak diperbolehkan di situs ini."
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "Komentar Anda mengandung kata-kata yang tidak diperbolehkan di situs ini."
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "Gradien Berlian"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "Perbatasan Bordir"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "Spanduk CTA Berlian"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "Spanduk ajakan bertindak dengan judul dan tombol gradien, dalam gaya Baloch Diamond."
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "Dimana Tradisi Bertemu Desain Modern"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "Temukan keahlian autentik yang terjalin dalam setiap detailnya."
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "Jelajahi Sekarang"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "Cari postingan, proyek, dokumen..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "Tidak ada hasil yang ditemukan untuk"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "Navigasi"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "Lihat Arsip Lengkap"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "Kolom Catatan Kaki 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "Widget di kolom footer 1"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "Kolom Catatan Kaki 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "Widget di kolom footer 2"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "Kolom Catatan Kaki 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "Widget di kolom footer 3"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "Silakan masukkan alamat email yang valid."
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "Anda sudah berlangganan!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "Daftar langganan penuh. Silakan hubungi pemilik situs."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "Terima kasih telah berlangganan!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "Baca Lebih Lanjut"
+
+#: header.php:74
+msgid "Search"
+msgstr "Cari"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "Navigasi Utama"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "Akun"
+
+#: header.php:144
+msgid "Cart"
+msgstr "Gerobak"
+
+#: header.php:156
+msgid "Menu"
+msgstr "Tidak bisa"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "Tutup menunya"
+
+#: header.php:205
+msgid "Close search"
+msgstr "Tutup pencarian"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "blog"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "Pembaruan Terbaru"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "Terus ikuti perkembangan artikel, tutorial, dan wawasan industri terbaru kami."
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "Lebih baru"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "Lebih tua"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "Tidak Ada Postingan yang Ditemukan"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "Tampaknya kami tidak dapat menemukan apa yang Anda cari. Mungkin pencarian bisa membantu."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "Tidak ada"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "Batas Pulsa Cahaya"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "Batas Gradien Berputar"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "Sapu Berkilau"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "Mengapung / Melayang"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "Penarikan Perbatasan (Loop Otomatis)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "Perbatasan Neon Dash"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "Batuan / Miring 3D"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "Cincin Pulsa"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "Aksen Sudut"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "Aliran Perbatasan Gradien"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "Bintang Jatuh (Jejak)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "Ketuk Riak"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "Tekan & Letuskan"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "Balik Intip"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "Ledakan Cahaya"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "Menggoyang"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "Putar Pop"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "Kilatan Perbatasan"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "Bangkit"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "Miringkan Tekan"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "Percikan Meledak"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "Kartu Pos (Blog / Arsip)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "Kartu Pos Terkait"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "Portofolio / Kartu Proyek"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "Kartu Topik / Kategori"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "Kartu Tim"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "Toko / Kartu Produk"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "Forum / Kartu Topik"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "Kartu Sumber Daya / Dokumen"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "Kartu Anggota"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "Kartu Arsip"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 Animasi Kartu (Berlian Baloch)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— Gunakan Bagian/Pengaturan Global —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "Animasi"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "Sentuh / Klik Reaksi"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "Kecepatan Animasi (ms)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "Durasi animasi dalam milidetik (mis. 1200). 0 = gunakan kecepatan animasi bagian/global."
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "Kecepatan Reaksi (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "Durasi reaksi sentuh/klik dalam milidetik (misalnya 800). 0 = gunakan bagian/kecepatan reaksi global."
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "Modus Warna"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— Gunakan Pengaturan Global —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "Palet Tema (Dasar/Sekunder)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "Warna Khusus"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "Gaya Warna"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "Gradien (2 Warna)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "Warna Tunggal"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "Warna 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "Warna 2 (Gradien)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "Pengaturan ini berlaku pada kartu postingan ini di mana pun ia muncul."
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 Pengaturan Berlian Baloch"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 Warna & Preset"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "Prasetel Warna"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "Default (Langit + Oranye)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "Lautan (Biru + Cyan)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "Gurun (Oranye + Merah)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "Hutan (Hijau)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "Kerajaan (Ungu + Merah Muda)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 Warna Khusus (Atur Di Bawah)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "Warna Primer"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "Digunakan untuk tombol, tautan, dan aksen."
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "Warna Sekunder"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "Digunakan untuk status hover dan sorotan."
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "Warna Bayangan Teks Slider"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "Pilih warna bayangan khusus untuk judul penggeser pahlawan utama."
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "Aktifkan Dekorasi Bordir Balochi"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "Hiasi setiap garis gradien, bilah, dan tombol di seluruh situs (tombol, pembagi, lencana, pengalih mode gelap, penomoran halaman, dll.) dengan pola jahitan sulaman Baloch tradisional."
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "Warna Benang Bordir 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "Warna jahitan/benang primer (digunakan untuk garis jahitan putus-putus)."
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "Warna Benang Bordir 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "Warna jahitan sekunder (digunakan untuk motif wajik kecil)."
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 Tipografi & Font"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "Font Utama (Teks Isi)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "Unggah Khusus (lihat di bawah)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "Unggah Font Utama Khusus"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "Unggah file .woff2 untuk teks isi. Pilih \"Unggah Khusus\" di atas untuk digunakan."
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "Font Judul"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "Unggah Font Judul Khusus"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "Unggah file .woff2 untuk judul. Pilih \"Unggah Khusus\" di atas untuk digunakan."
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "Font RTL (Persia / Arab / Balochi)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "Pilih jenis font untuk skrip Persia, Balochi, Arab, dan skrip Kanan-ke-Kiri (RTL) lainnya."
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "Unggah Font RTL Khusus"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "Unggah file font khusus Anda (disarankan: .woff2). Hanya berfungsi jika \"Unggah Khusus\" dipilih di atas."
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 Fitur Inti Tingkat Lanjut"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "Aktifkan Pola Menjahit Animasi"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "Centang untuk mengaktifkan animasi gulir latar belakang jahitan yang lambat dan elegan."
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "Gaya Pola Latar Belakang"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "Pilih pola motif geometris yang digunakan di latar belakang bagian (area pola .balochi seperti Portofolio/Tim, dan opsional semua bagian/halaman)."
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "Mode Warna Pola"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "Palet Tema menggunakan warna primer/sekunder tema Anda. Beralih ke Kustom untuk memilih warna pola secara manual."
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "Warna Pola 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "Digunakan ketika Mode Warna Pola adalah Kustom."
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "Warna Pola 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "Opasitas Pola (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = tidak terlihat, 100 = terlihat sepenuhnya. Default 15% (halus, sama seperti aslinya)."
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "Ukuran Pola (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "Mengontrol skala/jarak pola (10–300 piksel)."
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "Kecepatan Animasi Pola (detik)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "Lebih rendah = lebih cepat. Digunakan ketika Pola Menjahit Animasi diaktifkan."
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "Terapkan Pola Ke"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "Tempat munculnya pola yang dipilih."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "Hanya Bagian Pola (Portofolio/Tim/default)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "Semua Bagian Beranda"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "Latar Belakang Seluruh Halaman"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "Aktifkan Pemuatan Skeleton Shimmer"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "Simulasikan transisi blok konten yang sangat optimal pada jaringan lambat."
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 Pengaturan Tajuk"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "Tampilan Pusat Header"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "Hanya Ikon Situs"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "Ikon + Judul Situs"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "Ikon + Judul + Deskripsi"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "Hanya Judul (Tanpa Ikon)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "Judul + Deskripsi (Tanpa Ikon)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "Jenis Latar Belakang Tajuk"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "Default (Latar Belakang Tema)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "Warna Padat"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "Gradien"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "Gambar Kustom"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "Gambar Latar Belakang Tajuk"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "Digunakan ketika \"Gambar Khusus\" dipilih di atas."
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "Warna Hamparan Gambar Header"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "Warna semi-transparan ditempatkan di atas gambar header agar logo/menu tetap dapat dibaca."
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "Warna Latar Belakang Tajuk"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "Digunakan bila \"Warna Solid\" dipilih."
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "Warna Gradien 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "Digunakan ketika \"Gradien\" dipilih."
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "Warna Gradien 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "Arah Gradien"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "Atas ke Bawah"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "Kiri ke Kanan"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "Diagonal (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "Bawah ke Atas"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "Kanan ke Kiri"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "Diagonal (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ Penggeser Pahlawan"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "Tinggi Penggeser"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "Pilih ketinggian preset untuk penggeser pahlawan (responsif dan mudah digunakan)."
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "Kecil — 120 piksel"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "Sangat Kecil — 180 piksel"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "Tetap Kecil — 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "Ringkas — 300 piksel"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "Sempit — 360 piksel"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "Ramping — 20% layar"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "Pendek — 25% layar"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "Mini — 30% layar"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "Kecil — 35% layar"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "Sedang-Kecil — 40% layar"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "Sedang — 50% layar"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "Default — 55% layar"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "Besar — 65% layar"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "Ekstra Besar — 75% layar"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "Layar Penuh — 100% layar"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "Memperbaiki — 400 piksel"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "Memperbaiki — 500 piksel"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "Memperbaiki — 600 piksel"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "Memperbaiki — 700 piksel"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 Efek Transisi Geser"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "Pilih bagaimana slide berubah. Anda dapat melihat pratinjau efek yang dipilih di Penyesuai."
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "Memudar (klasik)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "Geser Horisontal"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "Geser Vertikal"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "Perbesar"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "Pembalikan Buku / Halaman"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "Kubus 3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "Kartu-kartu"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "Aliran penutup"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "Paralaks"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "Ken Terbakar + Pudar"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ Kecepatan Transisi (ms)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "Seberapa cepat animasi transisi slide berjalan. Lebih rendah = lebih cepat."
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ Putar Slide Otomatis"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ Penundaan Putar Otomatis (md)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "Berapa lama setiap slide bertahan sebelum beralih (saat Putar Otomatis aktif)."
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 Warna Hamparan Teks"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "Warna gradien di belakang judul/kutipan slide. Standarnya berwarna hitam; coba warna merek Anda untuk tampilan berwarna."
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ Kekuatan Hamparan Teks (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = transparan penuh (tidak ada pita sama sekali), 100 = warna solid. Default 80. Sempurnakan dengan bebas — bayangan teks judul membuat teks tetap dapat dibaca pada nilai rendah."
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "Sumber Penggeser"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "Postingan Terbaru (dengan gambar unggulan)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "Postingan/Halaman Pilihan Khusus"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "Jumlah Slide (Terbaru)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "Maks 7 slide."
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— Pilih Postingan atau Halaman —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(Halaman)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "Slide %d — Pilih Posting/Halaman"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "Pilih postingan atau halaman mana pun yang dipublikasikan. Postingan dengan gambar unggulan lebih disukai. ★ berarti memiliki gambar."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ Etalase Toko (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "Pasar Premium"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "Koleksi Artisanal"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "Jelajahi pakaian sulaman tangan, kerajinan Baloch asli, dan barang-barang desainer modern yang dibuat dengan perhatian terhadap detail yang luar biasa."
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "Gaya Tampilan Produk"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "Tata Letak Kotak (Kartu)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "Slider yang Dapat Digulir Horizontal (ramah RTL / LTR)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "Kartu Besar Tunggal + Tombol Navigasi"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "Pilih tampilan utama. Semua tata letak mengambil data produk nyata (gambar, harga, diskon, peringkat)."
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "Filter Etalase Produk"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "Pendatang Baru / Produk Terbaru"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "Dijual (Produk Diskon)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "Produk Unggulan (Direkomendasikan)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "Produk Terlaris / Populer"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "Jumlah Produk yang Akan Ditampilkan"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— Tidak ada / Kosong —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "Produk Khusus %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "Pilih produk untuk posisi kartu ini."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "Gaya Lencana Diskon"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "Pilih bentuk/gaya lencana diskon yang ditampilkan pada produk obral."
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "Penanda (Saat Ini)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "Pita Sudut Diagonal"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "Segel Bulat"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "Label Gantung"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "Stiker ledakan bintang"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "Lencana Pil"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "Sudut Lipat"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "Tiket / Kupon"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "Lencana Perisai"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "Bendera Gantung"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "Roset / Medali"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "Posisi Lencana Diskon"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "Kanan Atas"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "Kiri Atas"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "Ukuran Lencana Diskon (px)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "Mengontrol ukuran lencana. Direkomendasikan: 40–80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "Warna Lencana Diskon"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "Warna Teks Lencana Diskon"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "Warna Aksen Lencana Diskon"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "Kartu Produk"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 Bagian Blog"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "Wawasan Terbaru"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "Dari Studio"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "Cerita, tutorial, dan inspirasi dari dunia seni Balochi dan desain modern."
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "Tampilkan Lencana Bagian"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "Tampilkan Judul Bagian"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "Teks Tombol \"Baca Lebih Lanjut\"."
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "Tampilkan Gambar Unggulan"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "Tampilkan Lencana Tanggal pada Gambar"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "Tampilkan Nama Penulis"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "Tampilkan Jumlah Komentar"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "Tampilkan Lencana Kategori"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "Tampilkan Kutipan Posting"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "Tampilkan Tombol \"Baca Lebih Lanjut\"."
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "Kartu Pos"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "Posting Terkait"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 Mode Paginasi Blog"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "Pilih bagaimana pengunjung menelusuri lebih banyak postingan di bagian blog. \"Bernomor\" adalah cara standar WordPress dan tidak memerlukan halaman tambahan — postingan lama dapat dijangkau di /page/2/, /page/3/ dan seterusnya."
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 Bernomor — Penomoran halaman WordPress standar di halaman depan (tidak perlu halaman tambahan)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 Tautan Arsip — Tautan tombol ke halaman arsip blog (membutuhkan halaman Postingan di Pengaturan → Membaca)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ Muat Lebih Banyak — Tombol AJAX memuat lebih banyak postingan sebaris (tidak ada penyegaran halaman)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "Tampilkan Tautan \"Lihat Semua Postingan\"."
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "Tautan ke halaman arsip blog. Buka Pengaturan → Membaca dan atur \"Halaman posting\" untuk mengkonfigurasi URL blog. Halaman \"Blog\" dibuat secara otomatis saat aktivasi tema."
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "Lihat Semua Postingan"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "Teks Tautan \"Lihat Semua Postingan\"."
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "Muat Lebih Banyak Posting"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "Teks Tombol \"Muat Lebih Banyak\"."
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "Memuat..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "Teks \"Memuat\"."
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "Tidak ada postingan lagi untuk ditampilkan"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "Pesan \"Tidak Ada Postingan Lagi\"."
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "Ditampilkan ketika semua posting dimuat. Tautan arsip muncul di bawah."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ Bagian Portofolio"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "Pekerjaan kami"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "Karya & Proyek"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "Pilihan hasil karya tangan terbaik dan kolaborasi kreatif kami."
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "Gaya Tata Letak"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "Kisi (Kartu)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "Batu (gaya Pinterest)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "Penggeser Horisontal"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "Kolom Kotak"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 Kolom"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 Kolom (Bawaan)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 Kolom"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "Jumlah Proyek yang Akan Ditampilkan"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "Tampilkan Tab Filter Kategori"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "Tampilkan tab filter untuk memungkinkan pengunjung memfilter proyek berdasarkan kategori."
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "Tampilkan Hamparan Arahkan pada Kartu"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "Tampilkan hamparan judul/kategori pada kartu yang diarahkan."
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "Tampilkan Tombol \"Lihat Semua\"."
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "Lihat Semua Proyek"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "Teks Tombol \"Lihat Semua\"."
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "URL Tombol \"Lihat Semua\"."
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "Tautan untuk tombol Lihat Semua. Biarkan kosong untuk menggunakan URL halaman portofolio."
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "Warna Latar Belakang Bagian"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "Warna latar belakang khusus untuk bagian portofolio. Biarkan kosong untuk menggunakan tema default."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "Gaya Kartu"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "Kartu Bayangan (Ditinggikan)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "Kartu Berbatas"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "Datar (Tanpa batas/bayangan)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "Efek Kaca"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "Rasio Aspek Gambar"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "Kotak (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "Lansekap (4:3) — Default"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "Layar lebar (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "Potret (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "Tampilkan Judul Proyek di Kartu"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "Tampilkan Kategori/Tag Proyek di Kartu"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "Tampilkan Kutipan/Deskripsi Proyek"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "Sumber Konten Portofolio"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "Pilih \"Item Khusus (Mandiri)\" untuk menentukan proyek Anda sendiri di bawah ini — sepenuhnya independen dari postingan WordPress. Pilih \"Postingan WordPress\" hanya jika Anda ingin menarik postingan yang dipublikasikan secara otomatis."
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ Item Khusus — Ditentukan Di Bawah (Mandiri, Direkomendasikan)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "Postingan WordPress (tarik otomatis postingan yang diterbitkan dengan gambar unggulan)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "Barang %d — Judul"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "Barang %d — Kategori / Tag"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "Barang %d — Deskripsi Singkat"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "Barang %d — Gambar"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "Barang %d — URL tautan"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "Item %d — Buka Tautan di Tab Baru"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "Kartu Proyek"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 Bagian Tim"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "Para Pengrajin"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "Temui Guru Kami"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "Pengrajin dan desainer berbakat di balik setiap jahitan dan kreasi."
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "Kartu Kotak"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "Daftar (Foto + Info)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "Datar (Minimal)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "Bentuk Foto"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "Lingkaran"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "Persegi"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "Persegi Panjang Bulat"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "Tunjukkan Peran/Posisi"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "Tampilkan Bio Singkat"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "Tampilkan Tautan Sosial di Kartu"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "Warna latar belakang khusus untuk bagian tim. Biarkan kosong untuk tema default."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "Anggota %d — Nama"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "Anggota %d — Peran / Posisi"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "Anggota %d — Biografi Singkat"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "Anggota %d — Foto"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "Anggota %d — URL Twitter"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "Anggota %d — URL LinkedIn"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "Anggota %d — URL Instagram"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "Anggota %d — URL Profil/Portofolio"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "Biarkan kosong agar kartu tidak dapat diklik."
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 Bagian Sumber Daya"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "Belajar & Tumbuh"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "Panduan & Unduhan Gratis"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "Tutorial gratis, templat, dan sumber daya yang dapat diunduh untuk membantu Anda menguasai teknik tradisional dan modern."
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "Daftar (Ikon + Teks)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "Biarkan kosong untuk tema default."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "Tampilkan Tombol Unduh/Tautan pada Kartu"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "Baca Dokumentasi"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "Teks Tombol Default"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "Digunakan sebagai label tombol kecuali diganti per item."
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "Sumber daya %d — Judul"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "Sumber daya %d — Deskripsi"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "Sumber daya %d — Ikon"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 Buku"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 Kode"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ Tata Letak"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ Perisai"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ Zap"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 Bola dunia"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ CPU"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ Hati"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ Bintang"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 Berkas"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬 Video"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 Musik"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "Sumber daya %d — URL tautan"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "Sumber daya %d — Teks Tombol (penggantian opsional)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "Biarkan kosong untuk menggunakan teks tombol default di atas."
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "Sumber daya %d — Buka di Tab Baru"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "Kartu Sumber Daya"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 Bagian Komunitas"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "Bergabunglah dengan Lingkaran"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "Pusat Komunitas"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "Terhubung dengan sesama pengrajin, ajukan pertanyaan, dan bagikan kreasi Anda."
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "Modus Tampilan"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "Topik Terbaru (Daftar)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "Kisi Kategori Forum"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "Diskusi Unggulan + Topik"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "Statistik Langsung + Tindakan Cepat"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "Ajakan Bertindak + Statistik"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "Jumlah Topik/Item"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "Tampilkan Statistik Komunitas"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "Tampilkan Tombol 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "Ajukan Pertanyaan"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "Tombol 1 — Teks"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "Tombol 1 — URL tautan"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "Tetapkan URL tujuan tombol ini. Tinggalkan # untuk menggunakan link arsip forum."
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "Tombol 1 — Buka di Tab Baru"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "Tampilkan Tombol 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "Bagikan Pola Anda"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "Tombol 2 — Teks"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "Tombol 2 — URL tautan"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "Tombol 2 — Buka di Tab Baru"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "Tampilkan Tombol 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "Bergabunglah dengan Lokakarya"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "Tombol 3 — Teks"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "Tombol 3 — URL tautan"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "Tombol 3 — Buka di Tab Baru"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "Kunjungi Forum Komunitas Lengkap →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "Kunjungi Forum Lengkap — Teks Tautan"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "Teks ditampilkan di bagian bawah sebagian besar mode untuk ditautkan ke forum lengkap."
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "Kunjungi Forum Lengkap — URL Tautan"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "Tinggalkan # untuk menautkan otomatis ke arsip forum bbPress."
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "Kartu Forum"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 Anggota Komunitas"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "Komunitas kami"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "Temui beberapa seniman dan pencipta yang penuh semangat di komunitas kami yang sedang berkembang."
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "Jumlah Anggota yang Akan Ditampilkan"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ Bagian Buletin"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "Tetap Terhubung"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "Bergabunglah dengan Lingkaran Kami"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "Dapatkan inspirasi bulanan, pola baru, diskon eksklusif, dan akses awal ke koleksi baru."
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "Alamat email Anda"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "Placeholder Bidang Email"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 Pengaturan Catatan Kaki"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "Logo Catatan Kaki"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "Unggah logo khusus untuk footer. Biarkan kosong untuk menggunakan nama situs."
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "Footer Tentang Teks"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "Teks Hak Cipta"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "Gunakan {year} untuk memasukkan tahun berjalan secara otomatis."
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "Warna Latar Belakang Catatan Kaki"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "Biarkan kosong untuk latar belakang footer gelap default tema. Diabaikan ketika Gambar Latar Belakang Footer diatur di bawah."
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "Gambar Latar Belakang Catatan Kaki"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "Opsional. Mengganti Warna Latar Belakang Footer di atas."
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "Warna Hamparan Gambar Footer"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "Warna semi-transparan ditempatkan di atas gambar footer agar teks tetap dapat dibaca."
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "Warna Teks Catatan Kaki"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "Biarkan kosong untuk tema default."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "Warna Tautan Footer"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "Warna untuk hyperlink di dalam footer."
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "Tata Letak Kolom Footer"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 Kolom (Ditengah)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 Kolom"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 Kolom (Bawaan)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "Tentang Lebar + 3 Kolom Sempit"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "Kolom 2 Judul (Link Cepat)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "Kolom 3 Judul (Kategori)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "Kolom 4 Judul (Sosial/Hubungan)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "URL Twitter / X"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "URL GitHub"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "URL LinkedIn"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "URL Instagram"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "URL Facebook"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "URL YouTube"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "URL Telegram"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "URL WhatsApp"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "Biarkan kosong untuk menyembunyikan ikon ini."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "Tampilkan Kolom Tautan Cepat (Halaman)."
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "Tampilkan Kolom Kategori"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "Tampilkan Kolom Tautan Sosial"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "Tampilkan Menu Navigasi Footer"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "Tetapkan menu \"Footer\" di Appearance > Menus agar menu ini muncul."
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "Tampilkan Teks \"Didukung oleh WordPress\"."
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"Didukung oleh\" / Teks Bilah Bawah"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "Teks khusus ditampilkan di bawah garis hak cipta."
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "Tampilkan Garis Pemisah Di Atas Bilah Bawah"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ Opsi Lanjutan"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "Tampilkan Pengalih Mode Gelap/Terang"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 Mode Tema Default"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "Mode yang dilihat pengunjung pertama kali. Setelah pengunjung menggunakan tombol tersebut, pilihan mereka akan diingat di browser mereka."
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ Ringan"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 Gelap"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ Otomatis — mengikuti preferensi sistem pengunjung"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 Mode Cahaya — Latar Belakang Kustom"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "Ganti background putih dengan warna apa saja (misal krem, biru muda). Nuansa kartu, batas tepi, dan teks diperoleh secara otomatis sehingga teks selalu dapat dibaca. Biarkan kosong untuk warna putih default."
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 Mode Gelap — Latar Belakang Kustom"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "Ganti latar belakang biru tua dengan warna gelap apa pun (misalnya hijau tua, warna arang hangat). Nuansa turunan menjaga kontras tetap aman. Biarkan kosong untuk default."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ Bagian Topik"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "Jelajahi"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "Jelajahi berdasarkan Topik"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "Temukan konten yang Anda minati, disusun berdasarkan subjek."
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "Jumlah Topik"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "Gambar Posting Terbaru (ikon pengganti)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "Ubin Ikon"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "Tampilkan Jumlah Postingan"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "Pesan Topik Oleh"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "Postingan Terbanyak Pertama"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "Sesuai abjad"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "Kartu Topik"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 Bagian Tag"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "Kata kunci"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "Tag Populer"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "Langsung ke topik yang dibaca semua orang."
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "Jumlah Tag"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ Bagian Arsip"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "Mesin Waktu"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "Arsip Situs"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "Jelajahi semua yang telah kami terbitkan, bulan demi bulan."
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "Jumlah Bulan"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "Tampilkan Statistik Situs (postingan, kategori, tag, komentar)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ Perlindungan Komentar"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "Filter tambahan diterapkan di atas pengaturan komentar inti WordPress (Pengaturan → Diskusi)."
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "Hapus SEMUA Tag HTML dari Komentar"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress sudah menghapus tag berbahaya; ini menghapus SETIAP tag (tautan, huruf tebal, gambar…) sehingga komentar selalu berupa teks biasa."
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "Tolak Komentar yang Mengandung Tautan (URL)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "Komentar yang menyertakan URL http(s) atau www. alamat ditolak dengan kesalahan ramah — tindakan anti-spam yang sangat efektif."
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "Kata/Karakter yang Diblokir"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "Satu entri per baris. Setiap komentar yang mengandung salah satu kata atau rangkaian karakter ini ditolak sebelum disimpan."
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "Panjang Komentar Minimum (karakter)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = dinonaktifkan. Menolak spam ultra-pendek seperti \"bagus\"."
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "Panjang Komentar Maksimum (karakter)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = dinonaktifkan. Memblokir banjir spam di dinding teks."
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "Terapkan Juga Filter ke Pengguna yang Masuk"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "Secara default, administrator/editor dikecualikan. Pengguna yang dapat memoderasi komentar selalu dikecualikan."
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 Pengaturan Halaman"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "Tampilkan Penggeser Pahlawan di Halaman"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "Halaman statis hanya menampilkan Hero Slider dan Newsletter — tidak ada bagian halaman depan lainnya. Penggeser juga mengikuti pengaturan visibilitas globalnya sendiri."
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "Tampilkan Buletin di Halaman"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "Merender lebar penuh di atas footer. Juga menghormati pengaturan visibilitas Buletin global."
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 Urutan & Visibilitas Bagian"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "Satu-satunya tempat untuk menampilkan/menyembunyikan bagian halaman depan: gunakan ikon mata. Seret baris untuk menyusun ulang atau memindahkannya ke kolom sidebar."
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 Tampilan Halaman: Bagian Filter"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "Saat pengunjung menjelajahi postingan lama (/halaman/2/ dan seterusnya melalui penomoran halaman bernomor), hanya tampilkan kisi Blog ditambah bagian yang dicentang di bawah. Halaman 1 selalu menampilkan tata letak lengkap. Hapus centang untuk menampilkan semuanya di setiap halaman."
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "Penggeser Pahlawan"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "Berbelanja"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "Komunitas / Forum"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "Portofolio"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "Tim"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "Buletin"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "Anggota Komunitas"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "Topik"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "Halaman: tampilkan %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "Seret antar kolom — alihkan mata untuk menampilkan/menyembunyikan"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 Animasi Kartu"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "Default global untuk animasi kartu dan reaksi sentuhan. Anda dapat menggantinya per bagian (Blog, Portofolio, Topik, dll.) dan per postingan."
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "Animasi (Default Global)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "Reaksi Sentuh / Klik (Default Global)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "Kecepatan Animasi (ms) — Global"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "Durasi animasi dalam milidetik (mis. 1200). Lebih rendah = lebih cepat, lebih tinggi = lebih lambat."
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "Kecepatan Reaksi (ms) — Global"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "Durasi reaksi sentuh/klik dalam milidetik (misalnya 800). Lebih rendah = lebih cepat, lebih tinggi = lebih lambat."
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "Mode Warna (Global)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "Palet Tema (menggunakan tema Utama/Sekunder)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "Gaya Warna Kustom (Global)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "Warna 1 (Global)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "Warna 2 / Ujung Gradien (Global)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "Belanja (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "Topik (Kategori)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "Letakkan bagian di sini untuk mengaktifkan sidebar ini"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "Seret untuk menyusun ulang atau berpindah antar kolom"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "Bagian ini selalu berada di kolom utama"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "Klik untuk menyembunyikan"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "Klik untuk menampilkan"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "Bilah Sisi Kiri"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "Kolom Utama"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "Bilah Sisi Kanan"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ Seret baris untuk menyusun ulang — atau seret ke dalam kotak sidebar Kiri/Kanan untuk membuat tata letak 2 atau 3 kolom."
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 Klik ikon mata untuk menampilkan atau menyembunyikan bagian."
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 Bagian yang terkunci (Hero Slider, Newsletter, Blog) selalu berada di kolom utama."
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— Default Global —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "Animasi Kartu"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "Reaksi Sentuhan/Klik Kartu"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "Kecepatan Animasi Kartu (ms)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "Durasi animasi dalam milidetik (mis. 1200). 0 = gunakan kecepatan animasi global."
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "Kecepatan Reaksi Kartu (ms)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "Durasi reaksi sentuh/klik dalam milidetik (misalnya 800). 0 = gunakan kecepatan reaksi global."
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "Mode Warna Kartu"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "Gaya Warna Kustom"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "Warna Kartu 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "Warna Kartu 2 / Ujung Gradien"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "Tidak ada (Dinonaktifkan)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "Gaya"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "Pilih gaya pembagi animasi. Setel ke Tidak Ada untuk menonaktifkan."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "Warna 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "Tinggi (px)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "Kecepatan (detik, lebih rendah = lebih cepat)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "Opasitas (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ Pembagi / Pemisah Animasi"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "Pembagi animasi untuk posisi global. Pembagi per bagian berada di dalam pengaturan masing-masing bagian (Pembagi Atas/Bawah)."
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "Di Bawah Header (Global)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "Footer Di Atas (Global)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "Forum"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "Anggota"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "Tag"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "Pembagi Atas (Sebelum %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "Pembagi Bawah (Setelah %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "Teks Lencana"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "Judul Bagian"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "Tampilkan Deskripsi"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "Deskripsi Bagian"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "Garis Berkilau Gradien"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "Cahaya Nadi Neon"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "Gelombang Lembut (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "Paralaks Gelombang Ganda"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "Titik Berbaris"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "Garis Berbaris"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "Jalur Berlian Balochi"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "Sinar Menyapu Cahaya"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "Bilah Ekualiser"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "Bintang Twinkle"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "Memindahkan Garis Miring"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "Zigzag Animasi"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "Gelembung Bokeh Mengambang"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "Cahaya Aurora"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "Jahitan Sulaman (Pusat-putus)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "Jalur Pemindai"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "Garis Denyut Nadi / Detak Jantung"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "Jejak Komet"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "Kilau Melayang"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "Blok Piksel Dijalankan"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "Lipatan Pita"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "Mengubah Tepi Gumpalan"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "Busur Listrik"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "Panah Mengalir"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "Garis Kontur Melayang"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "Memutar Bentuk Geometris"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "Titik Orbital (Ping-Pong)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "Pudar Gradien Minimal"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "Bukit Berlapis (Paralaks)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "Percikan yang Meningkat"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "Bagian Toko"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "Bagian Forum"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "Bagian Portofolio"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "Bagian Blog"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "Bagian Topik"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "Bagian Tag"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "Bagian Arsip"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "Bagian Sumber Daya"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "Bagian Tim"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "Bagian Buletin"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "Bagian Anggota"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "Sebelum %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "Setelah %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "Berlian Balochi (Bawaan)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "Kotak Berlian"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "titik"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "Polkadot (Besar)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "Garis Kisi"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "garis silang"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "Garis Diagonal"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "Chevron / Zigzag"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "segi enam"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "Segitiga"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "Ditambah Tanda"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "Kotak"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "Cincin / Lingkaran"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "Bintang"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "Gelombang"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "Timbangan"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "Jahitan Silang"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "Bentuk Konfeti"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "Kubus Isometrik"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "gigi anjing"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "tulang ikan haring"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "papan catur"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "Teralis / Maroko"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "segi empat"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "kisi"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "Bata"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "Tenun / Keranjang"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "Lingkaran yang Tumpang Tindih"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "Bintang Empat Titik"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "Argyle"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "Gelombang Seigaiha Jepang"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "Daun-daun"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "Mawar / Bunga"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "Zigzag (Vertikal)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "Tidak dikategorikan"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "Diskon %d%%."
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "MATI"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "Lihat Detail"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "Admin"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s pada %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "Komentar Anda sedang menunggu moderasi."
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "Membalas"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "Postingan Terbaru"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "Hasil Pencarian"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "Hasil untuk: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "Lihat"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "Telusuri:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "Cari postingan, halaman..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "Cari..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#: single.php:49
+msgid "Next"
+msgstr "Selanjutnya"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "Tidak Ada Hasil yang Ditemukan"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "Maaf, hasil untuk \"%s\" tidak ditemukan. Coba kata kunci yang berbeda."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "Tidak Ada yang Ditemukan"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "Oleh %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "Slide sebelumnya"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "Slide berikutnya"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "Postingan"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "Komentar"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "Terus ikuti perkembangan artikel, tutorial, dan wawasan industri terbaru kami. Konten segar dikirimkan secara teratur."
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "Postingan blog"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "Diskusi Unggulan"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "Diskusi"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "Balasan"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "Forum"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "Pengrajin"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "Pola yang Dibagikan"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "Tingkat Bantuan"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "Arti rahasia dari jahitan menjahit yang berbeda"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "Seni & Sejarah"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2 jam yang lalu"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "Cara membersihkan kain tenun tangan antik dengan aman"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "Perawatan Kain"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1 hari yang lalu"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "Pameran pengrajin lokal mendatang di Quetta 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "Pameran"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3 hari yang lalu"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "Benang berwarna apa yang paling cocok dipadukan dengan kain biru tua?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "Bantuan Desain"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1 minggu yang lalu"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "Pola Balochi terbaik untuk pakaian musim panas"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2 minggu yang lalu"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "Bagaimana memulai proyek bordir Balochi pertama Anda"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "Tutorial"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3 minggu yang lalu"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "Lokakarya"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "topik"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "balasan"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s topik · %2$s balasan"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "Anggota"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "Ahli Pengrajin"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "Perancang Pola"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "Ahli Sulaman"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "Artis Tekstil"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "Pemimpin Bengkel"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "Moderator Komunitas"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "Temui Semua Anggota →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "Berlangganan buletin kami dan jangan pernah melewatkan pembaruan. Dapatkan konten eksklusif, berita proyek, dan wawasan dikirimkan ke kotak masuk Anda."
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "Masukkan email Anda..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "Berlangganan"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "Info Lebih Lanjut"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "Belum ada item. Buka Penampilan → Sesuaikan → 🖼️ Bagian Portofolio dan tambahkan proyek Anda (Judul, Gambar, Tautan)."
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "Portofolio kami"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "Proyek Unggulan"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "Menampilkan karya terbaik kami yang memadukan tradisi dengan inovasi. Setiap proyek menceritakan kisah unik tentang kreativitas dan keahlian."
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "Semua"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "Dokumentasi Proyek"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "Dokumentasi komprehensif untuk membantu Anda memulai dan memaksimalkan proyek kami."
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "Temukan kerajinan asli Balochi dan barang-barang desainer modern."
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "Lihat Produk"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "Telusuri Toko Lengkap"

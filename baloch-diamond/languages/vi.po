@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Vietnamese (vi)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Vietnamese\nLanguage: vi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Vietnamese\nLanguage: vi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "Lạc vào sa mạc"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "Trang bạn đang tìm kiếm đã lạc vào sa mạc Balochi rộng lớn. Hãy hướng dẫn bạn trở về nhà."
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "Quay lại trang chủ"
+
+#: archive.php:20
+msgid "Category"
+msgstr "Danh mục"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "Gắn thẻ"
+
+#: archive.php:53
+msgid "Author"
+msgstr "tác giả"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "Lưu trữ hàng năm"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "Lưu trữ hàng tháng"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "Lưu trữ hàng ngày"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "Lưu trữ"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "Bình luận đã được đóng lại."
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "Để lại một bình luận"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "Hãy là người đầu tiên bình luận"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← Hủy trả lời"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "Tên của bạn *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "Email của bạn *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "Trang web (tùy chọn)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "Viết bình luận của bạn..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "Đã đăng nhập với tên %s."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "Đăng xuất?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "Đăng bình luận"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "Một chủ đề WordPress cao cấp lấy cảm hứng từ vẻ đẹp vượt thời gian của nghệ thuật may vá Balochi. Nơi truyền thống đáp ứng sự xuất sắc của thiết kế web hiện đại."
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {năm} Baloch Diamond. Được chế tạo bằng tình yêu và di sản."
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "Được cung cấp bởi WordPress & Chủ đề kim cương Baloch."
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "Liên kết nhanh"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "Danh mục"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "Kết nối với chúng tôi"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "Tài nguyên"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "Liên hệ"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "Trang chủ"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "Được chế tác bằng 💎 bởi Baloch Diamond. Mọi quyền được bảo lưu."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "Chuyển đổi chủ đề"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "Phần thanh bên trái"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "Phần thanh bên phải"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "Menu chính"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "Thực đơn chân trang"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "Trang chủ"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "Blog"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "Kim cương Baloch:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "Để có trải nghiệm tốt nhất, hãy đặt Trang trước tĩnh và trang Bài đăng (ví dụ: \"Blog\") để nút \"Xem tất cả bài viết\" có đích đến."
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "Đi tới Cài đặt → Đọc"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "Loại bỏ"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "Bình luận của bạn quá ngắn. Vui lòng viết ít nhất %d ký tự."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "Bình luận bị từ chối"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "Bình luận của bạn quá dài. Vui lòng giữ nó dưới %d ký tự."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "Bình luận có chứa liên kết không được phép trên trang web này."
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "Bình luận của bạn có chứa những từ không được phép trên trang này."
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "Độ dốc kim cương"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "Viền thêu"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "Biểu ngữ CTA kim cương"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "Biểu ngữ kêu gọi hành động có tiêu đề và nút chuyển màu theo kiểu Baloch Diamond."
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "Nơi truyền thống đáp ứng thiết kế hiện đại"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "Khám phá sự khéo léo đích thực được dệt vào từng chi tiết."
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "Khám phá ngay"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "Tìm kiếm bài viết, dự án, tài liệu..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "Không tìm thấy kết quả nào cho"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "Điều hướng"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "Xem toàn bộ kho lưu trữ"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "Cột chân trang 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "Widget ở chân trang cột 1"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "Cột chân trang 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "Widget ở chân trang cột 2"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "Cột chân trang 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "Widget ở chân trang cột 3"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "Vui lòng nhập địa chỉ email hợp lệ."
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "Bạn đã đăng ký rồi!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "Danh sách đăng ký đã đầy. Vui lòng liên hệ với chủ sở hữu trang web."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "Cảm ơn bạn đã đăng ký!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "Đọc thêm"
+
+#: header.php:74
+msgid "Search"
+msgstr "Tìm kiếm"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "Điều hướng chính"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "Tài khoản"
+
+#: header.php:144
+msgid "Cart"
+msgstr "Giỏ hàng"
+
+#: header.php:156
+msgid "Menu"
+msgstr "Thực đơn"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "Đóng trình đơn"
+
+#: header.php:205
+msgid "Close search"
+msgstr "Đóng tìm kiếm"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "Blog"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "Cập nhật mới nhất"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "Luôn cập nhật các bài viết, hướng dẫn và hiểu biết mới nhất về ngành của chúng tôi."
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "Mới hơn"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "Cũ hơn"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "Không tìm thấy bài viết nào"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "Có vẻ như chúng tôi không thể tìm thấy những gì bạn đang tìm kiếm. Có lẽ việc tìm kiếm có thể giúp ích."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "không có"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "Đường viền xung phát sáng"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "Đường viền chuyển màu xoay"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "Quét lung linh"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "Bay lên / Bay lên"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "Vẽ đường viền (Vòng lặp tự động)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "Đường viền neon"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "Đá / Nghiêng 3D"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "Vòng xung"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "Điểm nhấn góc"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "Dòng viền chuyển màu"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "Sao băng (Đường mòn)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "Chạm gợn sóng"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "Nhấn & Bật"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "Lật Peek"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "phát sáng bùng nổ"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "Lắc"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "Xoay cửa sổ bật lên"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "đèn flash viền"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "nảy lên"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "Báo chí nghiêng"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "tia lửa bùng nổ"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "Bưu thiếp (Blog / Lưu trữ)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "Thẻ bài liên quan"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "Danh mục đầu tư / Thẻ dự án"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "Thẻ Chủ đề/Thể loại"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "Thẻ đội"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "Thẻ cửa hàng/sản phẩm"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "Thẻ diễn đàn / chủ đề"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "Tài nguyên / Thẻ tài liệu"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "Thẻ thành viên"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "Thẻ lưu trữ"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 Hoạt ảnh thẻ (Baloch Diamond)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— Sử dụng Phần/Cài đặt chung —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "Hoạt hình"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "Phản ứng chạm/nhấp chuột"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "Tốc độ hoạt ảnh (ms)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "Thời lượng hoạt ảnh tính bằng mili giây (ví dụ: 1200). 0 = phần sử dụng/tốc độ hoạt ảnh chung."
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "Tốc độ phản ứng (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "Thời lượng phản ứng chạm/nhấp chuột tính bằng mili giây (ví dụ: 800). 0 = phần sử dụng/tốc độ phản ứng toàn cầu."
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "Chế độ màu"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— Sử dụng Cài đặt chung —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "Bảng màu chủ đề (Tiểu học/Trung học)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "Màu tùy chỉnh"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "Phong cách màu sắc"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "Chuyển màu (2 màu)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "Màu đơn"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "Màu 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "Màu 2 (Độ dốc)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "Các cài đặt này áp dụng cho thẻ của bài đăng này ở bất kỳ nơi nào nó xuất hiện."
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 Cài đặt kim cương Baloch"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 Màu sắc & cài đặt trước"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "Cài sẵn màu"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "Mặc định (Bầu trời + Cam)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "Đại dương (Xanh + Lục lam)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "Sa mạc (Cam + Đỏ)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "Rừng (Xanh)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "Hoàng gia (Tím + Hồng)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 Màu tùy chỉnh (Đặt bên dưới)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "Màu cơ bản"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "Được sử dụng cho các nút, liên kết và dấu."
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "Màu phụ"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "Được sử dụng cho trạng thái di chuột và điểm nổi bật."
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "Màu bóng văn bản thanh trượt"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "Chọn màu bóng tùy chỉnh cho tiêu đề thanh trượt anh hùng chính."
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "Kích hoạt trang trí thêu Balochi"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "Trang trí mọi đường chuyển màu, thanh và nút trên trang web (nút, dải phân cách, huy hiệu, chuyển đổi chế độ tối, phân trang, v.v.) bằng mẫu khâu vá Baloch truyền thống."
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "Chỉ thêu màu 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "Màu mũi/chỉ chính (được sử dụng cho đường mũi chạy nét đứt)."
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "Chỉ thêu màu 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "Màu mũi khâu phụ (được sử dụng cho các họa tiết kim cương nhỏ)."
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 Kiểu chữ & Phông chữ"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "Phông chữ chính (Nội dung)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "Tải lên tùy chỉnh (xem bên dưới)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "Tải lên phông chữ chính tùy chỉnh"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "Tải lên tệp .woff2 cho nội dung văn bản. Chọn \"Tải lên tùy chỉnh\" ở trên để sử dụng."
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "Phông chữ tiêu đề"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "Tải lên phông chữ tiêu đề tùy chỉnh"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "Tải lên tệp .woff2 cho tiêu đề. Chọn \"Tải lên tùy chỉnh\" ở trên để sử dụng."
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "Phông chữ RTL (tiếng Ba Tư / tiếng Ả Rập / Balochi)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "Chọn họ phông chữ cho các chữ viết tiếng Ba Tư, Balochi, tiếng Ả Rập và các chữ viết từ phải sang trái (RTL) khác."
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "Tải lên phông chữ RTL tùy chỉnh"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "Tải lên tệp phông chữ tùy chỉnh của bạn (được khuyến nghị: .woff2). Chỉ hoạt động nếu \"Tải lên tùy chỉnh\" được chọn ở trên."
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 Các tính năng cốt lõi nâng cao"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "Kích hoạt các mẫu may vá hoạt hình"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "Chọn để kích hoạt hình động cuộn nền đường khâu chậm, thanh lịch."
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "Kiểu mẫu nền"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "Chọn mẫu họa tiết hình học được sử dụng trong nền của phần (các khu vực có mẫu .balochi như Danh mục đầu tư/Nhóm và tùy chọn tất cả các phần/trang)."
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "Chế độ màu mẫu"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "Bảng chủ đề sử dụng màu chính/phụ của chủ đề. Chuyển sang Tùy chỉnh để chọn màu mẫu theo cách thủ công."
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "Màu mẫu 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "Được sử dụng khi Chế độ màu mẫu là Tùy chỉnh."
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "Màu hoa văn 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "Độ mờ của mẫu (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = vô hình, 100 = hiển thị hoàn toàn. Mặc định 15% (tinh tế, giống như bản gốc)."
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "Kích thước mẫu (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "Kiểm soát tỷ lệ/khoảng cách mẫu (10–300px)."
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "Tốc độ hoạt hình mẫu (giây)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "Thấp hơn = nhanh hơn. Được sử dụng khi bật Mẫu may vá hoạt hình."
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "Áp dụng mẫu cho"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "Nơi mẫu đã chọn xuất hiện."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "Chỉ các phần mẫu (Danh mục đầu tư/Nhóm/mặc định)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "Tất cả các phần trang chủ"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "Toàn bộ nền trang"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "Kích hoạt tính năng tải Skeleton Shimmer"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "Mô phỏng quá trình chuyển đổi khối nội dung được tối ưu hóa cao trên các mạng chậm."
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "👉 Cài đặt tiêu đề"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "Hiển thị trung tâm tiêu đề"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "Chỉ biểu tượng trang web"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "Biểu tượng + Tiêu đề trang web"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "Biểu tượng + Tiêu đề + Mô tả"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "Chỉ Tiêu đề (Không có Biểu tượng)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "Tiêu đề + Mô tả (Không có Biểu tượng)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "Loại nền tiêu đề"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "Mặc định (Nền chủ đề)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "Màu đặc"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "Độ dốc"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "Hình ảnh tùy chỉnh"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "Hình nền tiêu đề"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "Được sử dụng khi \"Hình ảnh tùy chỉnh\" được chọn ở trên."
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "Màu lớp phủ hình ảnh tiêu đề"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "Một tông màu bán trong suốt được đặt trên hình ảnh tiêu đề để giữ cho logo/menu có thể đọc được."
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "Màu nền tiêu đề"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "Được sử dụng khi chọn \"Solid Color\"."
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "Màu chuyển sắc 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "Được sử dụng khi \"Gradient\" được chọn."
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "Màu chuyển sắc 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "Hướng chuyển màu"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "Từ trên xuống dưới"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "Trái sang Phải"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "Đường chéo (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "Từ dưới lên trên"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "Phải sang trái"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "Đường chéo (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ Anh hùng trượt"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "Chiều cao thanh trượt"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "Chọn độ cao đặt trước cho thanh trượt anh hùng (phản hồi nhanh và dễ sử dụng)."
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "Nhỏ — 120px"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "Rất nhỏ - 180px"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "Đã sửa lỗi nhỏ - 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "Nhỏ gọn — 300px"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "Thu hẹp — 360px"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "Mỏng - 20% màn hình"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "Ngắn - 25% màn hình"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "Mini - 30% màn hình"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "Nhỏ - 35% màn hình"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "Trung bình-Nhỏ - 40% màn hình"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "Trung bình - 50% màn hình"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "Mặc định - 55% màn hình"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "Lớn - 65% màn hình"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "Cực lớn - 75% màn hình"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "Toàn màn hình - 100% màn hình"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "Đã sửa lỗi - 400 pixel"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "Đã sửa lỗi - 500 pixel"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "Đã sửa lỗi - 600 pixel"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "Đã sửa lỗi - 700 pixel"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 Hiệu ứng chuyển tiếp trang trình bày"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "Chọn cách trang chiếu thay đổi. Bạn có thể xem trước hiệu ứng đã chọn trong Tùy biến."
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "Phai (cổ điển)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "Trượt ngang"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "Trượt dọc"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "Thu phóng"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "Lật sách/trang"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "Khối lập phương 3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "Thẻ"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "Dòng chảy phủ"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "Thị sai"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "Ken Burns + Fade"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ Tốc độ chuyển tiếp (ms)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "Tốc độ hoạt ảnh chuyển tiếp trang chiếu chạy nhanh như thế nào. Thấp hơn = nhanh hơn."
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "♥️ Tự động phát slide"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ Độ trễ phát tự động (ms)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "Thời lượng mỗi trang chiếu tồn tại trước khi chuyển đổi (khi Tự động phát được bật)."
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 Màu lớp phủ văn bản"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "Màu chuyển màu phía sau tiêu đề/đoạn trích trang chiếu. Mặc định là màu đen; hãy thử màu thương hiệu của bạn để có một cái nhìn nhuốm màu."
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ Độ mạnh lớp phủ văn bản (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = hoàn toàn trong suốt (không có dải nào cả), 100 = màu đồng nhất. Mặc định 80. Tinh chỉnh tự do — bóng văn bản tiêu đề giúp văn bản có thể đọc được ở giá trị thấp."
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "Nguồn thanh trượt"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "Bài viết gần đây (có hình ảnh nổi bật)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "Bài viết/Trang được chọn tùy chỉnh"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "Số lượng slide (Gần đây)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "Tối đa 7 slide."
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— Chọn một bài đăng hoặc trang —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(Trang)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "Trang trình bày %d — Chọn Bài đăng/Trang"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "Chọn bất kỳ bài viết hoặc trang được xuất bản. Ưu tiên bài viết có hình ảnh nổi bật. ★ có nghĩa là nó có hình ảnh."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ Trưng bày cửa hàng (WooC Commerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "Thị trường cao cấp"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "Bộ sưu tập thủ công"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "Khám phá trang phục thêu tay, hàng thủ công Baloch đích thực và hàng hóa thiết kế hiện đại được chế tác tinh tế đến từng chi tiết."
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "Phong cách trưng bày sản phẩm"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "Bố cục lưới (Thẻ)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "Thanh trượt có thể cuộn ngang (thân thiện với RTL / LTR)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "Thẻ lớn + Nút điều hướng"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "Chọn màn hình chính. Tất cả các bố cục đều lấy dữ liệu sản phẩm thực (hình ảnh, giá cả, chiết khấu, xếp hạng)."
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "Bộ lọc trưng bày sản phẩm"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "Hàng mới về / Sản phẩm gần đây"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "Đang giảm giá (Sản phẩm giảm giá)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "Sản phẩm nổi bật (Khuyến nghị)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "Sản phẩm bán chạy nhất / phổ biến"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "Số lượng sản phẩm trưng bày"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— Không có / Trống —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "Sản phẩm tùy chỉnh %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "Chọn một sản phẩm cho vị trí thẻ này."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "Kiểu huy hiệu giảm giá"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "Chọn hình dạng/kiểu huy hiệu giảm giá hiển thị trên các sản phẩm giảm giá."
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "Đánh dấu (Hiện tại)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "Ruy băng góc chéo"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "Con dấu tròn"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "Thẻ treo"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "Nhãn dán ngôi sao"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "Huy hiệu thuốc"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "Góc gấp"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "Vé/Phiếu giảm giá"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "Huy hiệu khiên"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "Cờ treo"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "Hoa hồng / Huy chương"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "Vị trí huy hiệu giảm giá"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "Trên cùng bên phải"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "Trên cùng bên trái"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "Kích thước huy hiệu giảm giá (px)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "Kiểm soát kích thước huy hiệu. Khuyến nghị: 40–80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "Màu huy hiệu giảm giá"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "Màu văn bản huy hiệu giảm giá"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "Màu nhấn huy hiệu giảm giá"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "Thẻ sản phẩm"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 Phần blog"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "Thông tin chi tiết mới nhất"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "Từ Studio"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "Những câu chuyện, hướng dẫn và nguồn cảm hứng từ thế giới nghệ thuật Balochi và thiết kế hiện đại."
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "Hiển thị huy hiệu phần"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "Hiển thị tiêu đề phần"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "Văn bản nút \"Đọc thêm\""
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "Hiển thị hình ảnh nổi bật"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "Hiển thị huy hiệu ngày trên hình ảnh"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "Hiển thị tên tác giả"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "Hiển thị số lượng bình luận"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "Hiển thị Huy hiệu Danh mục"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "Hiển thị đoạn trích bài viết"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "Hiển thị nút \"Đọc thêm\""
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "Bưu thiếp"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "bài viết liên quan"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 Chế độ phân trang blog"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "Chọn cách khách truy cập duyệt qua nhiều bài đăng hơn trong phần blog. \"Đánh số\" là cách tiêu chuẩn của WordPress và không cần thêm trang — các bài đăng cũ hơn có thể truy cập được tại /page/2/, /page/3/, v.v."
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 Được đánh số — Phân trang WordPress tiêu chuẩn trên trang đầu (không cần thêm trang)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 Liên kết lưu trữ — Nút liên kết đến trang lưu trữ blog (yêu cầu trang Bài viết trong Cài đặt → Đọc)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ Tải thêm - Nút AJAX tải nhiều bài đăng nội tuyến hơn (không cần làm mới trang)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "Hiển thị liên kết \"Xem tất cả bài viết\""
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "Liên kết đến trang lưu trữ blog. Đi tới Cài đặt → Đọc và đặt \"Trang bài viết\" để định cấu hình URL blog. Trang \"Blog\" được tạo tự động khi kích hoạt chủ đề."
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "Xem tất cả bài viết"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "Văn bản liên kết \"Xem tất cả bài viết\""
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "Tải thêm bài viết"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "Văn bản nút \"Tải thêm\""
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "Đang tải..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "\"Đang tải\" văn bản"
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "Không còn bài viết nào để hiển thị"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "Thông báo \"Không đăng bài nữa\""
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "Hiển thị khi tất cả các bài viết được tải. Một liên kết lưu trữ xuất hiện bên dưới."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ Phần danh mục đầu tư"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "Công việc của chúng tôi"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "Kiệt tác & Dự án"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "Tuyển tập các tác phẩm thủ công đẹp nhất và sự hợp tác sáng tạo được tuyển chọn của chúng tôi."
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "Kiểu bố cục"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "Lưới (Thẻ)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "Công trình xây dựng (kiểu Pinterest)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "Thanh trượt ngang"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "Cột lưới"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 cột"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 cột (Mặc định)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 cột"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "Số lượng dự án trưng bày"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "Hiển thị tab bộ lọc danh mục"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "Hiển thị các tab bộ lọc để cho phép khách truy cập lọc dự án theo danh mục."
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "Hiển thị lớp phủ di chuột trên thẻ"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "Hiển thị lớp phủ tiêu đề/danh mục khi di chuột qua thẻ."
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "Hiển thị nút \"Xem tất cả\""
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "Xem tất cả dự án"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "Văn bản nút \"Xem tất cả\""
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "URL nút \"Xem tất cả\""
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "Liên kết cho nút Xem tất cả. Để trống để sử dụng URL trang danh mục đầu tư."
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "Màu nền của phần"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "Màu nền tùy chỉnh cho phần danh mục đầu tư. Để trống để sử dụng chủ đề mặc định."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "Kiểu thẻ"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "Thẻ bóng tối (Nâng cao)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "Thẻ có viền"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "Phẳng (Không có viền/bóng)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "Hiệu ứng kính"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "Tỷ lệ khung hình hình ảnh"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "Hình vuông (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "Phong cảnh (4:3) — Mặc định"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "Màn hình rộng (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "Chân dung (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "Hiển thị tiêu đề dự án trên thẻ"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "Hiển thị danh mục/thẻ dự án trên thẻ"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "Hiển thị trích đoạn/mô tả dự án"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "Nguồn nội dung danh mục đầu tư"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "Chọn \"Mục tùy chỉnh (Độc lập)\" để xác định dự án của riêng bạn bên dưới - hoàn toàn độc lập với các bài đăng trên WordPress. Chỉ chọn \"Bài đăng WordPress\" nếu bạn muốn tự động lấy các bài đăng đã xuất bản."
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ Mục tùy chỉnh - Được xác định bên dưới (Độc lập, Được đề xuất)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "Bài đăng WordPress (tự động kéo các bài đăng đã xuất bản có hình ảnh nổi bật)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "Mục %d - Tiêu đề"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "Mục %d — Danh mục / Thẻ"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "Mục %d - Mô tả ngắn"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "Mục %d - Hình ảnh"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "Mục %d - URL liên kết"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "Mục %d - Mở liên kết trong tab mới"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "Thẻ dự án"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 Phần Đội"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "các nghệ nhân"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "Gặp gỡ các bậc thầy của chúng tôi"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "Những người thợ thủ công và nhà thiết kế tài năng đằng sau mỗi đường khâu và sự sáng tạo."
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "Thẻ lưới"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "Danh sách (Ảnh + Thông tin)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "Phẳng (Tối thiểu)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "Hình ảnh"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "Vòng tròn"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "hình vuông"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "Hình chữ nhật tròn"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "Hiển thị Vai trò/Vị trí"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "Hiển thị tiểu sử ngắn"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "Hiển thị liên kết xã hội trên thẻ"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "Màu nền tùy chỉnh cho phần đội. Để trống cho chủ đề mặc định."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "Thành viên %d - Tên"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "Thành viên %d — Vai trò / Vị trí"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "Thành viên %d — Tiểu sử tóm tắt"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "Thành viên %d — Ảnh"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "Thành viên %d — URL Twitter"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "Thành viên %d — URL LinkedIn"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "Thành viên %d — URL Instagram"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "Thành viên %d — URL hồ sơ/danh mục đầu tư"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "Để trống để thẻ không thể nhấp vào được."
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 Phần Tài nguyên"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "Học hỏi & Phát triển"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "Hướng dẫn và tải xuống miễn phí"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "Hướng dẫn, mẫu và tài nguyên có thể tải xuống miễn phí để giúp bạn nắm vững các kỹ thuật truyền thống và hiện đại."
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "Danh sách (Biểu tượng + Văn bản)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "Để trống cho chủ đề mặc định."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "Hiển thị nút Tải xuống/Liên kết trên Thẻ"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "Đọc tài liệu"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "Văn bản nút mặc định"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "Được sử dụng làm nhãn nút trừ khi được ghi đè cho mỗi mục."
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "Tài nguyên %d - Tiêu đề"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "Tài nguyên %d - Mô tả"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "Tài nguyên %d — Biểu tượng"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 Sách"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 Mã"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ Bố cục"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ Lá chắn"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ Zap"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 Quả cầu"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ CPU"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ Trái tim"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ Ngôi sao"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 Tập tin"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬Video"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 Âm nhạc"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "Tài nguyên %d - URL liên kết"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "Tài nguyên %d - Văn bản nút (ghi đè tùy chọn)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "Để trống để sử dụng văn bản nút mặc định ở trên."
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "Tài nguyên %d - Mở trong tab mới"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "Thẻ tài nguyên"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 Phần cộng đồng"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "Tham gia vòng kết nối"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "Trung tâm cộng đồng"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "Kết nối với các nghệ nhân đồng nghiệp, đặt câu hỏi và chia sẻ sáng tạo của bạn."
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "Chế độ hiển thị"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "Chủ đề mới nhất (Danh sách)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "Lưới danh mục diễn đàn"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "Thảo luận nổi bật + Chủ đề"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "Thống kê trực tiếp + Hành động nhanh"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "Kêu gọi hành động + Thống kê"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "Số chủ đề/mục"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "Hiển thị số liệu thống kê cộng đồng"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "Hiển thị nút 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "Đặt một câu hỏi"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "Nút 1 - Văn bản"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "Nút 1 - URL liên kết"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "Đặt URL mà nút này trỏ đến. Để lại # để sử dụng link lưu trữ diễn đàn."
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "Nút 1 - Mở trong tab mới"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "Hiển thị nút 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "Chia sẻ mẫu của bạn"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "Nút 2 - Văn bản"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "Nút 2 - URL liên kết"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "Nút 2 - Mở trong tab mới"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "Hiển thị nút 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "Tham gia hội thảo"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "Nút 3 - Văn bản"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "Nút 3 - URL liên kết"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "Nút 3 - Mở trong tab mới"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "Ghé thăm diễn đàn cộng đồng đầy đủ →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "Truy cập toàn bộ diễn đàn — Văn bản liên kết"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "Văn bản hiển thị ở cuối hầu hết các chế độ để liên kết tới các diễn đàn đầy đủ."
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "Truy cập toàn bộ diễn đàn — URL liên kết"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "Để lại # để tự động liên kết đến kho lưu trữ diễn đàn bbPress."
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "Thẻ diễn đàn"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 Thành viên cộng đồng"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "Cộng đồng của chúng tôi"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "Gặp gỡ một số nghệ nhân và người sáng tạo đầy nhiệt huyết trong cộng đồng đang phát triển của chúng tôi."
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "Số lượng thành viên hiển thị"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ Mục Bản tin"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "Luôn kết nối"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "Tham gia vòng kết nối của chúng tôi"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "Nhận cảm hứng hàng tháng, mẫu mới, giảm giá độc quyền và quyền truy cập sớm vào bộ sưu tập mới."
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "Địa chỉ email của bạn"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "Trình giữ chỗ trường email"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 Cài đặt chân trang"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "Logo chân trang"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "Tải lên logo tùy chỉnh cho chân trang. Để trống để sử dụng tên trang web."
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "Chân trang về văn bản"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "Văn bản bản quyền"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "Sử dụng {year} để tự động chèn năm hiện tại."
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "Màu nền chân trang"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "Để trống cho nền chân trang tối mặc định của chủ đề. Bị bỏ qua khi Hình nền chân trang được đặt bên dưới."
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "Hình nền chân trang"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "Không bắt buộc. Ghi đè Màu nền chân trang ở trên."
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "Màu lớp phủ hình ảnh chân trang"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "Một tông màu bán trong suốt được đặt trên hình ảnh chân trang để giúp văn bản có thể đọc được."
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "Màu văn bản chân trang"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "Để trống cho chủ đề mặc định."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "Màu liên kết chân trang"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "Màu sắc cho các siêu liên kết bên trong footer."
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "Bố cục cột chân trang"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 Cột (Giữa)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 cột"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 cột (Mặc định)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "Khoảng rộng + 3 cột hẹp"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "Tiêu đề cột 2 (Liên kết nhanh)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "Tiêu đề cột 3 (Danh mục)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "Tiêu đề Cột 4 (Xã hội/Kết nối)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "URL Twitter / X"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "URL GitHub"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "URL LinkedIn"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "URL Instagram"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "URL Facebook"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "URL YouTube"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "URL điện tín"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "URL WhatsApp"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "Để trống để ẩn biểu tượng này."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "Hiển thị cột Liên kết nhanh (Trang)"
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "Hiển thị cột danh mục"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "Hiển thị cột liên kết xã hội"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "Hiển thị menu điều hướng chân trang"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "Chỉ định menu \"Chân trang\" trong Giao diện > Menu để mục này xuất hiện."
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "Hiển thị văn bản \"Được cung cấp bởi WordPress\""
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"Được cung cấp bởi\" / Văn bản thanh dưới cùng"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "Văn bản tùy chỉnh hiển thị bên dưới dòng bản quyền."
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "Hiển thị dòng phân cách phía trên thanh dưới cùng"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ Tùy chọn nâng cao"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "Hiển thị chuyển đổi chế độ tối/sáng"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 Chế độ chủ đề mặc định"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "Chế độ mà khách truy cập lần đầu nhìn thấy. Khi khách truy cập sử dụng nút chuyển đổi, lựa chọn của riêng họ sẽ được ghi nhớ trong trình duyệt của họ."
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ Ánh sáng"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 Bóng tối"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ Tự động - làm theo tùy chọn hệ thống của khách truy cập"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 Chế độ ánh sáng - Nền tùy chỉnh"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "Thay nền trắng bằng bất kỳ màu nào (ví dụ: kem, xanh nhạt). Màu thẻ, đường viền và màu văn bản được lấy tự động để văn bản luôn có thể đọc được. Để trống cho màu trắng mặc định."
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 Chế độ tối - Nền tùy chỉnh"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "Thay thế nền xanh nước biển bằng bất kỳ màu tối nào (ví dụ: xanh đậm, than ấm). Các sắc thái có nguồn gốc giữ độ tương phản an toàn. Để trống theo mặc định."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ Phần chủ đề"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "Khám phá"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "Duyệt theo chủ đề"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "Tìm nội dung bạn quan tâm, sắp xếp theo chủ đề."
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "Số chủ đề"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "Hình ảnh bài đăng mới nhất (biểu tượng dự phòng)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "Gạch biểu tượng"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "Hiển thị số lượng bài đăng"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "Sắp xếp chủ đề theo"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "Hầu hết các bài viết đầu tiên"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "theo bảng chữ cái"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "Thẻ chủ đề"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 Phần thẻ"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "Từ khóa"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "Thẻ phổ biến"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "Chuyển thẳng đến chủ đề mà mọi người đang đọc."
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "Số lượng thẻ"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ Phần lưu trữ"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "Cỗ máy thời gian"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "Lưu trữ trang web"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "Duyệt qua mọi thứ chúng tôi đã xuất bản, từng tháng."
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "Số tháng"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "Hiển thị số liệu thống kê trang web (bài viết, danh mục, thẻ, nhận xét)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ Bảo vệ bình luận"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "Các bộ lọc bổ sung được áp dụng trên cài đặt nhận xét cốt lõi của WordPress (Cài đặt → Thảo luận)."
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "Loại bỏ TẤT CẢ các thẻ HTML khỏi Nhận xét"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress đã loại bỏ các thẻ nguy hiểm; thao tác này sẽ loại bỏ MỌI thẻ (liên kết, in đậm, hình ảnh…) để nhận xét luôn ở dạng văn bản thuần túy."
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "Từ chối nhận xét có chứa liên kết (URL)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "Nhận xét bao gồm (các) URL http hoặc www. địa chỉ bị từ chối do lỗi thân thiện — một biện pháp chống thư rác rất hiệu quả."
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "Từ/Ký tự bị chặn"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "Một mục trên mỗi dòng. Bất kỳ bình luận nào có chứa một trong những từ hoặc chuỗi ký tự này đều bị từ chối trước khi được lưu."
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "Độ dài bình luận tối thiểu (ký tự)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = bị vô hiệu hóa. Từ chối thư rác cực ngắn như \"tốt đẹp\"."
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "Độ dài nhận xét tối đa (ký tự)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = bị vô hiệu hóa. Chặn lũ thư rác trên tường văn bản."
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "Đồng thời áp dụng bộ lọc cho người dùng đã đăng nhập"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "Theo mặc định, quản trị viên/biên tập viên được miễn. Người dùng có thể kiểm duyệt nhận xét luôn được miễn."
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 Cài đặt trang"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "Hiển thị Hero Slider trên các trang"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "Các trang tĩnh chỉ hiển thị Thanh trượt Anh hùng và Bản tin — không có phần trang đầu nào khác. Thanh trượt cũng tôn trọng cài đặt hiển thị toàn cầu của chính nó."
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "Hiển thị bản tin trên trang"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "Hiển thị toàn bộ chiều rộng phía trên chân trang. Cũng tôn trọng cài đặt hiển thị Bản tin toàn cầu."
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 Thứ tự phần và mức độ hiển thị"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "Nơi DUY NHẤT để hiển thị/ẩn các phần của trang đầu: sử dụng biểu tượng con mắt. Kéo các hàng để sắp xếp lại hoặc di chuyển chúng vào cột thanh bên."
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 Lượt xem trang: Lọc các phần"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "Khi khách truy cập duyệt các bài đăng cũ hơn (/page/2/ và xa hơn thông qua phân trang được đánh số), chỉ hiển thị lưới Blog cộng với các phần được đánh dấu bên dưới. Trang 1 luôn hiển thị bố cục đầy đủ. Bỏ chọn để hiển thị mọi thứ trên mỗi trang."
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "Anh hùng trượt"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "cửa hàng"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "Cộng đồng / Diễn đàn"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "danh mục đầu tư"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "đội"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "Bản tin"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "Thành viên cộng đồng"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "chủ đề"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "Đã phân trang: hiển thị %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "Kéo giữa các cột - chuyển mắt để hiển thị/ẩn"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 Ảnh động thẻ"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "Mặc định chung cho hoạt ảnh thẻ và phản ứng chạm. Bạn có thể ghi đè những mục này trên mỗi phần (Blog, Danh mục đầu tư, Chủ đề, v.v.) và trên mỗi bài đăng."
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "Hoạt ảnh (Mặc định chung)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "Phản ứng chạm/nhấp chuột (Mặc định toàn cầu)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "Tốc độ hoạt ảnh (ms) - Toàn cầu"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "Thời lượng hoạt ảnh tính bằng mili giây (ví dụ: 1200). Thấp hơn = nhanh hơn, cao hơn = chậm hơn."
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "Tốc độ phản ứng (ms) — Toàn cầu"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "Thời lượng phản ứng chạm/nhấp chuột tính bằng mili giây (ví dụ: 800). Thấp hơn = nhanh hơn, cao hơn = chậm hơn."
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "Chế độ màu (Toàn cầu)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "Bảng chủ đề (sử dụng chủ đề Chính/Trung học)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "Kiểu màu tùy chỉnh (Toàn cầu)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "Màu 1 (Toàn cầu)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "Màu 2 / Kết thúc chuyển màu (Toàn cầu)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "Cửa hàng (WooC Commerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "Chủ đề (Danh mục)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "Thả các phần vào đây để kích hoạt thanh bên này"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "Kéo để sắp xếp lại hoặc di chuyển giữa các cột"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "Phần này luôn ở cột chính"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "Bấm để ẩn"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "Bấm để hiển thị"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "Thanh bên trái"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "Cột chính"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "Thanh bên phải"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ Kéo các hàng để sắp xếp lại — hoặc kéo chúng vào hộp bên trái/Phải để tạo bố cục 2 hoặc 3 cột."
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 Nhấp vào biểu tượng con mắt để hiển thị hoặc ẩn một phần."
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 Các phần bị khóa (Hero Slider, Newsletter, Blog) luôn ở cột chính."
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— Mặc định toàn cầu —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "Hoạt hình thẻ"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "Phản ứng chạm/nhấp thẻ"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "Tốc độ hoạt ảnh thẻ (ms)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "Thời lượng hoạt ảnh tính bằng mili giây (ví dụ: 1200). 0 = sử dụng tốc độ hoạt ảnh toàn cầu."
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "Tốc độ phản ứng của thẻ (ms)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "Thời lượng phản ứng chạm/nhấp chuột tính bằng mili giây (ví dụ: 800). 0 = sử dụng tốc độ phản ứng toàn cầu."
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "Chế độ màu thẻ"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "Phong cách màu tùy chỉnh"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "Màu thẻ 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "Màu thẻ 2 / Kết thúc chuyển màu"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "Không có (Đã tắt)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "phong cách"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "Chọn một phong cách phân chia hoạt hình. Đặt thành Không để tắt."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "Màu 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "Chiều cao (px)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "Tốc độ (giây, thấp hơn = nhanh hơn)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "Độ mờ (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ Dải phân cách / Dấu phân cách hoạt hình"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "Bộ chia hoạt hình cho các vị trí toàn cầu. Bộ chia từng phần nằm trong cài đặt riêng của từng phần (Bộ chia trên/dưới)."
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "Dưới tiêu đề (Toàn cầu)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "Chân trang phía trên (Toàn cầu)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "diễn đàn"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "Thành viên"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "Thẻ"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "Dải phân cách trên cùng (Trước %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "Dải phân cách dưới cùng (Sau %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "Văn bản huy hiệu"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "Tiêu đề phần"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "Hiển thị mô tả"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "Phần mô tả"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "Đường chuyển màu lung linh"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "Ánh sáng xung neon"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "Sóng mềm (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "Thị sai sóng đôi"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "Dấu chấm diễu hành"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "Dấu gạch ngang hành quân"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "Dải kim cương Balochi"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "Chùm tia sáng quét"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "Thanh cân bằng"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "Ngôi sao lấp lánh"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "Sọc nghiêng di chuyển"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "Hoạt hình ngoằn ngoèo"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "Bong bóng Bo mạch nổi"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "Ánh sáng cực quang"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "Mũi thêu (Nét đứt)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "Dòng máy quét"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "Dòng xung / nhịp tim"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "Đường mòn sao chổi"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "Trôi lấp lánh"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "Chạy khối pixel"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "Gấp ruy băng"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "Morphing Blob Edge"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "Hồ quang điện"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "mũi tên chảy"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "Đường đồng mức trôi"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "Xoay hình dạng hình học"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "Chấm quỹ đạo (Bóng bàn)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "Độ mờ tối thiểu"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "Đồi nhiều lớp (thị sai)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "Tia lửa tăng"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "Phần cửa hàng"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "Phần diễn đàn"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "Phần danh mục đầu tư"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "Phần blog"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "Phần chủ đề"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "Phần thẻ"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "Phần lưu trữ"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "Phần tài nguyên"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "Phần đội"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "Phần bản tin"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "Phần thành viên"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "Trước %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "Sau %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "Kim cương Balochi (Mặc định)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "Lưới kim cương"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "Dấu chấm"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "Chấm Bi (Lớn)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "Đường lưới"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "Chữ thập"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "Đường chéo"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "Chevron / ngoằn ngoèo"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "lục giác"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "Hình tam giác"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "Dấu cộng"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "Hình vuông"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "Nhẫn / Vòng tròn"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "Ngôi sao"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "Sóng"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "Cân"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "Tranh thêu chữ thập"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "Hình dạng hoa giấy"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "Khối đẳng cự"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "Răng chó săn"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "xương cá"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "Bàn cờ"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "Trellis / Ma-rốc"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "Lá bốn cánh"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "Lưới"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "Gạch"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "Dệt / Giỏ"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "Các vòng tròn chồng chéo"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "Sao Bốn Điểm"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "Argyle"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "Sóng Seigaiha Nhật Bản"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "Lá"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "Hoa Hồng / Hoa"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "Zigzag (Dọc)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "Chưa được phân loại"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "giảm giá %d%%"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "TẮT"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "Xem chi tiết"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "Quản trị viên"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s tại %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "Bình luận của bạn đang chờ kiểm duyệt."
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "trả lời"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "Bài viết mới nhất"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "Kết quả tìm kiếm"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "Kết quả cho: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "Xem"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "Tìm kiếm:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "Tìm kiếm bài viết, trang..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "Tìm kiếm..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "trước đó"
+
+#: single.php:49
+msgid "Next"
+msgstr "Tiếp theo"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "Không tìm thấy kết quả"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "Rất tiếc, không tìm thấy kết quả nào cho \"%s\". Hãy thử các từ khóa khác nhau."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "Không tìm thấy gì"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "Bởi %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "Trang trình bày trước"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "Trang trình bày tiếp theo"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "bài viết"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "Bình luận"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "Luôn cập nhật các bài viết, hướng dẫn và hiểu biết mới nhất về ngành của chúng tôi. Nội dung mới được cung cấp thường xuyên."
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "bài đăng trên blog"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "Thảo luận nổi bật"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "Thảo luận"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "Trả lời"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "Diễn đàn"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "Nghệ nhân"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "Mẫu được chia sẻ"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "Tỷ lệ trợ giúp"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "Ý nghĩa bí mật của các mũi khâu vá khác nhau"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "Nghệ thuật & Lịch sử"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2 giờ trước"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "Cách làm sạch vải dệt tay cổ điển một cách an toàn"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "Chăm sóc vải"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1 ngày trước"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "Triển lãm nghệ nhân địa phương sắp tới tại Quetta 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "Triển lãm"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3 ngày trước"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "Những sợi màu nào phù hợp nhất với vải hải quân?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "Trợ giúp thiết kế"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1 tuần trước"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "Những mẫu Balochi đẹp nhất cho quần áo mùa hè"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2 tuần trước"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "Cách bắt đầu dự án thêu Balochi đầu tiên của bạn"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "Hướng dẫn"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3 tuần trước"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "Hội thảo"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "chủ đề"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "câu trả lời"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s chủ đề · %2$s câu trả lời"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "Thành viên"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "Nghệ nhân bậc thầy"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "Nhà thiết kế mẫu"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "Chuyên gia thêu"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "Nghệ nhân dệt"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "Trưởng xưởng"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "Người điều hành cộng đồng"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "Gặp gỡ tất cả thành viên →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "Đăng ký nhận bản tin của chúng tôi và không bao giờ bỏ lỡ bản cập nhật. Nhận nội dung độc quyền, tin tức dự án và thông tin chi tiết được gửi tới hộp thư đến của bạn."
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "Nhập email của bạn..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "Đăng ký"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "Thêm thông tin"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "Chưa có mục nào. Chuyển đến Giao diện → Tùy chỉnh → 🖼️ Phần Danh mục đầu tư và thêm các dự án của bạn (Tiêu đề, Hình ảnh, Liên kết)."
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "Danh mục đầu tư của chúng tôi"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "Dự án nổi bật"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "Thể hiện truyền thống kết hợp công việc tốt nhất của chúng tôi với sự đổi mới. Mỗi dự án kể một câu chuyện độc đáo về sự sáng tạo và khéo léo."
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "Tất cả"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "Tài liệu dự án"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "Tài liệu toàn diện để giúp bạn bắt đầu và tận dụng tối đa các dự án của chúng tôi."
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "Khám phá hàng thủ công Balochi đích thực và hàng thiết kế hiện đại."
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "Xem sản phẩm"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "Duyệt qua toàn bộ cửa hàng"

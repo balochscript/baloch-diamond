@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Persian (fa_IR)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLanguage: fa_IR\nLanguage-Team: Persian\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Persian\nLanguage: fa_IR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "گم شده در صحرا"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "صفحه ای که شما به دنبال آن هستید در صحرای وسیع بلوچی سرگردان شده است. بیا راهنماییت کنیم برگردی خونه"
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "بازگشت به خانه"
+
+#: archive.php:20
+msgid "Category"
+msgstr "دسته بندی"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "برچسب بزنید"
+
+#: archive.php:53
+msgid "Author"
+msgstr "نویسنده"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "آرشیو سالانه"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "آرشیو ماهانه"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "آرشیو روزانه"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "آرشیو"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "نظرات بسته است"
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "نظر بدهید"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "اولین نفری باشید که نظر می دهد"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← لغو پاسخ"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "نام شما *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "ایمیل شما *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "وب سایت (اختیاری)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "نظر خود را بنویسید..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "به عنوان %s وارد سیستم شده‌اید."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "خروج از سیستم؟"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "ارسال نظر"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "یک تم ممتاز وردپرس با الهام از زیبایی بی انتها هنر سوزن دوزی بلوچی. جایی که سنت با برتری طراحی وب مدرن روبرو می شود."
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {year} الماس بلوچ. ساخته شده با عشق و میراث."
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "طراحی شده توسط وردپرس و تم الماس بلوچ."
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "لینک های سریع"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "دسته بندی ها"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "ارتباط با ما"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "منابع"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "تماس بگیرید"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "صفحه اصلی"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "ساخته شده با 💎 توسط الماس بلوچ. تمامی حقوق محفوظ است."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "تغییر موضوع"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "بخش های نوار کناری سمت چپ"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "بخش های نوار کناری سمت راست"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "منوی اصلی"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "منوی پاورقی"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "صفحه اصلی"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "وبلاگ"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "الماس بلوچ:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "برای بهترین تجربه، یک صفحه اول ثابت و یک صفحه پست ها (به عنوان مثال \"وبلاگ\") تنظیم کنید تا دکمه \"مشاهده همه پست ها\" یک مقصد داشته باشد."
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "به تنظیمات → خواندن بروید"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "رد کردن"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "نظر شما خیلی کوتاه است لطفاً حداقل %d کاراکتر بنویسید."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "نظر رد شد"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "نظر شما خیلی طولانی است. لطفاً آن را زیر %d نویسه نگه دارید."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "نظرات حاوی لینک در این سایت مجاز نمی باشد."
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "نظر شما حاوی کلماتی است که در این سایت مجاز نیستند."
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "شیب الماس"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "حاشیه دوزی"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "بنر الماس CTA"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "بنر دعوت به عمل با عنوان و دکمه گرادیان، به سبک الماس بلوچ."
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "جایی که سنت با طراحی مدرن روبرو می شود"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "صنایع دستی اصیل را که با تمام جزئیات بافته شده است، کشف کنید."
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "اکنون کاوش کنید"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "جستجوی پست ها، پروژه ها، اسناد..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "هیچ نتیجه ای برای"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "ناوبری"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "مشاهده آرشیو کامل"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "پاورقی ستون 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "ویجت ها در ستون 1 فوتر"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "پاورقی ستون 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "ویجت ها در ستون 2 پاورقی"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "پاورقی ستون 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "ویجت ها در ستون 3 فوتر"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "لطفا یک آدرس ایمیل معتبر وارد کنید."
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "شما قبلا مشترک شده اید!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "لیست اشتراک پر است لطفا با صاحب سایت تماس بگیرید."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "با تشکر برای اشتراک!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "ادامه مطلب"
+
+#: header.php:74
+msgid "Search"
+msgstr "جستجو کنید"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "ناوبری اولیه"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "حساب"
+
+#: header.php:144
+msgid "Cart"
+msgstr "سبد خرید"
+
+#: header.php:156
+msgid "Menu"
+msgstr "منو"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "بستن منو"
+
+#: header.php:205
+msgid "Close search"
+msgstr "جستجو را ببندید"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "وبلاگ"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "آخرین به روز رسانی ها"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "با آخرین مقالات، آموزش ها و بینش های صنعت ما به روز بمانید."
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "جدیدتر"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "قدیمی تر"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "هیچ پستی پیدا نشد"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "به نظر می رسد ما نمی توانیم آنچه شما به دنبال آن هستید را پیدا کنیم. شاید جستجو بتواند کمک کند."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "هیچ کدام"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "مرز پالس براق"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "حاشیه گرادیان چرخشی"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "Shimmer Sweep"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "شناور / شناور"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "ترسیم مرز (حلقه خودکار)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "مرز داش نئون"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3D Rock / Tilt"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "حلقه نبض"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "لهجه های گوشه ای"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "جریان مرزی گرادیان"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "ستاره تیرانداز (مسیر)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "ریپل ضربه بزنید"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "مطبوعات و پاپ"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "فلیپ پیک"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "انفجار درخشش"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "تکان دهید"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "چرخش پاپ"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "فلاش حاشیه"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "پرش به بالا"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "شیب را فشار دهید"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "ترکیدن جرقه"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "کارت پستال (وبلاگ / آرشیو)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "کارت پستال های مرتبط"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "نمونه کارها / کارت پروژه"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "موضوع / کارت دسته"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "کارت های تیم"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "کارت های فروشگاه / محصول"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "تالار گفتگو / کارت موضوع"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "منابع / کارت های سند"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "کارت های اعضا"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "کارت های آرشیو"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 انیمیشن کارتی (الماس بلوچ)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "- استفاده از بخش/تنظیم جهانی -"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "انیمیشن"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "Reaction را لمس کنید / کلیک کنید"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "سرعت انیمیشن (ms)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "مدت زمان انیمیشن بر حسب میلی ثانیه (مثلاً 1200). 0 = استفاده از بخش / سرعت انیمیشن جهانی."
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "سرعت واکنش (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "مدت زمان واکنش لمس/کلیک بر حسب میلی ثانیه (مثلاً 800). 0 = استفاده از بخش/سرعت واکنش جهانی."
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "حالت رنگ"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "- استفاده از تنظیمات جهانی -"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "پالت تم (اولیه/ثانویه)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "رنگ های سفارشی"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "سبک رنگ"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "گرادیان (2 رنگ)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "تک رنگ"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "رنگ 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "رنگ 2 (شیب)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "این تنظیمات برای کارت این پست در هر کجا که ظاهر می شود اعمال می شود."
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 تنظیمات الماس بلوچ"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 رنگ ها و تنظیمات از پیش تعیین شده"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "رنگ از پیش تعیین شده"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "پیش فرض (آسمان + نارنجی)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "اقیانوس (آبی + فیروزه ای)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "صحرا (نارنجی + قرمز)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "جنگل (سبز)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "سلطنتی (بنفش + صورتی)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 رنگ های سفارشی (تنظیم شده در زیر)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "رنگ اولیه"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "برای دکمه ها، پیوندها و لهجه ها استفاده می شود."
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "رنگ ثانویه"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "برای حالت های شناور و هایلایت استفاده می شود."
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "رنگ سایه متن اسلایدر"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "یک رنگ سایه سفارشی برای عناوین اسلایدر قهرمان اصلی انتخاب کنید."
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "تزئینات گلدوزی بلوچی را فعال کنید"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "هر خط شیب، نوار و دکمه را در سراسر سایت (دکمه ها، تقسیم کننده ها، نشان ها، تغییر حالت تاریک، صفحه بندی، و غیره) با الگوی دوخت سوزن دوزی بلوچ سنتی تزئین می کند."
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "رنگ نخ گلدوزی 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "رنگ اصلی دوخت/نخ (برای خط دوخت دوخت استفاده می شود)."
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "رنگ نخ گلدوزی ۲"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "رنگ دوخت ثانویه (برای نقوش الماس کوچک استفاده می شود)."
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 تایپوگرافی و فونت"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "قلم اصلی (متن متن)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "آپلود سفارشی (به زیر مراجعه کنید)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "فونت اصلی سفارشی را آپلود کنید"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "یک فایل woff2. برای متن اصلی آپلود کنید. برای استفاده، «بارگذاری سفارشی» را در بالا انتخاب کنید."
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "قلم سرفصل"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "فونت عنوان سفارشی را آپلود کنید"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "یک فایل woff2. برای سرفصل ها آپلود کنید. برای استفاده، «بارگذاری سفارشی» را در بالا انتخاب کنید."
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "قلم RTL (فارسی / عربی / بلوچی)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "خانواده فونت را برای اسکریپت های فارسی، بلوچی، عربی و سایر اسکریپت های راست به چپ (RTL) انتخاب کنید."
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "فونت سفارشی RTL را بارگذاری کنید"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "فایل فونت سفارشی خود را آپلود کنید (توصیه می شود: woff2.). فقط در صورتی کار می کند که \"بارگذاری سفارشی\" در بالا انتخاب شده باشد."
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 ویژگی های اصلی پیشرفته"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "الگوهای سوزن دوزی متحرک را فعال کنید"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "برای فعال کردن انیمیشن‌های اسکرول پس‌زمینه آهسته و زیبا، علامت بزنید."
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "سبک الگوی پس زمینه"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "الگوی موتیف هندسی مورد استفاده در پس‌زمینه‌های بخش را انتخاب کنید (مناطق با الگوی balochi مانند نمونه کارها/تیم، و در صورت تمایل همه بخش‌ها/صفحه)."
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "حالت رنگ الگو"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "پالت تم از رنگ های اصلی/ثانویه تم شما استفاده می کند. برای انتخاب دستی رنگ‌های الگو به سفارشی بروید."
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "رنگ الگو 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "زمانی استفاده می شود که حالت رنگ الگو سفارشی باشد."
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "رنگ الگو 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "کدورت الگو (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = نامرئی، 100 = کاملاً قابل مشاهده است. پیش‌فرض 15% (ظریف، مشابه اصلی)."
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "اندازه الگو (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "مقیاس/فاصله الگو (10-300 پیکسل) را کنترل می کند."
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "سرعت انیمیشن الگو (ثانیه)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "پایین تر = سریعتر زمانی استفاده می شود که الگوهای سوزن دوزی متحرک فعال باشد."
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "اعمال الگو به"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "جایی که الگوی انتخاب شده ظاهر می شود."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "فقط بخش‌های الگو (نمونه کارها/تیم/پیش‌فرض)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "تمام بخش های صفحه اصلی"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "پس زمینه کل صفحه"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "Skeleton Shimmer Loading را فعال کنید"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "انتقال بلوک محتوای بسیار بهینه شده را در شبکه های کند شبیه سازی کنید."
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 تنظیمات هدر"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "نمایش مرکز هدر"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "فقط نماد سایت"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "نماد + عنوان سایت"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "نماد + عنوان + توضیحات"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "فقط عنوان (بدون نماد)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "عنوان + توضیحات (بدون نماد)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "نوع پس زمینه هدر"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "پیش‌فرض (پس‌زمینه تم)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "رنگ ثابت"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "گرادیان"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "تصویر سفارشی"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "تصویر پس زمینه هدر"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "زمانی استفاده می شود که \"تصویر سفارشی\" در بالا انتخاب شده باشد."
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "رنگ پوشش تصویر هدر"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "یک رنگ نیمه شفاف روی تصویر هدر قرار داده شده تا لوگو/منو قابل خواندن باشد."
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "رنگ پس زمینه هدر"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "زمانی استفاده می شود که \"Solid Color\" انتخاب شده باشد."
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "رنگ گرادیان 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "هنگامی که \"Gradient\" انتخاب شده است استفاده می شود."
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "رنگ گرادیان 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "جهت گرادیان"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "از بالا به پایین"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "از چپ به راست"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "مورب (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "از پایین به بالا"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "راست به چپ"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "مورب (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ اسلایدر قهرمان"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "ارتفاع لغزنده"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "یک ارتفاع از پیش تعیین شده برای نوار لغزنده قهرمان انتخاب کنید (پاسخگو و آسان برای استفاده)."
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "کوچک - 120 پیکسل"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "بسیار کوچک - 180 پیکسل"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "کوچک ثابت - 240 پیکسل"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "فشرده - 300 پیکسل"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "باریک - 360 پیکسل"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "باریک - 20٪ از صفحه نمایش"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "کوتاه - 25٪ از صفحه نمایش"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "مینی - 30٪ از صفحه نمایش"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "کوچک - 35٪ از صفحه نمایش"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "متوسط-کوچک - 40 درصد صفحه نمایش"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "متوسط - 50٪ صفحه نمایش"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "پیش فرض - 55٪ از صفحه نمایش"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "بزرگ - 65٪ از صفحه نمایش"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "بسیار بزرگ - 75٪ از صفحه نمایش"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "تمام صفحه - 100٪ از صفحه نمایش"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "ثابت - 400 پیکسل"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "ثابت - 500 پیکسل"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "ثابت - 600 پیکسل"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "ثابت - 700 پیکسل"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 جلوه انتقال اسلاید"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "نحوه تغییر اسلایدها را انتخاب کنید. می توانید جلوه انتخاب شده را در Customizer پیش نمایش کنید."
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "محو شدن (کلاسیک)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "اسلاید افقی"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "اسلاید عمودی"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "بزرگنمایی ضربه بزنید؛"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "کتاب / ورق زدن صفحه"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "مکعب سه بعدی"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "کارت ها"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "جریان پوششی"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "اختلاف منظر"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "کن برنز + محو شدن"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ سرعت انتقال (ms)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "انیمیشن انتقال اسلاید با چه سرعتی اجرا می شود. پایین تر = سریعتر"
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ پخش خودکار اسلایدها"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ تاخیر پخش خودکار (ms)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "هر اسلاید قبل از تعویض چقدر باقی می ماند (زمانی که پخش خودکار روشن است)."
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 رنگ همپوشانی متن"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "رنگ گرادیان پشت عنوان/گزیده اسلاید. پیش فرض سیاه است. رنگ برند خود را برای ظاهری رنگی امتحان کنید."
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ قدرت همپوشانی متن (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = کاملا شفاف (بدون نوار)، 100 = رنگ ثابت. پیش فرض 80. تنظیم دقیق آزادانه - سایه متن عنوان، متن را در مقادیر کم قابل خواندن نگه می دارد."
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "منبع لغزنده"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "پست های اخیر (با تصویر برجسته)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "پست ها/صفحات انتخاب شده سفارشی"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "تعداد اسلایدها (اخیر)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "حداکثر 7 اسلاید"
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "- انتخاب یک پست یا صفحه -"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(صفحه)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "اسلاید %d - پست/صفحه را انتخاب کنید"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "هر پست یا صفحه منتشر شده را انتخاب کنید. پست هایی با تصاویر برجسته ترجیح داده می شوند. ★ یعنی تصویر دارد."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ ویترین فروشگاه (ووکامرس)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "بازار پریمیوم"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "مجموعه های صنایع دستی"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "پوشاک دست دوز، صنایع دستی اصیل بلوچ، و کالاهای طراحی مدرن که با توجه به جزئیات ساخته شده اند را کاوش کنید."
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "سبک نمایش محصول"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "طرح بندی شبکه ای (کارت ها)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "لغزنده اسکرول افقی (سازگار با RTL/LTR)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "تک کارت بزرگ + دکمه های ناوبری"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "صفحه نمایش اصلی را انتخاب کنید. همه طرح‌بندی‌ها داده‌های واقعی محصول (تصویر، قیمت، تخفیف، رتبه‌بندی) را نشان می‌دهند."
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "فیلتر ویترین محصول"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "محصولات جدید / محصولات اخیر"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "در فروش (محصولات با تخفیف)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "محصولات ویژه (توصیه می شود)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "پرفروش ترین / محصولات محبوب"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "تعداد محصولات برای نمایش"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "- هیچ / خالی -"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "محصول سفارشی %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "محصولی را برای این موقعیت کارت انتخاب کنید."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "سبک نشان تخفیف"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "شکل/سبک نشان تخفیف نشان داده شده در محصولات فروش را انتخاب کنید."
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "نشانک (جاری)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "نوار گوشه مورب"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "مهر گرد"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "برچسب آویزان"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "استیکر انفجار ستاره"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "نشان قرص"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "گوشه تا شده"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "بلیط / کوپن"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "نشان سپر"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "پرچم آویزان"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "روزت / مدال"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "موقعیت نشان تخفیف"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "بالا سمت راست"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "بالا سمت چپ"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "اندازه نشان تخفیف (پیکسل)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "اندازه نشان را کنترل می کند. توصیه شده: 40–80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "رنگ نشان تخفیف"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "رنگ متن نشان تخفیف"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "رنگ لهجه نشان تخفیف"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "کارت های محصول"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 بخش وبلاگ"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "آخرین بینش"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "از استودیو"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "داستان، آموزش و الهام از دنیای هنر بلوچی و طراحی مدرن."
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "نشان بخش را نشان دهید"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "نمایش عنوان بخش"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "متن دکمه \"بیشتر بخوانید\"."
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "نمایش تصویر ویژه"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "نشان تاریخ را روی تصویر نشان دهید"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "نمایش نام نویسنده"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "نمایش تعداد نظرات"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "نمایش نشان دسته"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "نمایش گزیده پست"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "نمایش دکمه \"بیشتر بخوانید\"."
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "کارت پستال"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "پست های مرتبط"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 حالت صفحه بندی وبلاگ"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "نحوه مرور پست‌های بیشتر بازدیدکنندگان در بخش وبلاگ را انتخاب کنید. \"Numbered\" روش استاندارد وردپرس است و نیازی به صفحه اضافی ندارد – پست های قدیمی تر در /page/2/، /page/3/ و غیره قابل دسترسی هستند."
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 شماره گذاری شده - صفحه بندی استاندارد وردپرس در صفحه اول (بدون نیاز به صفحه اضافی)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 پیوند بایگانی - پیوندهای دکمه‌ای به صفحه آرشیو وبلاگ (به صفحه پست‌ها در تنظیمات → خواندن نیاز دارد)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ بارگذاری بیشتر - دکمه AJAX پست های بیشتری را به صورت درون خطی بارگیری می کند (بدون بازخوانی صفحه)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "پیوند \"مشاهده همه پست ها\" را نشان دهید"
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "پیوند به صفحه آرشیو وبلاگ. به تنظیمات → خواندن بروید و یک \"صفحه پست ها\" را برای پیکربندی URL وبلاگ تنظیم کنید. یک صفحه \"وبلاگ\" به طور خودکار در فعال سازی موضوع ایجاد می شود."
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "مشاهده همه پست ها"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "متن پیوند \"مشاهده همه پست ها\"."
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "بارگذاری پست های بیشتر"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "متن دکمه \"بارگذاری بیشتر\"."
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "در حال بارگیری..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "\"بارگیری\" متن"
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "پست دیگری برای نمایش وجود ندارد"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "پیام \"بدون پست بیشتر\"."
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "زمانی که همه پست ها بارگیری می شوند نشان داده می شود. پیوند آرشیو در زیر ظاهر می شود."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ بخش نمونه کارها"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "کار ما"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "شاهکارها و پروژه ها"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "مجموعه ای انتخاب شده از بهترین کارهای دست ساز و همکاری های خلاقانه ما."
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "سبک چیدمان"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "شبکه (کارت)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "سنگ تراشی (به سبک Pinterest)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "لغزنده افقی"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "ستون های شبکه"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 ستون"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 ستون (پیش فرض)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 ستون"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "تعداد پروژه برای نمایش"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "نمایش برگه های فیلتر دسته"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "تب های فیلتر را نمایش دهید تا بازدیدکنندگان پروژه ها را بر اساس دسته بندی فیلتر کنند."
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "نمایش Overlay Hover در کارت‌ها"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "نمایش هم‌پوشانی عنوان/رده بر روی شناور کارت."
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "نمایش دکمه \"نمایش همه\"."
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "مشاهده همه پروژه ها"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "متن دکمه \"مشاهده همه\"."
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "URL دکمه \"مشاهده همه\"."
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "پیوند برای دکمه مشاهده همه. برای استفاده از URL صفحه نمونه کارها خالی بگذارید."
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "رنگ پس زمینه بخش"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "رنگ پس زمینه سفارشی برای بخش نمونه کارها. برای استفاده از تم پیش فرض خالی بگذارید."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "سبک کارت"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "کارت سایه (بالا)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "کارت مرزی"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "تخت (بدون حاشیه/سایه)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "جلوه شیشه ای"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "نسبت تصویر"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "مربع (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "چشم انداز (4:3) - پیش فرض"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "صفحه عریض (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "پرتره (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "نمایش عنوان پروژه بر روی کارت"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "نمایش رده پروژه/برچسب روی کارت"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "نمایش گزیده پروژه/توضیحات"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "منبع محتوای نمونه کارها"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "\"موارد سفارشی (مستقل)\" را برای تعریف پروژه های خود در زیر انتخاب کنید - کاملا مستقل از پست های وردپرس. فقط در صورتی که می‌خواهید پست‌های منتشر شده را به‌طور خودکار بکشید، «پست‌های وردپرس» را انتخاب کنید."
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ موارد سفارشی - تعریف شده در زیر (مستقل، توصیه شده)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "پست های وردپرس (کشش خودکار پست های منتشر شده با تصویر برجسته)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "مورد %d - عنوان"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "مورد %d — دسته / برچسب"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "مورد %d - توضیحات کوتاه"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "مورد %d - تصویر"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "مورد %d - پیوند URL"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "مورد %d - پیوند را در برگه جدید باز کنید"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "کارت های پروژه"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 بخش تیمی"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "صنعتگران"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "با استادان ما آشنا شوید"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "صنعتگران و طراحان با استعداد پشت هر بخیه و خلاقیتی هستند."
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "کارت های شبکه"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "لیست (عکس + اطلاعات)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "تخت (حداقل)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "شکل عکس"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "دایره"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "مربع"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "مستطیل گرد"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "نمایش نقش / موقعیت"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "نمایش بیوگرافی کوتاه"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "نمایش پیوندهای اجتماعی روی کارت"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "رنگ پس زمینه سفارشی برای بخش تیم. برای پیش‌فرض طرح زمینه خالی بگذارید."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "عضو %d - نام"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "عضو %d - نقش / موقعیت"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "عضو %d - بیوگرافی کوتاه"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "عضو %d — عکس"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "عضو %d - آدرس توییتر"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "عضو %d - URL لینکدین"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "عضو %d - URL اینستاگرام"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "عضو %d - نشانی اینترنتی نمایه/ نمونه کارها"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "خالی بگذارید تا کارت غیرقابل کلیک باشد."
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 بخش منابع"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "یاد بگیرید و رشد کنید"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "راهنماها و دانلودهای رایگان"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "آموزش های رایگان، قالب ها و منابع قابل دانلود برای کمک به شما در تسلط بر تکنیک های سنتی و مدرن."
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "فهرست (نماد + متن)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "برای پیش‌فرض طرح زمینه خالی بگذارید."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "نمایش دکمه دانلود/پیوند روی کارت ها"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "مستندات را بخوانید"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "متن دکمه پیش فرض"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "به عنوان برچسب دکمه استفاده می شود مگر اینکه برای هر مورد لغو شود."
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "منبع %d - عنوان"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "منبع %d — توضیحات"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "منبع %d - نماد"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 کتاب"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 کد"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ چیدمان"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ سپر"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ زاپ"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 کره زمین"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ سی پی یو"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ قلب"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ ستاره"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 فایل"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬 ویدئو"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 موسیقی"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "منبع %d - پیوند URL"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "منبع %d - متن دکمه (لغو اختیاری)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "برای استفاده از متن دکمه پیش فرض در بالا، خالی بگذارید."
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "منبع %d - در برگه جدید باز کنید"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "کارت های منابع"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 بخش انجمن"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "به دایره بپیوندید"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "مرکز اجتماع"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "با صنعتگران دیگر ارتباط برقرار کنید، سؤال بپرسید و خلاقیت های خود را به اشتراک بگذارید."
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "حالت نمایش"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "آخرین موضوعات (فهرست)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "گرید دسته بندی انجمن ها"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "بحث های ویژه + موضوعات"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "آمار زنده + اقدامات سریع"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "Call to Action + آمار"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "تعداد موضوعات / موارد"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "نمایش آمار انجمن"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "نمایش دکمه 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "یک سوال بپرسید"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "دکمه 1 - متن"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "دکمه 1 - پیوند URL"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "نشانی اینترنتی که این دکمه به آن اشاره می کند را تنظیم کنید. برای استفاده از پیوند آرشیو انجمن، # را ترک کنید."
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "دکمه 1 - در برگه جدید باز کنید"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "نمایش دکمه 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "الگوی خود را به اشتراک بگذارید"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "دکمه 2 - متن"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "دکمه 2 - پیوند URL"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "دکمه 2 - باز کردن در برگه جدید"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "نمایش دکمه 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "به کارگاه بپیوندید"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "دکمه 3 - متن"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "دکمه 3 - پیوند URL"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "دکمه 3 - در برگه جدید باز کنید"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "از انجمن های کامل انجمن بازدید کنید →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "از انجمن کامل بازدید کنید - متن پیوند"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "متن در پایین اکثر حالت ها برای پیوند به انجمن های کامل نشان داده شده است."
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "از تالارهای گفتمان کامل دیدن کنید - URL پیوند"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "# را برای پیوند خودکار به آرشیو انجمن bbPress بگذارید."
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "کارت های انجمن"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 اعضای انجمن"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "جامعه ما"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "با برخی از صنعتگران و سازندگان پرشور در جامعه رو به رشد ما آشنا شوید."
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "تعداد اعضا برای نمایش"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ بخش خبرنامه"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "متصل بمانید"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "به حلقه ما بپیوندید"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "ماهانه الهام بگیرید، الگوهای جدید، تخفیف های منحصر به فرد، و دسترسی زودهنگام به مجموعه های جدید."
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "آدرس ایمیل شما"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "مکان‌دار فیلد ایمیل"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 تنظیمات پاورقی"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "لوگوی پاورقی"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "یک لوگوی سفارشی برای پاورقی آپلود کنید. برای استفاده از نام سایت خالی بگذارید."
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "پاورقی درباره متن"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "متن حق چاپ"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "از {year} برای درج خودکار سال جاری استفاده کنید."
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "رنگ پس زمینه پاورقی"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "برای پس‌زمینه پاصفحه تاریک پیش‌فرض موضوع، خالی بگذارید. وقتی تصویر پس‌زمینه پاورقی در زیر تنظیم می‌شود، نادیده گرفته می‌شود."
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "تصویر پس زمینه پاورقی"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "اختیاری. رنگ پس‌زمینه پاورقی بالا را لغو می‌کند."
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "رنگ پوشش تصویر پاورقی"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "یک رنگ نیمه شفاف روی تصویر پاورقی قرار می گیرد تا متن را خوانا نگه دارد."
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "رنگ متن پاورقی"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "برای تم پیش فرض خالی بگذارید."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "رنگ پیوند پاورقی"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "رنگ برای پیوندهای داخل پاورقی."
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "طرح بندی ستون پاورقی"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 ستون (مرکز)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 ستون"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 ستون (پیش فرض)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "گسترده حدود + 3 ستون باریک"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "عنوان ستون 2 (پیوندهای سریع)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "عنوان ستون 3 (دسته ها)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "عنوان ستون 4 (اجتماعی/اتصال)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "آدرس توییتر / X"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "URL GitHub"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "آدرس لینکدین"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "آدرس اینستاگرام"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "آدرس فیس بوک"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "آدرس یوتیوب"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "آدرس تلگرام"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "URL واتس اپ"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "برای پنهان کردن این نماد، خالی بگذارید."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "نمایش ستون پیوندهای سریع (صفحات)."
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "نمایش ستون دسته ها"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "نمایش ستون پیوندهای اجتماعی"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "نمایش منوی پیمایش پاورقی"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "یک منوی \"Footer\" را در Appearance > Menu اختصاص دهید تا ظاهر شود."
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "نمایش متن \"تأمین شده توسط وردپرس\"."
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"تهیه شده توسط\" / متن نوار پایین"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "متن سفارشی در زیر خط حق چاپ نشان داده شده است."
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "نمایش خط جداکننده در بالای نوار پایین"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ گزینه های پیشرفته"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "نمایش تغییر حالت تاریک/روشن"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 حالت تم پیش فرض"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "حالتی که بازدیدکنندگان برای اولین بار می بینند. هنگامی که یک بازدیدکننده از ضامن استفاده می کند، انتخاب خودش در مرورگرش به خاطر می ماند."
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ نور"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 تاریکی"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ خودکار — اولویت سیستم بازدیدکننده را دنبال کنید"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 حالت نور - پس زمینه سفارشی"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "پس زمینه سفید را با هر رنگی (به عنوان مثال کرم، آبی روشن) جایگزین کنید. سایه های کارت، حاشیه و متن به طور خودکار مشتق می شوند، بنابراین متن همیشه خوانا باقی می ماند. برای سفید پیش فرض خالی بگذارید."
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 حالت تاریک - پس زمینه سفارشی"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "پس زمینه سرمه ای را با هر رنگ تیره ای (به عنوان مثال سبز تیره، زغالی گرم) جایگزین کنید. سایه های مشتق شده کنتراست را ایمن نگه می دارند. برای پیش فرض خالی بگذارید."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ بخش موضوعات"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "کاوش کنید"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "مرور بر اساس موضوع"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "محتوایی را که به آن اهمیت می دهید، سازماندهی شده بر اساس موضوع پیدا کنید."
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "تعداد موضوعات"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "آخرین تصویر پست (آیکون بازگشتی)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "آیکون کاشی"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "نمایش تعداد پست ها"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "سفارش موضوعات توسط"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "بیشترین پست اول"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "حروف الفبا"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "کارت های موضوع"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 بخش برچسب ها"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "کلمات کلیدی"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "برچسب های محبوب"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "مستقیماً به موضوعاتی بروید که همه در مورد آنها می خوانند."
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "تعداد برچسب ها"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ بخش آرشیو"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "ماشین زمان"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "آرشیو سایت"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "هر چیزی را که منتشر کرده ایم، ماه به ماه مرور کنید."
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "تعداد ماه ها"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "نمایش آمار سایت (پست ها، دسته بندی ها، برچسب ها، نظرات)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ حفاظت از نظرات"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "فیلترهای اضافی در بالای تنظیمات نظرات اصلی وردپرس اعمال می شود (تنظیمات → بحث)."
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "تمام برچسب های HTML را از نظرات حذف کنید"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "وردپرس قبلاً برچسب های خطرناک را حذف می کند. این هر برچسب (پیوندها، پررنگ، تصاویر...) را حذف می کند، بنابراین نظرات همیشه متن ساده هستند."
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "رد نظرات حاوی لینک (URL)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "نظراتی که شامل نشانی‌های اینترنتی http(ها) یا www. آدرس ها با یک خطای دوستانه رد می شوند - یک معیار ضد هرزنامه بسیار موثر."
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "کلمات / شخصیت های مسدود شده"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "یک ورودی در هر خط هر نظری که حاوی یکی از این کلمات یا توالی کاراکتر باشد قبل از ذخیره رد می شود."
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "حداقل طول نظر (نویسه)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = غیرفعال هرزنامه فوق‌العاده کوتاه را مانند «خوب» رد می‌کند."
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "حداکثر طول نظر (نویسه)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = غیر فعال سیل هرزنامه های دیواری متن را مسدود می کند."
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "همچنین فیلترها را برای کاربران وارد شده اعمال کنید"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "به طور پیش فرض مدیران/ویراستاران مستثنی هستند. کاربرانی که می توانند نظرات را تعدیل کنند همیشه معاف هستند."
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 تنظیمات صفحه"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "نمایش اسلایدر قهرمان در صفحات"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "صفحات استاتیک فقط اسلایدر قهرمان و خبرنامه را نشان می دهند - هیچ بخش دیگری در صفحه اول وجود ندارد. نوار لغزنده همچنین به تنظیمات دید جهانی خود احترام می گذارد."
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "نمایش خبرنامه در صفحات"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "با عرض کامل بالای پاورقی رندر می شود. همچنین به تنظیمات دید جهانی خبرنامه احترام می گذارد."
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 ترتیب و مشاهده بخش ها"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "تنها مکان برای نمایش/پنهان کردن بخش های صفحه اول: از نماد چشم استفاده کنید. سطرها را برای مرتب کردن مجدد بکشید یا آنها را به ستون کناری منتقل کنید."
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 نماهای صفحه شده: بخش ها را فیلتر کنید"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "هنگامی که بازدیدکنندگان پست‌های قدیمی‌تر (/page/2/ و فراتر از آن را از طریق صفحه‌بندی شماره‌دار مرور می‌کنند)، فقط شبکه وبلاگ را به‌علاوه بخش‌هایی که در زیر علامت زده شده‌اند نشان دهید. صفحه 1 همیشه طرح بندی کامل را نشان می دهد. برای نشان دادن همه چیز در هر صفحه، علامت را بردارید."
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "اسلایدر قهرمان"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "خرید کنید"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "انجمن / انجمن"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "نمونه کارها"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "تیم"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "خبرنامه"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "اعضای انجمن"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "موضوعات"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "صفحه: نشان دادن %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "بین ستون ها بکشید - چشم را برای نمایش/پنهان کردن تغییر دهید"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 انیمیشن های کارتی"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "پیش فرض های جهانی برای انیمیشن های کارت و واکنش های لمسی. می توانید این موارد را در هر بخش (وبلاگ، نمونه کارها، موضوعات و غیره) و در هر پست لغو کنید."
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "انیمیشن (پیش‌فرض جهانی)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "واکنش را لمس / کلیک کنید (پیش‌فرض جهانی)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "سرعت انیمیشن (ms) - جهانی"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "مدت زمان انیمیشن بر حسب میلی ثانیه (مثلاً 1200). پایین تر = سریع تر، بالاتر = کندتر."
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "سرعت واکنش (ms) - جهانی"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "مدت زمان واکنش لمس/کلیک بر حسب میلی ثانیه (مثلاً 800). پایین تر = سریع تر، بالاتر = کندتر."
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "حالت رنگ (جهانی)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "پالت تم (از تم اصلی/ثانویه استفاده می‌کند)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "سبک رنگ سفارشی (جهانی)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "رنگ 1 (جهانی)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "رنگ 2 / انتهای گرادیان (جهانی)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "خرید (ووکامرس)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "موضوعات (دسته ها)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "بخش‌ها را اینجا رها کنید تا این نوار کناری فعال شود"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "برای مرتب کردن مجدد یا حرکت بین ستون ها بکشید"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "این بخش همیشه در ستون اصلی باقی می ماند"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "برای پنهان کردن کلیک کنید"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "برای نمایش کلیک کنید"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "نوار کناری سمت چپ"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "ستون اصلی"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "نوار کناری سمت راست"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ ردیف ها را برای مرتب کردن مجدد بکشید - یا آنها را به کادرهای نوار کناری چپ/راست بکشید تا یک طرح بندی 2 یا 3 ستونی ایجاد کنید."
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 برای نمایش یا پنهان کردن یک بخش، روی نماد چشم کلیک کنید."
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 بخش های قفل شده (هرو اسلایدر، خبرنامه، وبلاگ) همیشه در ستون اصلی می مانند."
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "- پیش فرض جهانی -"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "انیمیشن کارت"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "Card Touch/Click Reaction"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "سرعت انیمیشن کارت (ms)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "مدت زمان انیمیشن بر حسب میلی ثانیه (مثلاً 1200). 0 = استفاده از سرعت جهانی انیمیشن."
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "سرعت واکنش کارت (ms)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "مدت زمان واکنش لمس/کلیک بر حسب میلی ثانیه (مثلاً 800). 0 = از سرعت واکنش جهانی استفاده کنید."
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "حالت رنگ کارت"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "سبک رنگ سفارشی"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "رنگ کارت 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "رنگ کارت 2 / انتهای گرادیان"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "هیچ (غیرفعال)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "سبک"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "یک سبک تقسیم کننده متحرک را انتخاب کنید. برای غیرفعال کردن روی None تنظیم کنید."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "رنگ 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "ارتفاع (px)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "سرعت (ثانیه، کمتر = سریعتر)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "کدورت (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ تقسیم کننده ها / جداکننده های متحرک"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "تقسیم کننده های متحرک برای موقعیت های جهانی. تقسیم‌کننده‌های هر بخش در تنظیمات خود هر بخش قرار دارند (تقسیم‌کننده بالا/پایین)."
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "زیر سربرگ (جهانی)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "بالا پاورقی (جهانی)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "انجمن"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "اعضا"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "برچسب ها"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "تقسیم کننده بالا (قبل از %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "تقسیم کننده پایین (پس از %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "متن نشان"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "عنوان بخش"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "نمایش توضیحات"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "توضیحات بخش"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "خط شیمر شیمر"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "درخشش نئون پالس"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "موج نرم (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "اختلاف منظر دو موج"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "نقطه های راهپیمایی"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "خط تیره های راهپیمایی"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "نوار الماس بلوچی"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "پرتو نور فراگیر"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "میله های اکولایزر"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "چشمک زدن استارفیلد"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "حرکت راه راه اریب"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "زیگزاگ متحرک"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "حباب های بوکه شناور"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "شفق قطبی"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "دوخت گلدوزی (نقطه دار)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "خط اسکنر"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "خط نبض / ضربان قلب"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "دنباله دار دنباله دار"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "دریفت جرقه"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "بلوک های پیکسل اجرا می شوند"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "روبان تاشو"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "شکل‌گیری لبه حباب"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "قوس الکتریکی"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "فلش های روان"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "خطوط کانتور رانش"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "دوار اشکال هندسی"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "نقاط مداری (پینگ پنگ)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "کمرنگ شدن گرادیان"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "تپه های لایه ای (پارالاکس)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "جرقه های در حال افزایش"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "بخش فروشگاه"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "بخش انجمن"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "بخش نمونه کارها"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "بخش وبلاگ"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "بخش موضوعات"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "بخش برچسب ها"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "بخش آرشیو"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "بخش منابع"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "بخش تیم"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "بخش خبرنامه"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "بخش اعضا"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "قبل از %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "بعد از %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "الماس بلوچی (پیش‌فرض)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "شبکه الماس"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "نقطه ها"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "نقطه پولکا (بزرگ)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "خطوط شبکه"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "متقاطع"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "خطوط مورب"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "شورون / زیگزاگ"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "شش ضلعی"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "مثلث ها"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "علائم بعلاوه"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "مربع ها"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "حلقه ها / دایره ها"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "ستاره ها"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "امواج"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "ترازو"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "صلیب بخیه"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "شکل های کنفتی"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "مکعب های ایزومتریک"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "هوندستوت"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "شاه ماهی"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "تخته شطرنجی"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "ترلیس / مراکشی"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "چهار فویل"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "مشبک"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "آجر"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "بافت / سبد"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "دایره های همپوشانی"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "ستاره های چهار نقطه"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "آرگیل"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "امواج ژاپنی سیگایها"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "برگ"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "روزت / گل"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "زیگزاگ (عمودی)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "دسته بندی نشده"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%% تخفیف"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "خاموش"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "مشاهده جزئیات"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "مدیر"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s در %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "نظر شما در انتظار تعدیل است."
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "پاسخ دهید"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "آخرین پست ها"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "نتایج جستجو"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "نتایج برای: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "مشاهده کنید"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "جستجو برای:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "جستجوی پست ها، صفحات..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "جستجو..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "قبلی"
+
+#: single.php:49
+msgid "Next"
+msgstr "بعدی"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "هیچ نتیجه ای یافت نشد"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "با عرض پوزش، هیچ نتیجه ای برای \"%s\" یافت نشد. کلمات کلیدی مختلف را امتحان کنید."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "چیزی پیدا نشد"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "توسط %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "اسلاید قبلی"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "اسلاید بعدی"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "پست ها"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "نظرات"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "با آخرین مقالات، آموزش ها و بینش های صنعت ما به روز بمانید. محتوای تازه به طور منظم تحویل داده می شود."
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "پست های وبلاگ"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "بحث های ویژه"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "بحث ها"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "پاسخ می دهد"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "انجمن ها"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "صنعتگران"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "الگوهای به اشتراک گذاشته شده"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "راهنما امتیاز"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "معنی مخفی دوخت های مختلف سوزن دوزی"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "هنر و تاریخ"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2 ساعت پیش"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "چگونه پارچه های دستباف قدیمی را با خیال راحت تمیز کنیم"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "مراقبت از پارچه"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1 روز پیش"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "نمایشگاه صنعتگران محلی آینده در کویته 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "نمایشگاه ها"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3 روز پیش"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "کدام نخ های رنگی با پارچه های سرمه ای بهتر کار می کنند؟"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "راهنمای طراحی"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1 هفته پیش"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "بهترین مدل های بلوچی برای لباس تابستانی"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2 هفته پیش"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "چگونه اولین پروژه گلدوزی بلوچی خود را شروع کنید"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "آموزش ها"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3 هفته پیش"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "کارگاه های آموزشی"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "موضوعات"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "پاسخ می دهد"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s موضوع · %2$s پاسخ"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "عضو"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "استاد صنعتگر"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "طراح الگو"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "کارشناس گلدوزی"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "هنرمند نساجی"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "سرپرست کارگاه"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "مدیر انجمن"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "ملاقات با همه اعضا →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "در خبرنامه ما مشترک شوید و به روز رسانی را از دست ندهید. محتوای انحصاری، اخبار پروژه، و اطلاعات بینش را در صندوق ورودی خود دریافت کنید."
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "ایمیل خود را وارد کنید..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "مشترک شوید"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "اطلاعات بیشتر"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "هنوز موردی وجود ندارد. به بخش Appearance → Customize → 🖼️ Portfolio بروید و پروژه های خود را اضافه کنید (عنوان، تصویر، پیوند)."
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "نمونه کارها ما"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "پروژه های برجسته"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "نمایش بهترین کارهای ما که سنت را با نوآوری ترکیب می کند. هر پروژه داستان منحصر به فردی از خلاقیت و مهارت را بیان می کند."
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "همه"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "مستندات پروژه"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "مستندات جامع برای کمک به شما برای شروع و استفاده حداکثری از پروژه های ما."
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "صنایع دستی اصیل بلوچی و کالاهای طراحی مدرن را کشف کنید."
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "مشاهده محصول"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "فروشگاه کامل را مرور کنید"

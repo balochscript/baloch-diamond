@@ -4,7 +4,7 @@ Tags: blog, portfolio, custom-colors, custom-logo, custom-menu, featured-images,
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.6.2
+Stable tag: 1.7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,24 @@ Visitors can use the toggle button in the bottom-left corner. As the admin, set 
 Go to **Appearance → Customize → 🛡️ Comment Protection** to strip HTML from comments, reject comments containing links, define a blocked-words list, and set minimum/maximum comment lengths.
 
 == Changelog ==
+
+= 1.7.2 =
+* Tweak: Footer "Powered by" credit is now fixed (non-editable) and "Baloch Diamond Theme" links to https://balochscript.com/balochdiamond.
+* Tweak: Updated theme icon/banner for v1.7.2.
+
+= 1.7.1 =
+* New: 10 hero slider transition effects (fade, slide, zoom, etc.) selectable in the Customizer.
+* New: Card animation system (11 animation styles) and touch/hover reaction effects (10 styles) for blog/portfolio/shop cards with per-context controls, speed, and color settings.
+* New: Product discount badge with 11 visual styles (product-card contexts).
+* New: Animated dividers — 30 styles with 26 placement locations (header/footer/front-page sections), with transparent/no-overlap rendering.
+* New: Geometric background patterns — 35 styles with global controls (style, theme/custom colors, opacity, size, animation type/speed, apply to sections/all/page) plus per-section front-page overrides (12 sections) including animation controls.
+* New: 31 locale translations added/refreshed (`ar,bn_BD,cs_CZ,de_DE,el,es_ES,es_MX,fa_IR,fr_FR,he_IL,hi_IN,hu_HU,id_ID,it_IT,ja,ko_KR,ms_MY,nl_NL,pl_PL,pt_BR,pt_PT,ro_RO,ru_RU,sv_SE,th,tr_TR,uk,ur,vi,zh_CN,zh_TW`) with refreshed POT.
+* Fix: Styled remaining raw/default links in footer block widgets (generic widget/link coverage incl. calendar/tag-cloud/rss/latest posts/comments/loginout) with safe has-bg-image overrides.
+* Fix: Normalized post card image-wrapper anchor and member-card link colors to prevent browser-default link colors.
+* Fix: Search/archive custom pagination (`bd_pagination`) now outputs standard `page-numbers` classes/aria (prevents unstyled pagination links).
+* Fix: `wp_link_pages()` pagination styled as buttons and excluded from content-link underline rule.
+* Fix: Added comment-respond link fallback styling and styled `must_log_in` comment form message.
+* Fix: Per-section/global background pattern now renders over sections with their own background (newsletter/gradient cases) via `> *::before` + isolation/z-index.
 
 = 1.6.2 — Theme Check Compliance =
 * Added: GPL copyright notice in style.css header

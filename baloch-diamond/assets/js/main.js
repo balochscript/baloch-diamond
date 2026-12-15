@@ -39,37 +39,83 @@
     var bdBookmarkUidCounter = 0;
     function bdBuildBookmarkHTML( discount, size ) {
         bdBookmarkUidCounter++;
-        var gradId    = 'bdBookmarkGradMain' + bdBookmarkUidCounter;
-        var sizeClass = ( size === 'sm' ) ? ' bd-bookmark--sm' : '';
-        return '<div class="bd-bookmark' + sizeClass + '" role="img" aria-label="' + discount + '% off">' +
-            '<svg viewBox="0 0 52 76" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
-                '<defs><linearGradient id="' + gradId + '" x1="0" y1="0" x2="0" y2="1">' +
-                    '<stop offset="0%" stop-color="#f43f5e"/>' +
-                    '<stop offset="55%" stop-color="#dc2626"/>' +
-                    '<stop offset="100%" stop-color="#9f1239"/>' +
-                '</linearGradient></defs>' +
-                '<path d="M2,0 H50 V70 L26,52 L2,70 Z" fill="url(#' + gradId + ')"/>' +
-                '<rect x="2" y="0" width="48" height="4" fill="#fbbf24"/>' +
-                '<path d="M2,0 H50 V70 L26,52 L2,70 Z" fill="none" stroke="#fde68a" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.9"/>' +
-                '<g fill="none" stroke="#fde68a" stroke-width="1.1">' +
-                    '<path d="M13,10 L16,14 L13,18 L10,14 Z"/>' +
-                    '<path d="M26,10 L29,14 L26,18 L23,14 Z"/>' +
-                    '<path d="M39,10 L42,14 L39,18 L36,14 Z"/>' +
-                '</g>' +
-                '<g fill="#38bdf8">' +
-                    '<circle cx="13" cy="14" r="1.1"/>' +
-                    '<circle cx="26" cy="14" r="1.1"/>' +
-                    '<circle cx="39" cy="14" r="1.1"/>' +
-                '</g>' +
-                '<text x="26" y="38" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900" font-family="Arial, sans-serif">-' + discount + '%</text>' +
-                '<text x="26" y="47" text-anchor="middle" fill="#fde68a" font-size="6" font-weight="700" letter-spacing="1.2" font-family="Arial, sans-serif">OFF</text>' +
-            '</svg>' +
-        '</div>';
+        var cfg = (window.bdData && window.bdData.discountBadge) ? window.bdData.discountBadge : {};
+        var style = cfg.style || 'bookmark';
+        var pos = cfg.position || 'top-right';
+        var sz = parseInt(cfg.size, 10) || 52;
+        if (size === 'sm' && !cfg.size) sz = 44;
+        var color = cfg.color || '#e11d48';
+        var textc = cfg.text || '#ffffff';
+        var accent = cfg.accent || '#fde68a';
+        var uid = 'bdBM' + bdBookmarkUidCounter;
+        var pct = '-' + discount + '%';
+        var posClass = (pos === 'top-left') ? ' bd-badge--left' : ' bd-badge--right';
+        var styleAttr = '--bd-badge-size:' + sz + 'px;--bd-badge-color:' + color + ';--bd-badge-text:' + textc + ';--bd-badge-accent:' + accent + ';';
+        var inner = '';
+        if (style === 'bookmark') {
+            inner = '<svg viewBox="0 0 52 76" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
+                '<defs><linearGradient id="' + uid + 'g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="' + color + '"/><stop offset="100%" stop-color="' + color + '" stop-opacity="0.72"/></linearGradient></defs>' +
+                '<path d="M2,0 H50 V70 L26,52 L2,70 Z" fill="url(#' + uid + 'g)"/>' +
+                '<rect x="2" y="0" width="48" height="4" fill="' + accent + '"/>' +
+                '<path d="M2,0 H50 V70 L26,52 L2,70 Z" fill="none" stroke="' + accent + '" stroke-width="1.2" stroke-dasharray="3 2" opacity="0.9"/>' +
+                '<g fill="none" stroke="' + accent + '" stroke-width="1.1"><path d="M13,10 L16,14 L13,18 L10,14 Z"/><path d="M26,10 L29,14 L26,18 L23,14 Z"/><path d="M39,10 L42,14 L39,18 L36,14 Z"/></g>' +
+                '<g fill="' + textc + '" fill-opacity="0.7"><circle cx="13" cy="14" r="1.1"/><circle cx="26" cy="14" r="1.1"/><circle cx="39" cy="14" r="1.1"/></g>' +
+                '<text x="26" y="38" text-anchor="middle" fill="' + textc + '" font-size="14" font-weight="900" font-family="Arial, sans-serif">' + pct + '</text>' +
+                '<text x="26" y="47" text-anchor="middle" fill="' + accent + '" font-size="6" font-weight="700" letter-spacing="1.2" font-family="Arial, sans-serif">OFF</text>' +
+            '</svg>';
+        } else if (style === 'ribbon') {
+            inner = '<span class="bd-badge-ribbon"><span class="bd-badge-ribbon__inner">' + pct + ' <small>OFF</small></span></span>';
+        } else if (style === 'seal') {
+            inner = '<span class="bd-badge-seal"><span class="bd-badge-seal__pct">' + pct + '</span><span class="bd-badge-seal__off">OFF</span></span>';
+        } else if (style === 'tag') {
+            inner = '<svg viewBox="0 0 64 86" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
+                '<path d="M12 18 L32 4 L52 18 V78 L12 78 Z" fill="' + color + '"/>' +
+                '<circle cx="32" cy="18" r="5" fill="rgba(0,0,0,0.18)" stroke="' + accent + '" stroke-width="2"/>' +
+                '<path d="M32 4 C32 4 42 -2 48 6" fill="none" stroke="' + accent + '" stroke-width="2" stroke-linecap="round"/>' +
+                '<text x="32" y="48" text-anchor="middle" fill="' + textc + '" font-size="18" font-weight="900" font-family="Arial,sans-serif">' + pct + '</text>' +
+                '<text x="32" y="62" text-anchor="middle" fill="' + accent + '" font-size="8" font-weight="800" letter-spacing="1.5" font-family="Arial,sans-serif">OFF</text>' +
+            '</svg>';
+        } else if (style === 'starburst') {
+            inner = '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
+                '<polygon fill="' + color + '" points="50,2 58,20 78,8 72,28 96,30 78,44 94,64 72,62 68,86 52,70 38,92 34,70 12,78 26,58 4,44 24,36 8,18 30,24"/>' +
+                '<polygon fill="none" stroke="' + accent + '" stroke-width="1.5" opacity="0.6" points="50,10 56,24 72,14 68,30 86,32 72,42 84,58 66,56 64,74 52,62 40,78 38,62 20,68 30,52 14,42 30,36 18,22 34,28"/>' +
+                '<text x="50" y="52" text-anchor="middle" fill="' + textc + '" font-size="20" font-weight="900" font-family="Arial,sans-serif">' + pct + '</text>' +
+                '<text x="50" y="66" text-anchor="middle" fill="' + accent + '" font-size="9" font-weight="800" letter-spacing="1.5" font-family="Arial,sans-serif">OFF</text>' +
+            '</svg>';
+        } else if (style === 'pill') {
+            inner = '<span class="bd-badge-pill">' + pct + ' <span class="bd-badge-pill__off">OFF</span></span>';
+        } else if (style === 'corner-fold') {
+            inner = '<span class="bd-badge-fold"><span class="bd-badge-fold__txt">' + pct + '</span></span>';
+        } else if (style === 'ticket') {
+            inner = '<span class="bd-badge-ticket"><span class="bd-badge-ticket__inner"><span class="bd-badge-ticket__pct">' + pct + '</span><span class="bd-badge-ticket__off">OFF</span></span></span>';
+        } else if (style === 'shield') {
+            inner = '<svg viewBox="0 0 64 74" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
+                '<path d="M32 4 L56 14 V36 C56 52 44 62 32 70 C20 62 8 52 8 36 V14 Z" fill="' + color + '" stroke="' + accent + '" stroke-width="2" stroke-opacity="0.5"/>' +
+                '<path d="M32 10 L50 18 V36 C50 48 41 56 32 62 C23 56 14 48 14 36 V18 Z" fill="none" stroke="' + accent + '" stroke-width="1.2" opacity="0.45"/>' +
+                '<text x="32" y="38" text-anchor="middle" fill="' + textc + '" font-size="16" font-weight="900" font-family="Arial,sans-serif">' + pct + '</text>' +
+                '<text x="32" y="50" text-anchor="middle" fill="' + accent + '" font-size="7" font-weight="800" letter-spacing="1.5" font-family="Arial,sans-serif">OFF</text>' +
+            '</svg>';
+        } else if (style === 'flag') {
+            inner = '<svg viewBox="0 0 58 82" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
+                '<path d="M4 0 H54 V68 L29 54 L4 68 Z" fill="' + color + '"/>' +
+                '<path d="M4 0 H54 V6 H4 Z" fill="rgba(0,0,0,.18)"/>' +
+                '<path d="M4 0 H54 V68 L29 54 L4 68 Z" fill="none" stroke="' + accent + '" stroke-width="1.2" opacity="0.45"/>' +
+                '<text x="29" y="34" text-anchor="middle" fill="' + textc + '" font-size="18" font-weight="900" font-family="Arial,sans-serif">' + pct + '</text>' +
+                '<text x="29" y="48" text-anchor="middle" fill="' + accent + '" font-size="8" font-weight="800" letter-spacing="1.5" font-family="Arial,sans-serif">OFF</text>' +
+            '</svg>';
+        } else if (style === 'rosette') {
+            inner = '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">' +
+                '<path d="M50 18 L58 6 L66 18 L78 14 L74 28 L90 34 L78 44 L84 58 L70 56 L64 72 L50 62 L36 72 L30 56 L16 58 L22 44 L10 34 L26 28 L22 14 L34 18 Z" fill="' + color + '"/>' +
+                '<circle cx="50" cy="44" r="20" fill="' + color + '" stroke="' + accent + '" stroke-width="2" stroke-opacity="0.55"/>' +
+                '<circle cx="50" cy="44" r="16" fill="none" stroke="' + accent + '" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.45"/>' +
+                '<text x="50" y="43" text-anchor="middle" fill="' + textc + '" font-size="16" font-weight="900" font-family="Arial,sans-serif">' + pct + '</text>' +
+                '<text x="50" y="55" text-anchor="middle" fill="' + accent + '" font-size="7" font-weight="800" letter-spacing="1.5" font-family="Arial,sans-serif">OFF</text>' +
+                '<path d="M40 62 L34 92 L50 82 L66 92 L60 62" fill="' + color + '" fill-opacity="0.75"/>' +
+            '</svg>';
+        }
+        return '<div class="bd-discount-badge' + posClass + ' bd-badge--' + style + '" style="' + styleAttr + '" role="img" aria-label="' + discount + '% off" data-bd-badge="' + style + '">' + inner + '</div>';
     }
-
-
-    // ================================================================
-    //  1. NOTIFICATION SYSTEM
+    window.bdBuildDiscountBadgeHTML = bdBuildBookmarkHTML;
     // ================================================================
     var notifyTimer = null;
 
@@ -103,15 +149,31 @@
         total: 0,
         interval: null,
         delay: 5000,
-        touchStartX: 0,
+        speed: 800,
+        autoplay: true,
+        effect: 'fade',
+        _cleanup: null,
 
         init: function() {
             var heroSlider = $( '#heroSlider' );
             if ( ! heroSlider ) return;
 
             this.total = parseInt( heroSlider.getAttribute( 'data-total' ) ) || 0;
-
             if ( this.total <= 0 ) return;
+
+            this.effect   = heroSlider.getAttribute( 'data-effect' ) || 'fade';
+            this.speed    = parseInt( heroSlider.getAttribute( 'data-speed' ), 10 ) || 800;
+            this.delay    = parseInt( heroSlider.getAttribute( 'data-delay' ), 10 ) || 5000;
+            this.autoplay = heroSlider.getAttribute( 'data-autoplay' ) !== '0';
+
+            // Expose for Customizer live preview
+            this._hero = heroSlider;
+
+            // Ensure first slide is active
+            var slides = $$( '.slide' );
+            if ( slides.length && ! heroSlider.querySelector( '.slide.active' ) ) {
+                slides[0].classList.add( 'active' );
+            }
 
             // Start autoplay
             this.startAutoplay();
@@ -136,8 +198,9 @@
             var dots = $$( '.slider-dot' );
             dots.forEach( function( dot ) {
                 dot.addEventListener( 'click', function() {
-                    var slideIndex = parseInt( this.getAttribute( 'data-slide' ) );
-                    slider.goTo( slideIndex );
+                    var slideIndex = parseInt( this.getAttribute( 'data-slide' ), 10 );
+                    var dir = slideIndex > slider.current ? 1 : -1;
+                    slider.goTo( slideIndex, dir );
                     slider.resetAutoplay();
                 } );
             } );
@@ -182,48 +245,88 @@
             } );
         },
 
-        goTo: function( n ) {
+        goTo: function( n, dir ) {
             var slides = $$( '.slide' );
             var dots   = $$( '.slider-dot' );
 
             if ( slides.length === 0 ) return;
 
+            var total = this.total;
+            var prevIndex = this.current;
+
             // Wrap around
-            if ( n >= this.total ) n = 0;
-            if ( n < 0 ) n = this.total - 1;
+            if ( n >= total ) n = 0;
+            if ( n < 0 ) n = total - 1;
+
+            if ( n === prevIndex ) return;
+
+            var direction = dir || ( n > prevIndex ? 1 : -1 );
+            // wrap detection
+            if ( prevIndex === total - 1 && n === 0 ) direction = 1;
+            if ( prevIndex === 0 && n === total - 1 ) direction = -1;
+            var dirClass = direction === -1 ? 'is-prev' : 'is-next';
 
             this.current = n;
 
+            // clean classes
             slides.forEach( function( s ) {
-                s.classList.remove( 'active' );
+                s.classList.remove( 'is-prev', 'is-next', 'no-trans' );
+                // keep was-active only for the previous one
+                if ( s !== slides[ prevIndex ] ) {
+                    s.classList.remove( 'was-active' );
+                }
             } );
 
-            dots.forEach( function( d ) {
-                d.classList.remove( 'active' );
-            } );
-
-            if ( slides[ this.current ] ) {
-                slides[ this.current ].classList.add( 'active' );
+            // prepare incoming slide for prev direction
+            if ( direction === -1 ) {
+                slides[ n ].classList.add( 'no-trans', 'is-prev' );
+                // force reflow
+                void slides[ n ].offsetHeight;
+                slides[ n ].classList.remove( 'no-trans' );
+            } else {
+                slides[ n ].classList.add( 'is-next' );
             }
 
+            // mark previous
+            slides[ prevIndex ].classList.remove( 'active' );
+            slides[ prevIndex ].classList.add( 'was-active', dirClass );
+
+            // activate new
+            slides[ n ].classList.add( 'active', dirClass );
+
+            // dots
+            dots.forEach( function( d ) { d.classList.remove( 'active' ); } );
             if ( dots[ this.current ] ) {
                 dots[ this.current ].classList.add( 'active' );
             }
+
+            // cleanup
+            clearTimeout( this._cleanup );
+            var speed = this.speed || 800;
+            var newIndex = n;
+            this._cleanup = setTimeout( function() {
+                slides.forEach( function( s, idx ) {
+                    if ( idx !== newIndex ) {
+                        s.classList.remove( 'was-active', 'is-prev', 'is-next', 'no-trans' );
+                    } else {
+                        s.classList.remove( 'is-prev', 'is-next', 'no-trans' );
+                    }
+                } );
+            }, speed + 120 );
         },
 
         change: function( dir ) {
-            this.goTo( this.current + dir );
+            this.goTo( this.current + dir, dir );
             this.resetAutoplay();
         },
 
         startAutoplay: function() {
             var self = this;
-
             if ( this.total <= 1 ) return;
-
+            if ( ! this.autoplay ) return;
             this.stopAutoplay();
             this.interval = setInterval( function() {
-                self.goTo( self.current + 1 );
+                self.goTo( self.current + 1, 1 );
             }, this.delay );
         },
 
@@ -237,9 +340,37 @@
         resetAutoplay: function() {
             this.stopAutoplay();
             this.startAutoplay();
+        },
+
+        applySettings: function( opts ) {
+            if ( ! this._hero ) return;
+            if ( opts.effect ) {
+                var fxClasses = ['bd-fx-fade','bd-fx-slide','bd-fx-slidev','bd-fx-zoom','bd-fx-book','bd-fx-cube','bd-fx-cards','bd-fx-cover','bd-fx-parallax','bd-fx-ken'];
+                fxClasses.forEach( function( c ) { slider._hero.classList.remove( c ); } );
+                this._hero.classList.add( 'bd-fx-' + opts.effect );
+                this._hero.setAttribute( 'data-effect', opts.effect );
+                this.effect = opts.effect;
+            }
+            if ( typeof opts.speed !== 'undefined' ) {
+                this.speed = parseInt( opts.speed, 10 ) || 800;
+                this._hero.style.setProperty( '--bd-slider-speed', this.speed + 'ms' );
+                this._hero.setAttribute( 'data-speed', String( this.speed ) );
+            }
+            if ( typeof opts.delay !== 'undefined' ) {
+                this.delay = parseInt( opts.delay, 10 ) || 5000;
+                this._hero.setAttribute( 'data-delay', String( this.delay ) );
+                this.resetAutoplay();
+            }
+            if ( typeof opts.autoplay !== 'undefined' ) {
+                this.autoplay = !!opts.autoplay;
+                this._hero.setAttribute( 'data-autoplay', this.autoplay ? '1' : '0' );
+                if ( this.autoplay ) { this.startAutoplay(); } else { this.stopAutoplay(); }
+            }
         }
     };
 
+    // Expose for Customizer live preview
+    window.bdSlider = slider;
 
     // ================================================================
     //  3. MOBILE MENU

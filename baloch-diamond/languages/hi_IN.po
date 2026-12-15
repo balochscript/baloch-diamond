@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Hindi (hi_IN)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Hindi\nLanguage: hi_IN\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Hindi\nLanguage: hi_IN\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "रेगिस्तान में खो गया"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "आप जिस पृष्ठ की तलाश कर रहे हैं वह विशाल बालोची रेगिस्तान में भटक गया है। आइए हम आपको घर वापस लाने में मार्गदर्शन करें।"
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "घर वापस"
+
+#: archive.php:20
+msgid "Category"
+msgstr "श्रेणी"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "टैग"
+
+#: archive.php:53
+msgid "Author"
+msgstr "लेखक"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "वार्षिक पुरालेख"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "मासिक पुरालेख"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "दैनिक पुरालेख"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "पुरालेख"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "टिप्पणियाँ बंद हैं।"
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "एक टिप्पणी छोड़ें"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "टिप्पणी करने वाले पहले व्यक्ति बनें"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← उत्तर रद्द करें"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "आपका नाम*"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "आपका ईमेल*"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "वेबसाइट (वैकल्पिक)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "अपनी टिप्पणी लिखें..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "%s के रूप में लॉग इन किया गया."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "लॉग आउट?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "टिप्पणी पोस्ट करें"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "बालोची सुईवर्क कलात्मकता की शाश्वत सुंदरता से प्रेरित एक प्रीमियम वर्डप्रेस थीम। जहां परंपरा आधुनिक वेब डिज़ाइन उत्कृष्टता से मिलती है।"
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {वर्ष} बलूच हीरा. प्रेम और विरासत से निर्मित।"
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "वर्डप्रेस और बलूच डायमंड थीम द्वारा संचालित।"
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "त्वरित लिंक"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "हमसे जुड़ें"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "संसाधन"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "संपर्क करें"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "घर"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "बलूच डायमंड द्वारा 💎 से तैयार किया गया। सर्वाधिकार सुरक्षित।"
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "थीम टॉगल करें"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "बाएँ साइडबार अनुभाग"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "दाएँ साइडबार अनुभाग"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "प्राथमिक मेनू"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "फ़ुटर मेनू"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "घर"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "ब्लॉग"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "बलूच हीरा:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "सर्वोत्तम अनुभव के लिए, एक स्थिर फ्रंट पेज और एक पोस्ट पेज (उदाहरण के लिए \"ब्लॉग\") सेट करें ताकि \"सभी पोस्ट देखें\" बटन का एक गंतव्य हो।"
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "सेटिंग्स → रीडिंग पर जाएं"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "ख़ारिज करें"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "आपकी टिप्पणी बहुत छोटी है. कृपया कम से कम %d अक्षर लिखें."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "टिप्पणी अस्वीकृत"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "आपकी टिप्पणी बहुत लम्बी है। कृपया इसे %d वर्णों के अंतर्गत रखें."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "इस साइट पर लिंक वाली टिप्पणियों की अनुमति नहीं है।"
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "आपकी टिप्पणी में ऐसे शब्द हैं जिनकी इस साइट पर अनुमति नहीं है।"
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "हीरा ढाल"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "कढ़ाई किया हुआ बॉर्डर"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "डायमंड सीटीए बैनर"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "बलूच डायमंड शैली में ग्रेडिएंट हेडिंग और बटन वाला कॉल-टू-एक्शन बैनर।"
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "जहां परंपरा आधुनिक डिजाइन से मिलती है"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "हर विवरण में बुनी गई प्रामाणिक शिल्प कौशल की खोज करें।"
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "अभी अन्वेषण करें"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "पोस्ट, प्रोजेक्ट, दस्तावेज़ खोजें..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "का कोई परिणाम नहीं मिला"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "नेविगेशन"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "पूर्ण पुरालेख देखें"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "पादलेख कॉलम 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "पाद लेख कॉलम 1 में विजेट"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "पाद लेख स्तम्भ 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "पाद लेख कॉलम 2 में विजेट"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "पाद लेख स्तम्भ 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "पाद लेख कॉलम 3 में विजेट"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "कृपया एक मान्य ईमेल पता प्रविष्ट करें।"
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "आप पहले से ही सब्सक्राइब हो!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "सदस्यता सूची भरी हुई है. कृपया साइट स्वामी से संपर्क करें."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "सदस्यता लेने के लिए धन्यवाद!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "और पढ़ें"
+
+#: header.php:74
+msgid "Search"
+msgstr "खोजें"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "प्राथमिक नेविगेशन"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "खाता"
+
+#: header.php:144
+msgid "Cart"
+msgstr "गाड़ी"
+
+#: header.php:156
+msgid "Menu"
+msgstr "मेनू"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "मेनू बंद करें"
+
+#: header.php:205
+msgid "Close search"
+msgstr "खोज बंद करें"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "ब्लॉग"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "नवीनतम अपडेट"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "हमारे नवीनतम लेखों, ट्यूटोरियल और उद्योग अंतर्दृष्टि से अपडेट रहें।"
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "नई"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "पुराना"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "कोई पोस्ट नहीं मिली"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "ऐसा लगता है कि आप जो खोज रहे हैं वह हमें नहीं मिल सका। शायद खोज से मदद मिल सकती है."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "कोई नहीं"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "ग्लो पल्स बॉर्डर"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "घूर्णनशील ढाल सीमा"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "शिमर स्वीप"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "तैरना / उड़ना"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "बॉर्डर ड्रा (ऑटो लूप)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "नियॉन डैश बॉर्डर"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3डी रॉक/झुकाव"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "पल्स रिंग"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "कोने का उच्चारण"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "क्रमिक सीमा प्रवाह"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "शूटिंग स्टार (ट्रेल)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "तरंग टैप"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "दबाएँ और पॉप करें"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "फ़्लिप पीक"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "चमक फूटना"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "हिलाना"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "पॉप घुमाएँ"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "बॉर्डर फ़्लैश"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "ऊपर उछाल"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "टिल्ट प्रेस"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "चिंगारी फूटना"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "पोस्ट कार्ड (ब्लॉग/संग्रह)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "संबंधित पोस्ट कार्ड"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "पोर्टफोलियो/प्रोजेक्ट कार्ड"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "विषय/श्रेणी कार्ड"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "टीम कार्ड"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "दुकान/उत्पाद कार्ड"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "फोरम/विषय कार्ड"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "संसाधन/डॉक्टर कार्ड"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "सदस्य कार्ड"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "पुरालेख कार्ड"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 कार्ड एनीमेशन (बलूच डायमंड)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— अनुभाग/वैश्विक सेटिंग का उपयोग करें —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "एनीमेशन"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "प्रतिक्रिया को स्पर्श/क्लिक करें"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "एनिमेशन स्पीड (एमएस)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "एनीमेशन अवधि मिलीसेकंड में (जैसे 1200)। 0 = अनुभाग/वैश्विक एनीमेशन गति का उपयोग करें।"
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "प्रतिक्रिया गति (एमएस)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "स्पर्श/क्लिक प्रतिक्रिया अवधि मिलीसेकंड में (जैसे 800)। 0 = अनुभाग/वैश्विक प्रतिक्रिया गति का उपयोग करें।"
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "रंग मोड"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— वैश्विक सेटिंग का उपयोग करें —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "थीम पैलेट (प्राथमिक/माध्यमिक)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "कस्टम रंग"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "रंग शैली"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "ग्रेडियंट (2 रंग)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "एकल रंग"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "रंग 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "रंग 2 (ढाल)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "ये सेटिंग्स इस पोस्ट के कार्ड पर, जहां भी यह दिखाई देता है, लागू होती हैं।"
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 बलूच डायमंड सेटिंग्स"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 रंग और प्रीसेट"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "रंग पूर्व निर्धारित"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "डिफ़ॉल्ट (आकाश + नारंगी)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "महासागर (नीला + सियान)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "रेगिस्तान (नारंगी + लाल)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "हरे जंगल)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "रॉयल (बैंगनी + गुलाबी)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨कस्टम रंग (नीचे सेट करें)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "प्राथमिक रंग"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "बटन, लिंक और एक्सेंट के लिए उपयोग किया जाता है।"
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "द्वितीयक रंग"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "होवर स्थिति और हाइलाइट्स के लिए उपयोग किया जाता है।"
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "स्लाइडर पाठ छाया रंग"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "मुख्य नायक स्लाइडर शीर्षकों के लिए एक कस्टम छाया रंग चुनें।"
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "बालोची कढ़ाई सजावट सक्षम करें"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "पारंपरिक बलूच सुईवर्क सिलाई पैटर्न के साथ साइट पर प्रत्येक ग्रेडिएंट लाइन, बार और बटन (बटन, डिवाइडर, बैज, डार्क-मोड टॉगल, पेजिनेशन इत्यादि) को सजाता है।"
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "कढ़ाई धागे का रंग 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "प्राथमिक सिलाई/धागे का रंग (धराशायी रनिंग-सिलाई लाइन के लिए उपयोग किया जाता है)।"
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "कढ़ाई धागे का रंग 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "द्वितीयक सिलाई रंग (छोटे हीरे के रूपांकनों के लिए उपयोग किया जाता है)।"
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 टाइपोग्राफी और फ़ॉन्ट्स"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "प्राथमिक फ़ॉन्ट (मुख्य पाठ)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "कस्टम अपलोड (नीचे देखें)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "कस्टम प्राथमिक फ़ॉन्ट अपलोड करें"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "मुख्य पाठ के लिए .woff2 फ़ाइल अपलोड करें। उपयोग करने के लिए ऊपर \"कस्टम अपलोड\" चुनें।"
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "शीर्षक फ़ॉन्ट"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "कस्टम शीर्षक फ़ॉन्ट अपलोड करें"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "शीर्षकों के लिए .woff2 फ़ाइल अपलोड करें। उपयोग करने के लिए ऊपर \"कस्टम अपलोड\" चुनें।"
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "आरटीएल फ़ॉन्ट (फ़ारसी / अरबी / बालोची)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "फ़ारसी, बलोची, अरबी और अन्य दाएँ-से-बाएँ (RTL) लिपियों के लिए फ़ॉन्ट परिवार का चयन करें।"
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "कस्टम आरटीएल फ़ॉन्ट अपलोड करें"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "अपनी कस्टम फ़ॉन्ट फ़ाइल अपलोड करें (अनुशंसित: .woff2)। केवल तभी काम करता है जब ऊपर \"कस्टम अपलोड\" चुना गया हो।"
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀उन्नत मुख्य विशेषताएं"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "एनिमेटेड नीडलवर्क पैटर्न सक्षम करें"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "धीमी, सुंदर सिलाई पृष्ठभूमि स्क्रॉल एनिमेशन को सक्रिय करने के लिए जांचें।"
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "पृष्ठभूमि पैटर्न शैली"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "अनुभाग पृष्ठभूमि में प्रयुक्त ज्यामितीय रूपांकन पैटर्न चुनें (पोर्टफोलियो/टीम जैसे बालोची-पैटर्न क्षेत्र, और वैकल्पिक रूप से सभी अनुभाग/पृष्ठ)।"
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "पैटर्न रंग मोड"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "थीम पैलेट आपकी थीम के प्राथमिक/द्वितीयक रंगों का उपयोग करता है। पैटर्न रंग मैन्युअल रूप से चुनने के लिए कस्टम पर स्विच करें।"
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "पैटर्न रंग 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "पैटर्न रंग मोड कस्टम होने पर उपयोग किया जाता है।"
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "पैटर्न रंग 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "पैटर्न अपारदर्शिता (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = अदृश्य, 100 = पूर्णतः दृश्यमान। डिफ़ॉल्ट 15% (सूक्ष्म, मूल के समान)।"
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "पैटर्न का आकार (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "पैटर्न स्केल/स्पेसिंग (10-300px) को नियंत्रित करता है।"
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "पैटर्न एनीमेशन गति (सेकंड)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "निचला = तेज़। एनिमेटेड नीडलवर्क पैटर्न सक्षम होने पर उपयोग किया जाता है।"
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "पैटर्न लागू करें"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "जहां चयनित पैटर्न दिखाई देता है."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "केवल पैटर्न अनुभाग (पोर्टफोलियो/टीम/डिफ़ॉल्ट)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "सभी मुखपृष्ठ अनुभाग"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "संपूर्ण पृष्ठ पृष्ठभूमि"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "स्केलेटन शिमर लोडिंग सक्षम करें"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "धीमे नेटवर्क पर अत्यधिक अनुकूलित सामग्री ब्लॉक संक्रमण का अनुकरण करें।"
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 हेडर सेटिंग्स"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "हेडर सेंटर डिस्प्ले"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "केवल साइट चिह्न"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "चिह्न + साइट शीर्षक"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "चिह्न + शीर्षक + विवरण"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "केवल शीर्षक (कोई चिह्न नहीं)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "शीर्षक + विवरण (कोई चिह्न नहीं)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "हेडर पृष्ठभूमि प्रकार"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "डिफ़ॉल्ट (थीम पृष्ठभूमि)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "ठोस रंग"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "ढाल"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "कस्टम छवि"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "हेडर पृष्ठभूमि छवि"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "ऊपर \"कस्टम छवि\" चयनित होने पर उपयोग किया जाता है।"
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "हेडर छवि ओवरले रंग"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "लोगो/मेनू को पठनीय बनाए रखने के लिए हेडर छवि के ऊपर एक अर्ध-पारदर्शी टिंट लगाया गया है।"
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "हेडर पृष्ठभूमि रंग"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "\"सॉलिड कलर\" चयनित होने पर उपयोग किया जाता है।"
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "ढाल रंग 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "\"ग्रेडियंट\" चयनित होने पर उपयोग किया जाता है।"
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "ढाल रंग 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "ढाल दिशा"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "ऊपर से नीचे"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "बाएं से दाएं"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "विकर्ण (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "नीचे से ऊपर तक"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "दाएं से बाएं"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "विकर्ण (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ हीरो स्लाइडर"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "स्लाइडर की ऊंचाई"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "हीरो स्लाइडर के लिए पूर्व निर्धारित ऊंचाई चुनें (उत्तरदायी और उपयोग में आसान)।"
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "छोटा - 120px"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "बहुत छोटा - 180px"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "छोटा फिक्स्ड - 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "कॉम्पैक्ट - 300px"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "संकीर्ण - 360px"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "पतला - स्क्रीन का 20%"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "लघु - स्क्रीन का 25%"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "मिनी - स्क्रीन का 30%"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "छोटी - स्क्रीन का 35%"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "मध्यम-छोटा - स्क्रीन का 40%"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "मध्यम - स्क्रीन का 50%"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "डिफ़ॉल्ट - 55% स्क्रीन"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "बड़ी - 65% स्क्रीन"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "अतिरिक्त बड़ी - 75% स्क्रीन"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "पूर्ण स्क्रीन - 100% स्क्रीन"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "फिक्स्ड - 400 पिक्सल"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "फिक्स्ड - 500 पिक्सेल"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "फिक्स्ड - 600 पिक्सेल"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "फिक्स्ड - 700 पिक्सेल"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 स्लाइड संक्रमण प्रभाव"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "चुनें कि स्लाइडें कैसे बदलती हैं. आप कस्टमाइज़र में चयनित प्रभाव का पूर्वावलोकन कर सकते हैं।"
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "फीका (क्लासिक)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "क्षैतिज स्लाइड करें"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "लंबवत स्लाइड"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "ज़ूम करें"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "पुस्तक/पृष्ठ पलटें"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "घन 3डी"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "कार्ड"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "आवरण प्रवाह"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "लंबन"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "केन बर्न्स + फ़ेड"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ संक्रमण गति (एमएस)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "स्लाइड ट्रांज़िशन एनीमेशन कितनी तेजी से चलता है. निचला = तेज़।"
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ ऑटो प्ले स्लाइड"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ ऑटो प्ले विलंब (एमएस)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "स्विच करने से पहले प्रत्येक स्लाइड कितनी देर तक रुकती है (जब ऑटो प्ले चालू हो)।"
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 टेक्स्ट ओवरले रंग"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "स्लाइड शीर्षक/अंश के पीछे का ग्रेडिएंट रंग। डिफ़ॉल्ट काला है; रंगीन लुक के लिए अपने ब्रांड का रंग आज़माएँ।"
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ टेक्स्ट ओवरले ताकत (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = पूर्णतः पारदर्शी (बिल्कुल कोई बैंड नहीं), 100 = ठोस रंग। डिफ़ॉल्ट 80. स्वतंत्र रूप से फ़ाइन-ट्यून करें - शीर्षक टेक्स्ट छाया कम मानों पर टेक्स्ट को पढ़ने योग्य रखता है।"
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "स्लाइडर स्रोत"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "हाल के पोस्ट (विशेष रुप से प्रदर्शित छवि के साथ)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "कस्टम चयनित पोस्ट/पेज"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "स्लाइडों की संख्या (हाल की)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "अधिकतम 7 स्लाइड."
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— कोई पोस्ट या पेज चुनें —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(पेज)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "स्लाइड %d - पोस्ट/पेज चुनें"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "किसी भी प्रकाशित पोस्ट या पेज का चयन करें. विशेष रुप से प्रदर्शित छवियों वाले पोस्ट को प्राथमिकता दी जाती है। ★ इसका मतलब है कि इसमें एक छवि है."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ दुकान शोकेस (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "प्रीमियम बाज़ार"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "कारीगर संग्रह"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "हाथ से कढ़ाई किए गए परिधान, प्रामाणिक बलूच शिल्प और बारीकियों पर विशेष ध्यान देकर बनाए गए आधुनिक डिजाइनर सामानों का अन्वेषण करें।"
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "उत्पाद प्रदर्शन शैली"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "ग्रिड लेआउट (कार्ड)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "क्षैतिज स्क्रॉल करने योग्य स्लाइडर (आरटीएल / एलटीआर अनुकूल)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "एकल बड़ा कार्ड + नेविगेशन बटन"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "मुख्य डिस्प्ले चुनें. सभी लेआउट वास्तविक उत्पाद डेटा (छवि, मूल्य, छूट, रेटिंग) खींचते हैं।"
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "उत्पाद शोकेस फ़िल्टर"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "नये आगमन/हाल के उत्पाद"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "बिक्री पर (छूट वाले उत्पाद)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "विशेष उत्पाद (अनुशंसित)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "सर्वाधिक बिकने वाले/लोकप्रिय उत्पाद"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "दिखाने के लिए उत्पादों की संख्या"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "- कोई नहीं / खाली -"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "कस्टम उत्पाद %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "इस कार्ड स्थिति के लिए एक उत्पाद का चयन करें."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "डिस्काउंट बैज शैली"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "बिक्री उत्पादों पर दिखाए गए डिस्काउंट बैज आकार/शैली चुनें।"
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "बुकमार्क (वर्तमान)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "विकर्ण कोने का रिबन"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "गोल सील"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "टैग लटकाओ"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "स्टारबर्स्ट स्टिकर"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "गोली बिल्ला"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "मुड़ा हुआ कोना"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "टिकट/कूपन"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "शील्ड बैज"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "लटका हुआ झंडा"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "रोसेट/पदक"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "डिस्काउंट बैज स्थिति"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "शीर्ष दाएँ"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "शीर्ष बाएँ"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "डिस्काउंट बैज आकार (पीएक्स)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "बैज का आकार नियंत्रित करता है. अनुशंसित: 40-80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "डिस्काउंट बैज रंग"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "डिस्काउंट बैज टेक्स्ट रंग"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "डिस्काउंट बैज एक्सेंट रंग"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "उत्पाद कार्ड"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝ब्लॉग अनुभाग"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "नवीनतम अंतर्दृष्टि"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "स्टूडियो से"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "बालोची कला और आधुनिक डिज़ाइन की दुनिया से कहानियाँ, ट्यूटोरियल और प्रेरणा।"
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "अनुभाग बैज दिखाएँ"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "अनुभाग शीर्षक दिखाएँ"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "\"और पढ़ें\" बटन पाठ"
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "फ़ीचर्ड छवि दिखाएँ"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "छवि पर दिनांक बैज दिखाएँ"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "लेखक का नाम दिखाएँ"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "टिप्पणी संख्या दिखाएँ"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "श्रेणी बैज दिखाएँ"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "पोस्ट अंश दिखाएँ"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "\"और पढ़ें\" बटन दिखाएँ"
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "पोस्ट कार्ड"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "संबंधित पोस्ट"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 ब्लॉग पेजिनेशन मोड"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "चुनें कि विज़िटर ब्लॉग अनुभाग में अधिक पोस्ट कैसे ब्राउज़ करते हैं। \"क्रमांकित\" मानक वर्डप्रेस तरीका है और इसके लिए किसी अतिरिक्त पेज की आवश्यकता नहीं है - पुराने पोस्ट /पेज/2/, /पेज/3/ इत्यादि पर पहुंच योग्य हैं।"
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 क्रमांकित - मुख पृष्ठ पर मानक वर्डप्रेस पृष्ठांकन (कोई अतिरिक्त पृष्ठ की आवश्यकता नहीं)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 पुरालेख लिंक - ब्लॉग संग्रह पृष्ठ के लिए बटन लिंक (सेटिंग्स → रीडिंग में एक पोस्ट पृष्ठ की आवश्यकता है)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ अधिक लोड करें - AJAX बटन इनलाइन अधिक पोस्ट लोड करता है (कोई पृष्ठ ताज़ा नहीं)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "\"सभी पोस्ट देखें\" लिंक दिखाएँ"
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "ब्लॉग संग्रह पृष्ठ के लिंक. सेटिंग्स → रीडिंग पर जाएं और ब्लॉग यूआरएल को कॉन्फ़िगर करने के लिए एक \"पोस्ट पेज\" सेट करें। थीम सक्रियण पर एक \"ब्लॉग\" पृष्ठ स्वचालित रूप से बन जाता है।"
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "सभी पोस्ट देखें"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "\"सभी पोस्ट देखें\" लिंक टेक्स्ट"
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "अधिक पोस्ट लोड करें"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "\"अधिक लोड करें\" बटन पाठ"
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "लोड हो रहा है..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "\"लोड हो रहा है\" पाठ"
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "दिखाने के लिए और कोई पोस्ट नहीं"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "\"कोई और पोस्ट नहीं\" संदेश"
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "सभी पोस्ट लोड होने पर दिखाया जाता है. एक पुरालेख लिंक नीचे दिखाई देता है."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ पोर्टफोलियो अनुभाग"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "हमारा काम"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "उत्कृष्ट कृतियाँ एवं परियोजनाएँ"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "हमारे बेहतरीन हस्तशिल्प कार्य और रचनात्मक सहयोग का एक क्यूरेटेड चयन।"
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "लेआउट शैली"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "ग्रिड (कार्ड)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "चिनाई (Pinterest-शैली)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "क्षैतिज स्लाइडर"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "ग्रिड कॉलम"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 कॉलम"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 कॉलम (डिफ़ॉल्ट)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 कॉलम"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "दिखाने के लिए परियोजनाओं की संख्या"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "श्रेणी फ़िल्टर टैब दिखाएँ"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "विज़िटरों को श्रेणी के आधार पर प्रोजेक्ट फ़िल्टर करने देने के लिए फ़िल्टर टैब प्रदर्शित करें।"
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "कार्डों पर होवर ओवरले दिखाएं"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "कार्ड होवर पर शीर्षक/श्रेणी ओवरले दिखाएं।"
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "\"सभी देखें\" बटन दिखाएँ"
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "सभी प्रोजेक्ट देखें"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "\"सभी देखें\" बटन पाठ"
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "\"सभी देखें\" बटन यूआरएल"
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "सभी देखें बटन के लिए लिंक. पोर्टफ़ोलियो पृष्ठ URL का उपयोग करने के लिए इसे खाली छोड़ दें।"
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "अनुभाग पृष्ठभूमि रंग"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "पोर्टफ़ोलियो अनुभाग के लिए कस्टम पृष्ठभूमि रंग। डिफ़ॉल्ट थीम का उपयोग करने के लिए इसे खाली छोड़ दें."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "कार्ड शैली"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "छाया कार्ड (उन्नत)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "बॉर्डर वाला कार्ड"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "समतल (कोई सीमा/छाया नहीं)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "कांच का प्रभाव"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "छवि पहलू अनुपात"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "वर्ग (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "लैंडस्केप (4:3) - डिफ़ॉल्ट"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "वाइडस्क्रीन (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "पोर्ट्रेट (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "कार्ड पर प्रोजेक्ट शीर्षक दिखाएँ"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "कार्ड पर प्रोजेक्ट श्रेणी/टैग दिखाएं"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "प्रोजेक्ट अंश/विवरण दिखाएँ"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "पोर्टफोलियो सामग्री स्रोत"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "नीचे अपनी खुद की परियोजनाओं को परिभाषित करने के लिए \"कस्टम आइटम (स्टैंडअलोन)\" चुनें - वर्डप्रेस पोस्ट से पूरी तरह स्वतंत्र। \"वर्डप्रेस पोस्ट\" केवल तभी चुनें यदि आप प्रकाशित पोस्ट को स्वचालित रूप से खींचना चाहते हैं।"
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ कस्टम आइटम - नीचे परिभाषित (स्टैंडअलोन, अनुशंसित)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "वर्डप्रेस पोस्ट (विशेष रुप से प्रदर्शित छवि के साथ प्रकाशित पोस्ट को स्वतः खींचें)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "आइटम %d - शीर्षक"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "आइटम %d - श्रेणी / टैग"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "आइटम %d - संक्षिप्त विवरण"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "आइटम %d - छवि"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "आइटम %d - लिंक यूआरएल"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "आइटम %d - नए टैब में लिंक खोलें"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "प्रोजेक्ट कार्ड"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥टीम अनुभाग"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "कारीगर"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "हमारे मास्टर्स से मिलें"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "प्रत्येक सिलाई और रचना के पीछे प्रतिभाशाली शिल्पकार और डिजाइनर होते हैं।"
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "ग्रिड कार्ड"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "सूची (फोटो + जानकारी)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "समतल (न्यूनतम)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "फोटो आकार"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "घेरा"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "चौकोर"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "गोल आयत"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "भूमिका/स्थिति दिखाएँ"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "लघु जीवनी दिखाएँ"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "कार्डों पर सामाजिक लिंक दिखाएं"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "टीम अनुभाग के लिए कस्टम पृष्ठभूमि रंग. थीम डिफ़ॉल्ट के लिए खाली छोड़ें."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "सदस्य %d - नाम"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "सदस्य %d - भूमिका/पद"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "सदस्य %d - लघु जीवनी"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "सदस्य %d - फोटो"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "सदस्य %d - ट्विटर यूआरएल"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "सदस्य %d - लिंक्डइन यूआरएल"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "सदस्य %d - इंस्टाग्राम यूआरएल"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "सदस्य %d - प्रोफ़ाइल/पोर्टफोलियो यूआरएल"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "कार्ड को क्लिक न करने योग्य बनाने के लिए इसे खाली छोड़ दें।"
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 संसाधन अनुभाग"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "सीखें और बढ़ें"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "निःशुल्क मार्गदर्शिकाएँ एवं डाउनलोड"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "आपको पारंपरिक और आधुनिक तकनीकों में महारत हासिल करने में मदद करने के लिए मुफ्त ट्यूटोरियल, टेम्पलेट और डाउनलोड करने योग्य संसाधन।"
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "सूची (आइकन + पाठ)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "थीम डिफ़ॉल्ट के लिए खाली छोड़ें."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "कार्डों पर डाउनलोड/लिंक बटन दिखाएं"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "दस्तावेज़ीकरण पढ़ें"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "डिफ़ॉल्ट बटन पाठ"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "बटन लेबल के रूप में उपयोग किया जाता है जब तक कि प्रत्येक आइटम को ओवरराइड न किया जाए।"
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "संसाधन %d - शीर्षक"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "संसाधन %d — विवरण"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "संसाधन %d - चिह्न"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 किताब"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻कोड"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️लेआउट"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ ढाल"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ जैप"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐ग्लोब"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️सीपीयू"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ दिल"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ तारा"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄फ़ाइल"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬वीडियो"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 संगीत"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "संसाधन %d - लिंक यूआरएल"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "संसाधन %d - बटन टेक्स्ट (वैकल्पिक ओवरराइड)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "उपरोक्त डिफ़ॉल्ट बटन टेक्स्ट का उपयोग करने के लिए खाली छोड़ दें।"
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "संसाधन %d - नए टैब में खोलें"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "संसाधन कार्ड"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬सामुदायिक अनुभाग"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "मंडली में शामिल हों"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "सामुदायिक केंद्र"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "साथी कारीगरों से जुड़ें, प्रश्न पूछें और अपनी रचनाएँ साझा करें।"
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "प्रदर्शन मोड"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "नवीनतम विषय (सूची)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "फोरम श्रेणियाँ ग्रिड"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "विशेष चर्चाएँ + विषय"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "लाइव आँकड़े + त्वरित कार्रवाई"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "कॉल टू एक्शन + सांख्यिकी"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "विषयों/वस्तुओं की संख्या"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "सामुदायिक आँकड़े दिखाएँ"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "बटन 1 दिखाएँ"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "एक प्रश्न पूछें"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "बटन 1 - पाठ"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "बटन 1 - लिंक यूआरएल"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "वह URL सेट करें जिस पर यह बटन इंगित करता है. फ़ोरम संग्रह लिंक का उपयोग करने के लिए # छोड़ें।"
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "बटन 1 - नए टैब में खोलें"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "बटन 2 दिखाएँ"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "अपना पैटर्न साझा करें"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "बटन 2 - पाठ"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "बटन 2 - लिंक यूआरएल"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "बटन 2 - नए टैब में खोलें"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "बटन 3 दिखाएँ"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "कार्यशाला में शामिल हों"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "बटन 3 - पाठ"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "बटन 3 - लिंक यूआरएल"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "बटन 3 - नए टैब में खोलें"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "संपूर्ण सामुदायिक मंचों पर जाएँ →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "संपूर्ण फ़ोरम पर जाएँ - लिंक टेक्स्ट"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "संपूर्ण फ़ोरम से लिंक करने के लिए अधिकांश मोड के निचले भाग में टेक्स्ट दिखाया गया है।"
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "संपूर्ण फ़ोरम पर जाएँ - लिंक यूआरएल"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "bbPress फ़ोरम संग्रह से ऑटो-लिंक करने के लिए # छोड़ें।"
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "फोरम कार्ड"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 समुदाय के सदस्य"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "हमारा समुदाय"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "हमारे बढ़ते समुदाय के कुछ उत्साही कारीगरों और रचनाकारों से मिलें।"
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "दिखाने के लिए सदस्यों की संख्या"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ न्यूज़लेटर अनुभाग"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "जुड़े रहें"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "हमारे सर्कल में शामिल हों"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "मासिक प्रेरणा, नए पैटर्न, विशेष छूट और नए संग्रह तक शीघ्र पहुंच प्राप्त करें।"
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "आपका ईमेल पता"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "ईमेल फ़ील्ड प्लेसहोल्डर"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 पाद लेख सेटिंग्स"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "फ़ुटर लोगो"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "पाद लेख के लिए एक कस्टम लोगो अपलोड करें. साइट नाम का उपयोग करने के लिए इसे खाली छोड़ दें।"
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "पाठ के बारे में पाद लेख"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "कॉपीराइट पाठ"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "चालू वर्ष को स्वत: सम्मिलित करने के लिए {year} का उपयोग करें।"
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "फ़ुटर पृष्ठभूमि रंग"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "थीम डिफॉल्ट डार्क फूटर बैकग्राउंड के लिए खाली छोड़ दें। नीचे फ़ुटर पृष्ठभूमि छवि सेट होने पर इसे अनदेखा कर दिया जाता है।"
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "फ़ुटर पृष्ठभूमि छवि"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "वैकल्पिक। उपरोक्त फ़ुटर पृष्ठभूमि रंग को ओवरराइड करता है।"
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "फ़ुटर छवि ओवरले रंग"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "पाठ को पठनीय बनाए रखने के लिए पाद लेख छवि के ऊपर एक अर्ध-पारदर्शी टिंट लगाया गया है।"
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "पादलेख पाठ का रंग"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "डिफ़ॉल्ट थीम के लिए खाली छोड़ें."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "फ़ुटर लिंक रंग"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "पादलेख के अंदर हाइपरलिंक के लिए रंग।"
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "फ़ुटर कॉलम लेआउट"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 कॉलम (केंद्रित)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 कॉलम"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 कॉलम (डिफ़ॉल्ट)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "विस्तृत लगभग + 3 संकीर्ण कॉलम"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "कॉलम 2 शीर्षक (त्वरित लिंक)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "कॉलम 3 शीर्षक (श्रेणियाँ)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "कॉलम 4 शीर्षक (सोशल/कनेक्ट)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "ट्विटर/एक्स यूआरएल"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "गिटहब यूआरएल"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "लिंक्डइन यूआरएल"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "इंस्टाग्राम यूआरएल"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "फेसबुक यूआरएल"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "यूट्यूब यूआरएल"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "टेलीग्राम यूआरएल"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "व्हाट्सएप यूआरएल"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "इस आइकन को छिपाने के लिए खाली छोड़ दें."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "त्वरित लिंक (पेज) कॉलम दिखाएँ"
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "श्रेणियाँ कॉलम दिखाएँ"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "सामाजिक लिंक कॉलम दिखाएँ"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "फ़ुटर नेविगेशन मेनू दिखाएँ"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "इसे प्रदर्शित करने के लिए Appearance > Menu में एक \"Footer\" मेनू निर्दिष्ट करें।"
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "\"वर्डप्रेस द्वारा संचालित\" टेक्स्ट दिखाएँ"
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"द्वारा संचालित\" / बॉटम बार टेक्स्ट"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "कस्टम टेक्स्ट कॉपीराइट लाइन के नीचे दिखाया गया है।"
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "बॉटम बार के ऊपर सेपरेटर लाइन दिखाएँ"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ उन्नत विकल्प"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "डार्क/लाइट मोड टॉगल दिखाएं"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗डिफ़ॉल्ट थीम मोड"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "वह मोड जो पहली बार आने वाले आगंतुकों को दिखाई देता है। एक बार जब कोई विज़िटर टॉगल का उपयोग करता है, तो उसकी अपनी पसंद उसके ब्राउज़र में याद रहती है।"
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ प्रकाश"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 अंधेरा"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ ऑटो - विज़िटर की सिस्टम प्राथमिकता का पालन करें"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 लाइट मोड - कस्टम पृष्ठभूमि"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "सफ़ेद पृष्ठभूमि को किसी भी रंग (जैसे क्रीम, हल्का नीला) से बदलें। कार्ड, बॉर्डर और टेक्स्ट शेड्स स्वचालित रूप से प्राप्त होते हैं इसलिए टेक्स्ट हमेशा पढ़ने योग्य रहता है। डिफ़ॉल्ट सफेद के लिए खाली छोड़ दें।"
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 डार्क मोड - कस्टम बैकग्राउंड"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "नेवी पृष्ठभूमि को किसी भी गहरे रंग (जैसे गहरा हरा, गर्म चारकोल) से बदलें। व्युत्पन्न शेड्स कंट्रास्ट को सुरक्षित रखते हैं। डिफ़ॉल्ट के लिए खाली छोड़ दें."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ विषय अनुभाग"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "अन्वेषण करें"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "विषय के अनुसार ब्राउज़ करें"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "विषय के आधार पर व्यवस्थित वह सामग्री ढूंढें जिसकी आपको परवाह है।"
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "विषयों की संख्या"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "नवीनतम पोस्ट छवि (आइकन फ़ॉलबैक)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "चिह्न टाइलें"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "पोस्ट संख्या दिखाएँ"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "विषयों को इसके अनुसार ऑर्डर करें"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "सबसे पहले पोस्ट"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "वर्णानुक्रमिक"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "विषय कार्ड"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 टैग अनुभाग"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "कीवर्ड"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "लोकप्रिय टैग"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "सीधे उन विषयों पर जाएँ जिनके बारे में हर कोई पढ़ रहा है।"
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "टैग की संख्या"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ पुरालेख अनुभाग"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "टाइम मशीन"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "साइट पुरालेख"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "हमने जो कुछ भी प्रकाशित किया है, उसे महीने दर महीने ब्राउज़ करें।"
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "महीनों की संख्या"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "साइट आँकड़े दिखाएँ (पोस्ट, श्रेणियाँ, टैग, टिप्पणियाँ)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ टिप्पणी सुरक्षा"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "वर्डप्रेस कोर टिप्पणी सेटिंग्स (सेटिंग्स → चर्चा) के शीर्ष पर अतिरिक्त फ़िल्टर लागू किए गए।"
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "टिप्पणियों से सभी HTML टैग हटाएँ"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "वर्डप्रेस पहले से ही खतरनाक टैग हटा देता है; यह हर टैग (लिंक, बोल्ड, छवियाँ...) को हटा देता है इसलिए टिप्पणियाँ हमेशा सादा पाठ होती हैं।"
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "लिंक वाली टिप्पणियाँ अस्वीकार करें (यूआरएल)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "ऐसी टिप्पणियाँ जिनमें http(s) URL या www शामिल हैं। पतों को मैत्रीपूर्ण त्रुटि के साथ अस्वीकार कर दिया जाता है - एक बहुत प्रभावी एंटी-स्पैम उपाय।"
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "अवरुद्ध शब्द/अक्षर"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "प्रति पंक्ति एक प्रविष्टि. इनमें से किसी भी शब्द या वर्ण अनुक्रम वाली किसी भी टिप्पणी को सहेजे जाने से पहले अस्वीकार कर दिया जाता है।"
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "न्यूनतम टिप्पणी लंबाई (अक्षर)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = अक्षम. \"अच्छा\" जैसे अल्ट्रा-शॉर्ट स्पैम को अस्वीकार करता है।"
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "अधिकतम टिप्पणी लंबाई (अक्षर)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = अक्षम. वॉल-ऑफ-टेक्स्ट स्पैम बाढ़ को रोकता है।"
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "लॉग-इन किए गए उपयोगकर्ताओं पर फ़िल्टर भी लागू करें"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "डिफ़ॉल्ट रूप से प्रशासकों/संपादकों को छूट है। जो उपयोगकर्ता टिप्पणियों को मॉडरेट कर सकते हैं उन्हें हमेशा छूट मिलती है।"
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 पेज सेटिंग्स"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "पेजों पर हीरो स्लाइडर दिखाएँ"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "स्टेटिक पेज केवल हीरो स्लाइडर और न्यूज़लेटर दिखाते हैं - कोई अन्य फ्रंट-पेज अनुभाग नहीं। स्लाइडर अपनी स्वयं की वैश्विक दृश्यता सेटिंग का भी सम्मान करता है।"
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "पेजों पर न्यूज़लैटर दिखाएँ"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "पादलेख के ऊपर पूर्ण-चौड़ाई प्रस्तुत करता है। वैश्विक न्यूज़लैटर दृश्यता सेटिंग का भी सम्मान करता है।"
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 अनुभाग क्रम और दृश्यता"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "मुखपृष्ठ अनुभागों को दिखाने/छिपाने का एकमात्र स्थान: आँख आइकन का उपयोग करें। पंक्तियों को पुन: व्यवस्थित करने या उन्हें साइडबार कॉलम में ले जाने के लिए खींचें।"
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 पृष्ठ दृश्य: फ़िल्टर अनुभाग"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "जब विज़िटर पुराने पोस्ट (/पेज/2/ और क्रमांकित पेजिनेशन के माध्यम से आगे) ब्राउज़ करते हैं, तो केवल ब्लॉग ग्रिड और नीचे टिक किए गए अनुभाग दिखाएं। पेज 1 हमेशा पूरा लेआउट दिखाता है। प्रत्येक पृष्ठ पर सब कुछ दिखाने के लिए अनटिक करें।"
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "हीरो स्लाइडर"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "दुकान"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "समुदाय/मंच"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "पोर्टफोलियो"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "टीम"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "न्यूज़लैटर"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "समुदाय के सदस्य"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "विषय"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "पृष्ठांकित: %s दिखाएँ"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "स्तंभों के बीच खींचें - दिखाने/छिपाने के लिए आंख को टॉगल करें"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 कार्ड एनिमेशन"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "कार्ड एनिमेशन और स्पर्श प्रतिक्रियाओं के लिए वैश्विक डिफ़ॉल्ट। आप इन्हें प्रति अनुभाग (ब्लॉग, पोर्टफोलियो, विषय, आदि) और प्रति पोस्ट ओवरराइड कर सकते हैं।"
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "एनिमेशन (वैश्विक डिफ़ॉल्ट)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "प्रतिक्रिया स्पर्श करें/क्लिक करें (वैश्विक डिफ़ॉल्ट)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "एनिमेशन गति (एमएस) - वैश्विक"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "एनीमेशन अवधि मिलीसेकंड में (जैसे 1200)। निचला = तेज़, उच्चतर = धीमा।"
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "प्रतिक्रिया गति (एमएस) - वैश्विक"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "स्पर्श/क्लिक प्रतिक्रिया अवधि मिलीसेकंड में (जैसे 800)। निचला = तेज़, उच्चतर = धीमा।"
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "रंग मोड (वैश्विक)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "थीम पैलेट (थीम प्राथमिक/माध्यमिक का उपयोग करता है)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "कस्टम रंग शैली (वैश्विक)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "रंग 1 (वैश्विक)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "रंग 2 / ग्रेडिएंट एंड (वैश्विक)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "दुकान (वूकॉमर्स)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "विषय (श्रेणियाँ)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "इस साइडबार को सक्रिय करने के लिए अनुभागों को यहां छोड़ें"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "पुन: व्यवस्थित करने या स्तंभों के बीच स्थानांतरित करने के लिए खींचें"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "यह अनुभाग हमेशा मुख्य कॉलम में रहता है"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "छिपाने के लिए क्लिक करें"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "दिखाने के लिए क्लिक करें"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "बायां साइडबार"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "मुख्य स्तम्भ"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "दायां साइडबार"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ पंक्तियों को पुन: व्यवस्थित करने के लिए खींचें - या 2- या 3-कॉलम लेआउट बनाने के लिए उन्हें बाएँ/दाएँ साइडबार बॉक्स में खींचें।"
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 किसी अनुभाग को दिखाने या छिपाने के लिए आंख आइकन पर क्लिक करें।"
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 लॉक किए गए अनुभाग (हीरो स्लाइडर, न्यूज़लैटर, ब्लॉग) हमेशा मुख्य कॉलम में रहते हैं।"
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— वैश्विक डिफ़ॉल्ट —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "कार्ड एनीमेशन"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "कार्ड स्पर्श/क्लिक प्रतिक्रिया"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "कार्ड एनीमेशन स्पीड (एमएस)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "एनीमेशन अवधि मिलीसेकंड में (जैसे 1200)। 0 = वैश्विक एनीमेशन गति का उपयोग करें।"
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "कार्ड प्रतिक्रिया गति (एमएस)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "स्पर्श/क्लिक प्रतिक्रिया अवधि मिलीसेकंड में (जैसे 800)। 0 = वैश्विक प्रतिक्रिया गति का उपयोग करें।"
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "कार्ड रंग मोड"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "कस्टम रंग शैली"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "कार्ड का रंग 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "कार्ड का रंग 2 / ग्रेडिएंट अंत"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "कोई नहीं (विकलांग)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "अंदाज"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "एक एनिमेटेड डिवाइडर शैली चुनें. अक्षम करने के लिए कोई नहीं पर सेट करें."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "रंग 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "ऊंचाई (पीएक्स)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "गति (सेकंड, कम = तेज़)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "अपारदर्शिता (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ डिवाइडर / एनिमेटेड सेपरेटर"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "वैश्विक पदों के लिए एनिमेटेड डिवाइडर। प्रति-सेक्शन डिवाइडर प्रत्येक सेक्शन की अपनी सेटिंग्स (टॉप/बॉटम डिवाइडर) के अंदर होते हैं।"
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "हेडर के अंतर्गत (वैश्विक)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "पादलेख के ऊपर (वैश्विक)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "मंच"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "सदस्य"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "टैग"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "शीर्ष विभाजक (%s से पहले)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "बॉटम डिवाइडर (%s के बाद)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "बैज पाठ"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "अनुभाग शीर्षक"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "विवरण दिखाएँ"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "अनुभाग विवरण"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "ग्रेडिएंट शिमर लाइन"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "नियॉन पल्स चमक"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "शीतल तरंग (एसवीजी)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "डबल वेव लंबन"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "मार्चिंग डॉट्स"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "मार्चिंग डैश"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "बालोची डायमंड स्ट्रिप"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "व्यापक प्रकाश किरण"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "तुल्यकारक बार्स"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "ट्विंकल स्टारफील्ड"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "चलती हुई तिरछी धारियाँ"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "एनिमेटेड ज़िगज़ैग"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "तैरते हुए बोकेह बुलबुले"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "अरोड़ा चमक"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "कढ़ाई सिलाई (धराशायी)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "स्कैनर लाइन"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "नाड़ी/हृदय की धड़कन रेखा"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "धूमकेतु पथ"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "चमकदार बहाव"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "पिक्सेल ब्लॉक चलाएँ"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "रिबन मोड़"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "मॉर्फिंग ब्लॉब एज"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "इलेक्ट्रिक आर्क"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "बहते हुए तीर"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "समोच्च रेखाएँ बहाव"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "घूर्णनशील ज्यामितीय आकृतियाँ"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "कक्षीय बिंदु (पिंग-पोंग)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "न्यूनतम ग्रेडिएंट फीका"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "स्तरित पहाड़ियाँ (लंबन)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "बढ़ती चिंगारियाँ"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "दुकान अनुभाग"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "फोरम अनुभाग"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "पोर्टफोलियो अनुभाग"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "ब्लॉग अनुभाग"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "विषय अनुभाग"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "टैग अनुभाग"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "पुरालेख अनुभाग"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "संसाधन अनुभाग"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "टीम अनुभाग"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "न्यूज़लैटर अनुभाग"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "सदस्य अनुभाग"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "%s से पहले"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "%s के बाद"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "बालोची डायमंड्स (डिफ़ॉल्ट)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "डायमंड ग्रिड"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "बिंदु"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "पोल्का डॉट्स (बड़े)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "ग्रिड लाइन्स"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "क्रॉसहैच"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "विकर्ण रेखाएँ"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "शेवरॉन/ज़िगज़ैग"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "षटकोण"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "त्रिकोण"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "प्लस चिह्न"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "वर्ग"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "छल्ले / वृत्त"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "सितारे"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "लहरें"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "तराजू"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "क्रॉस सिलाई"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "कंफ़ेद्दी आकृतियाँ"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "सममितीय घन"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "हाउंडस्टूथ"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "हेरिंगबोन"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "बिसात"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "ट्रेलिस/मोरक्कन"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "क्वाट्रेफ़ॉइल"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "जाली"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "ईंट"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "बुनाई/टोकरी"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "ओवरलैपिंग वृत्त"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "चार-बिंदु सितारे"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "आर्गाइल"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "जापानी सेइगैहा लहरें"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "पत्तियां"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "रोसेट/फूल"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "ज़िगज़ैग (ऊर्ध्वाधर)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "अवर्गीकृत"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%% छूट"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "बंद"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "विवरण देखें"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "व्यवस्थापक"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s %2$s पर"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "आपकी टिप्पणी संतुलित किए जाने की प्रतीक्षा कर रही है।"
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "उत्तर"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "नवीनतम पोस्ट"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "खोज के परिणाम"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "इसके लिए परिणाम: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "देखें"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "इसे खोजें:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "पोस्ट, पेज खोजें..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "खोजें..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "पिछला"
+
+#: single.php:49
+msgid "Next"
+msgstr "अगला"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "कोई परिणाम नहीं मिला"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "क्षमा करें, \"%s\" के लिए कोई परिणाम नहीं मिला। अलग-अलग कीवर्ड आज़माएं."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "कुछ नहीं मिला"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "%s द्वारा"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "पिछली स्लाइड"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "अगली स्लाइड"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "पोस्ट"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "टिप्पणियाँ"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "हमारे नवीनतम लेखों, ट्यूटोरियल और उद्योग अंतर्दृष्टि से अपडेट रहें। ताजा सामग्री नियमित रूप से वितरित की जाती है।"
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "ब्लॉग पोस्ट"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "विशेष चर्चाएँ"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "विचार विमर्श"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "जवाब"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "मंच"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "कारीगर"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "पैटर्न साझा किए गए"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "सहायता दर"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "विभिन्न सुईवर्क टांके का गुप्त अर्थ"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "कला एवं इतिहास"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2 घंटे पहले"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "पुराने हाथ से बुने हुए कपड़ों को सुरक्षित रूप से कैसे साफ करें"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "कपड़े की देखभाल"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1 दिन पहले"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "क्वेटा 2026 में आगामी स्थानीय कारीगरों की प्रदर्शनी"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "प्रदर्शनियाँ"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3 दिन पहले"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "नौसेना के कपड़ों के साथ कौन से रंग के धागे सबसे अच्छा काम करते हैं?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "डिज़ाइन सहायता"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1 सप्ताह पहले"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "गर्मियों के कपड़ों के लिए सर्वश्रेष्ठ बालोची पैटर्न"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2 सप्ताह पहले"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "अपना पहला बालोची कढ़ाई प्रोजेक्ट कैसे शुरू करें"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "ट्यूटोरियल"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3 सप्ताह पहले"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "कार्यशालाएँ"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "विषय"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "उत्तर"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s विषय · %2$s उत्तर"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "सदस्य"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "मास्टर कारीगर"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "पैटर्न डिजाइनर"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "कढ़ाई विशेषज्ञ"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "कपड़ा कलाकार"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "कार्यशाला नेता"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "समुदाय मॉडरेटर"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "सभी सदस्यों से मिलें →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "हमारे न्यूज़लेटर की सदस्यता लें और कोई भी अपडेट न चूकें। अपने इनबॉक्स में विशिष्ट सामग्री, परियोजना समाचार और अंतर्दृष्टि प्राप्त करें।"
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "अपना ईमेल दर्ज करें..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "सदस्यता लें"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "अधिक जानकारी"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "अभी तक कोई आइटम नहीं. उपस्थिति → अनुकूलित → 🖼️ पोर्टफोलियो अनुभाग पर जाएं और अपनी परियोजनाएं (शीर्षक, छवि, लिंक) जोड़ें।"
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "हमारा पोर्टफोलियो"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "विशेष परियोजनाएँ"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "नवप्रवर्तन के साथ परंपरा के सम्मिश्रण वाले हमारे बेहतरीन कार्य का प्रदर्शन। प्रत्येक परियोजना रचनात्मकता और शिल्प कौशल की एक अनूठी कहानी बताती है।"
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "सब"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "परियोजना दस्तावेज़ीकरण"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "आरंभ करने और हमारी परियोजनाओं का अधिकतम लाभ उठाने में आपकी सहायता के लिए व्यापक दस्तावेज़ीकरण।"
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "प्रामाणिक बालोची शिल्प और आधुनिक डिजाइनर सामान की खोज करें।"
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "उत्पाद देखें"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "पूरा स्टोर ब्राउज़ करें"

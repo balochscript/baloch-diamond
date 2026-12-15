@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: German (de_DE)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLanguage: de_DE\nLanguage-Team: German\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: German\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "Verloren in der Wüste"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "Die von Ihnen gesuchte Seite ist in die weite Belutschis-Wüste verirrt. Wir begleiten Sie zurück nach Hause."
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "Zurück nach Hause"
+
+#: archive.php:20
+msgid "Category"
+msgstr "Kategorie"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "Etikett"
+
+#: archive.php:53
+msgid "Author"
+msgstr "Autor"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "Jahresarchiv"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "Monatsarchiv"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "Tägliches Archiv"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "Archiv"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "Kommentare sind geschlossen."
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "Hinterlassen Sie einen Kommentar"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "Seien Sie der Erste, der einen Kommentar abgibt"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← Antwort abbrechen"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "Ihr Name *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "Ihre E-Mail *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "Website (optional)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "Schreiben Sie Ihren Kommentar..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "Angemeldet als %s."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "Abmelden?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "Kommentar posten"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "Ein Premium-WordPress-Theme, inspiriert von der zeitlosen Schönheit der belutschischen Handarbeitskunst. Wo Tradition auf moderne Webdesign-Exzellenz trifft."
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {Jahr} Baloch Diamond. Mit Liebe und Tradition gefertigt."
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "Unterstützt von WordPress und Baloch Diamond Theme."
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "Quicklinks"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "Kategorien"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "Verbinden Sie sich mit uns"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "Ressourcen"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "Kontakt"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "Zuhause"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "Hergestellt mit 💎 von Baloch Diamond. Alle Rechte vorbehalten."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "Thema umschalten"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "Abschnitte der linken Seitenleiste"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "Abschnitte der rechten Seitenleiste"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "Hauptmenü"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "Fußzeilenmenü"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "Zuhause"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "Blog"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "Belutschischer Diamant:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "Für das beste Erlebnis legen Sie eine statische Startseite und eine Beitragsseite (z. B. „Blog“) fest, damit die Schaltfläche „Alle Beiträge anzeigen“ ein Ziel hat."
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "Gehen Sie zu Einstellungen → Lesen"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "Entlassen"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "Ihr Kommentar ist zu kurz. Bitte schreiben Sie mindestens %d Zeichen."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "Kommentar abgelehnt"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "Ihr Kommentar ist zu lang. Bitte halten Sie es unter %d Zeichen."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "Kommentare mit Links sind auf dieser Website nicht gestattet."
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "Ihr Kommentar enthält Wörter, die auf dieser Website nicht erlaubt sind."
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "Diamantverlauf"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "Gestickter Rand"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "Diamant-CTA-Banner"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "Ein Call-to-Action-Banner mit einer Überschrift und einem Button mit Farbverlauf im Baloch Diamond-Stil."
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "Wo Tradition auf modernes Design trifft"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "Entdecken Sie authentische Handwerkskunst, die in jedem Detail verwoben ist."
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "Jetzt entdecken"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "Durchsuchen Sie Beiträge, Projekte, Dokumente ..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "Keine Ergebnisse gefunden für"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "Navigation"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "Vollständiges Archiv anzeigen"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "Fußzeilenspalte 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "Widgets in Fußzeilenspalte 1"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "Fußzeile Spalte 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "Widgets in Fußzeilenspalte 2"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "Fußzeile Spalte 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "Widgets in Fußzeilenspalte 3"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "Sie sind bereits abonniert!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "Die Abonnementliste ist voll. Bitte wenden Sie sich an den Websitebesitzer."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "Danke fürs Abonnieren!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "Lesen Sie mehr"
+
+#: header.php:74
+msgid "Search"
+msgstr "Suchen"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "Primäre Navigation"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "Konto"
+
+#: header.php:144
+msgid "Cart"
+msgstr "Warenkorb"
+
+#: header.php:156
+msgid "Menu"
+msgstr "Menü"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "Menü schließen"
+
+#: header.php:205
+msgid "Close search"
+msgstr "Suche schließen"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "Blog"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "Neueste Updates"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "Bleiben Sie mit unseren neuesten Artikeln, Tutorials und Brancheneinblicken auf dem Laufenden."
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "Neuer"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "Älter"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "Keine Beiträge gefunden"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "Anscheinend können wir nicht finden, was Sie suchen. Vielleicht hilft die Suche weiter."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "Keine"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "Glühimpuls-Grenze"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "Rotierender Verlaufsrand"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "Schimmer-Sweep"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "Schweben / Schweben"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "Rand zeichnen (Auto-Loop)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "Neon-Dash-Grenze"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3D Rock / Tilt"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "Pulsring"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "Eckakzente"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "Farbverlauf-Randfluss"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "Sternschnuppe (Trail)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "Ripple Tap"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "Press & Pop"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "Flip Peek"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "Glow Burst"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "Shake"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "Pop drehen"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "Grenzblitz"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "Aufspringen"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "Neigungsdruck"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "Funkenausbruch"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "Postkarten (Blog / Archiv)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "Verwandte Postkarten"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "Portfolio-/Projektkarten"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "Themen-/Kategoriekarten"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "Teamkarten"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "Shop-/Produktkarten"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "Forum-/Themenkarten"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "Ressourcen-/Doc-Karten"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "Mitgliedskarten"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "Archivkarten"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 Kartenanimation (Baloch Diamond)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— Abschnitt/Globale Einstellung verwenden —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "Animation"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "Touch-/Klick-Reaktion"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "Animationsgeschwindigkeit (ms)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "Animationsdauer in Millisekunden (z. B. 1200). 0 = Abschnitts-/globale Animationsgeschwindigkeit verwenden."
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "Reaktionsgeschwindigkeit (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "Dauer der Berührungs-/Klickreaktion in Millisekunden (z. B. 800). 0 = Abschnitt/globale Reaktionsgeschwindigkeit verwenden."
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "Farbmodus"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— Globale Einstellung verwenden —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "Themenpalette (primär/sekundär)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "Benutzerdefinierte Farben"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "Farbstil"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "Farbverlauf (2 Farben)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "Einfarbig"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "Farbe 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "Farbe 2 (Verlauf)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "Diese Einstellungen gelten für die Karte dieses Beitrags, unabhängig davon, wo sie angezeigt wird."
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 Baloch-Diamantfassungen"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 Farben und Voreinstellungen"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "Farbvoreinstellung"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "Standard (Himmel + Orange)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "Ozean (Blau + Cyan)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "Wüste (Orange + Rot)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "Wald (Grün)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "Royal (Lila + Rosa)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 Benutzerdefinierte Farben (unten festgelegt)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "Primärfarbe"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "Wird für Schaltflächen, Links und Akzente verwendet."
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "Sekundärfarbe"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "Wird für Schwebezustände und Hervorhebungen verwendet."
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "Schieberegler-Text-Schattenfarbe"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "Wählen Sie eine benutzerdefinierte Schattenfarbe für die Titel der Haupthelden-Schieberegler."
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "Aktivieren Sie die Belutschi-Stickdekoration"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "Verziert jede Verlaufslinie, jeden Balken und jede Schaltfläche auf der Website (Schaltflächen, Trennwände, Abzeichen, Umschalter für den dunklen Modus, Paginierung usw.) mit einem traditionellen Belutsch-Nadelstichmuster."
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "Stickgarnfarbe 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "Primäre Stich-/Fadenfarbe (wird für die gestrichelte Laufstichlinie verwendet)."
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "Stickgarnfarbe 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "Sekundärstichfarbe (wird für die kleinen Rautenmotive verwendet)."
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 Typografie und Schriftarten"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "Primäre Schriftart (Textkörper)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "Benutzerdefinierter Upload (siehe unten)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "Laden Sie eine benutzerdefinierte Primärschrift hoch"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "Laden Sie eine .woff2-Datei für den Fließtext hoch. Wählen Sie oben „Benutzerdefinierter Upload“ aus, um ihn zu verwenden."
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "Schriftart der Überschrift"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "Laden Sie eine benutzerdefinierte Überschriftenschriftart hoch"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "Laden Sie eine .woff2-Datei für Überschriften hoch. Wählen Sie oben „Benutzerdefinierter Upload“ aus, um ihn zu verwenden."
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "RTL-Schriftart (Persisch / Arabisch / Belutschi)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "Wählen Sie die Schriftfamilie für Persisch, Belutschi, Arabisch und andere Rechts-nach-Links-Schriftarten (RTL) aus."
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "Laden Sie eine benutzerdefinierte RTL-Schriftart hoch"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "Laden Sie Ihre benutzerdefinierte Schriftartdatei hoch (empfohlen: .woff2). Funktioniert nur, wenn oben „Benutzerdefinierter Upload“ ausgewählt ist."
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 Erweiterte Kernfunktionen"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "Aktivieren Sie animierte Handarbeitsmuster"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "Aktivieren Sie diese Option, um langsame, elegante Scroll-Animationen im Stichhintergrund zu aktivieren."
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "Hintergrundmusterstil"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "Wählen Sie das geometrische Motivmuster, das in Abschnittshintergründen verwendet wird (.balochi-pattern-Bereiche wie Portfolio/Team und optional alle Abschnitte/Seite)."
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "Musterfarbmodus"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "Die Themenpalette verwendet die Primär-/Sekundärfarben Ihres Themas. Wechseln Sie zu „Benutzerdefiniert“, um Musterfarben manuell auszuwählen."
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "Musterfarbe 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "Wird verwendet, wenn der Musterfarbmodus auf „Benutzerdefiniert“ eingestellt ist."
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "Musterfarbe 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "Musterdeckkraft (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = unsichtbar, 100 = vollständig sichtbar. Standard 15 % (dezent, wie beim Original)."
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "Mustergröße (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "Steuert Musterskalierung/-abstand (10–300 Pixel)."
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "Geschwindigkeit der Musteranimation (Sekunden)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "Niedriger = schneller. Wird verwendet, wenn „Animierte Handarbeitsmuster“ aktiviert ist."
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "Muster anwenden auf"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "Wo das ausgewählte Muster erscheint."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "Nur Musterabschnitte (Portfolio/Team/Standard)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "Alle Homepage-Bereiche"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "Ganzer Seitenhintergrund"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "Aktivieren Sie das Laden von Skeleton Shimmer"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "Simulieren Sie hochoptimierte Inhaltsblockübergänge in langsamen Netzwerken."
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 Header-Einstellungen"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "Header-Center-Anzeige"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "Nur Site-Symbol"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "Symbol + Site-Titel"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "Symbol + Titel + Beschreibung"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "Nur Titel (kein Symbol)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "Titel + Beschreibung (kein Symbol)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "Header-Hintergrundtyp"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "Standard (Themenhintergrund)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "Einfarbig"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "Gradient"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "Benutzerdefiniertes Bild"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "Header-Hintergrundbild"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "Wird verwendet, wenn oben „Benutzerdefiniertes Bild“ ausgewählt ist."
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "Überlagerungsfarbe für Headerbild"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "Eine halbtransparente Tönung über dem Headerbild, um die Lesbarkeit des Logos/Menüs zu gewährleisten."
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "Hintergrundfarbe der Kopfzeile"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "Wird verwendet, wenn „Volltonfarbe“ ausgewählt ist."
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "Farbverlauf 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "Wird verwendet, wenn „Verlauf“ ausgewählt ist."
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "Farbverlauf 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "Verlaufsrichtung"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "Von oben nach unten"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "Von links nach rechts"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "Diagonale (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "Von unten nach oben"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "Von rechts nach links"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "Diagonale (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ Helden-Slider"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "Schieberhöhe"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "Wählen Sie eine voreingestellte Höhe für den Hero-Slider (reaktionsschnell und einfach zu verwenden)."
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "Winzig – 120 Pixel"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "Sehr klein – 180 Pixel"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "Klein, fest – 240 Pixel"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "Kompakt – 300 Pixel"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "Schmal – 360 Pixel"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "Schlank – 20 % des Bildschirms"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "Kurz – 25 % des Bildschirms"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "Mini – 30 % des Bildschirms"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "Klein – 35 % des Bildschirms"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "Mittel-Klein – 40 % des Bildschirms"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "Mittel – 50 % des Bildschirms"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "Standard: 55 % des Bildschirms"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "Groß – 65 % des Bildschirms"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "Extragroß – 75 % des Bildschirms"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "Vollbild – 100 % des Bildschirms"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "Fest – 400 Pixel"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "Fest – 500 Pixel"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "Fest – 600 Pixel"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "Fest – 700 Pixel"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 Folienübergangseffekt"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "Wählen Sie aus, wie sich Folien ändern. Sie können den ausgewählten Effekt im Customizer in der Vorschau anzeigen."
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "Fade (klassisch)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "Horizontal schieben"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "Vertikal schieben"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "Zoomen"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "Buch-/Seitenwechsel"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "Würfel 3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "Karten"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "Coverflow"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "Parallaxe"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "Ken Burns + Fade"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ Übergangsgeschwindigkeit (ms)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "Wie schnell die Folienübergangsanimation läuft. Niedriger = schneller."
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ Folien automatisch abspielen"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ Automatische Wiedergabeverzögerung (ms)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "Wie lange jede Folie verbleibt, bevor sie umgeschaltet wird (wenn die automatische Wiedergabe aktiviert ist)."
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 Textüberlagerungsfarbe"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "Die Verlaufsfarbe hinter dem Folientitel/Auszug. Standardmäßig ist Schwarz; Probieren Sie Ihre Markenfarbe für einen getönten Look aus."
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ Stärke der Textüberlagerung (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = vollständig transparent (überhaupt kein Band), 100 = einfarbig. Standardwert 80. Feinabstimmung frei – der Titeltextschatten sorgt dafür, dass der Text bei niedrigen Werten lesbar bleibt."
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "Slider-Quelle"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "Aktuelle Beiträge (mit hervorgehobenem Bild)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "Benutzerdefinierte ausgewählte Beiträge/Seiten"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "Anzahl der Folien (aktuell)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "Maximal 7 Folien."
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— Wählen Sie einen Beitrag oder eine Seite aus —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(Seite)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "Folie %d – Wählen Sie Beitrag/Seite"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "Wählen Sie einen veröffentlichten Beitrag oder eine veröffentlichte Seite aus. Beiträge mit vorgestellten Bildern werden bevorzugt. ★ bedeutet, dass es ein Bild hat."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ Shop-Showcase (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "Premium-Marktplatz"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "Kunsthandwerkliche Sammlungen"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "Entdecken Sie handbestickte Kleidung, authentisches belutschisches Kunsthandwerk und moderne Designerwaren, die mit viel Liebe zum Detail hergestellt werden."
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "Produktanzeigestil"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "Rasterlayout (Karten)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "Horizontal scrollbarer Slider (RTL/LTR-freundlich)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "Einzelne große Karte + Navigationstasten"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "Wählen Sie die Hauptanzeige. Alle Layouts beziehen echte Produktdaten (Bild, Preis, Rabatt, Bewertung)."
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "Produktpräsentationsfilter"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "Neu eingetroffen / Aktuelle Produkte"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "Im Angebot (reduzierte Produkte)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "Ausgewählte Produkte (empfohlen)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "Meistverkaufte / beliebte Produkte"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "Anzahl der anzuzeigenden Produkte"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— Keine/Leer —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "Benutzerdefiniertes Produkt %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "Wählen Sie ein Produkt für diese Kartenposition aus."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "Rabatt-Abzeichen-Stil"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "Wählen Sie die Form/den Stil des Rabattabzeichens aus, die bei reduzierten Produkten angezeigt werden."
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "Lesezeichen (aktuell)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "Diagonales Eckband"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "Rundes Siegel"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "Hang-Tag"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "Starburst-Aufkleber"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "Pillenabzeichen"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "Gefaltete Ecke"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "Ticket/Gutschein"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "Schildabzeichen"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "Hängende Flagge"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "Rosette / Medaille"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "Rabatt-Abzeichen-Position"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "Oben rechts"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "Oben links"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "Rabatt-Badge-Größe (px)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "Steuert die Abzeichengröße. Empfohlen: 40–80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "Rabattabzeichenfarbe"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "Rabatt-Abzeichen-Textfarbe"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "Rabatt-Abzeichen-Akzentfarbe"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "Produktkarten"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 Blog-Bereich"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "Neueste Erkenntnisse"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "Aus dem Studio"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "Geschichten, Tutorials und Inspirationen aus der Welt der belutschischen Kunst und des modernen Designs."
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "Abschnittsabzeichen anzeigen"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "Abschnittstitel anzeigen"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "Text der Schaltfläche „Mehr lesen“."
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "Ausgewähltes Bild anzeigen"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "Datumsabzeichen auf dem Bild anzeigen"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "Autorennamen anzeigen"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "Kommentaranzahl anzeigen"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "Kategorieabzeichen anzeigen"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "Beitragsauszug anzeigen"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "Schaltfläche „Weiterlesen“ anzeigen"
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "Postkarten"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "Verwandte Beiträge"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 Blog-Paginierungsmodus"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "Wählen Sie aus, wie Besucher weitere Beiträge im Blog-Bereich durchsuchen. „Nummeriert“ ist die Standardmethode von WordPress und benötigt keine zusätzliche Seite – ältere Beiträge sind unter /page/2/, /page/3/ usw. erreichbar."
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 Nummeriert – Standard-WordPress-Paginierung auf der Startseite (keine zusätzliche Seite erforderlich)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 Archiv-Link – Schaltfläche verlinkt zur Blog-Archivseite (erfordert eine Beitragsseite in Einstellungen → Lesen)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ Mehr laden – AJAX-Schaltfläche lädt mehr Beiträge inline (keine Seitenaktualisierung)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "Link „Alle Beiträge anzeigen“ anzeigen"
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "Links zur Blog-Archivseite. Gehen Sie zu Einstellungen → Lesen und legen Sie eine „Beitragsseite“ fest, um die Blog-URL zu konfigurieren. Bei der Theme-Aktivierung wird automatisch eine „Blog“-Seite erstellt."
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "Alle Beiträge anzeigen"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "Linktext „Alle Beiträge anzeigen“."
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "Weitere Beiträge laden"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "Schaltflächentext „Mehr laden“."
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "Laden..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "Text „Laden“."
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "Keine weiteren Beiträge zum Anzeigen vorhanden"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "Meldung „Keine weiteren Beiträge“."
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "Wird angezeigt, wenn alle Beiträge geladen sind. Unten erscheint ein Link zum Archiv."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ Portfolio-Bereich"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "Unsere Arbeit"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "Meisterwerke und Projekte"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "Eine kuratierte Auswahl unserer besten handgefertigten Arbeiten und kreativen Kooperationen."
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "Layoutstil"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "Raster (Karten)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "Mauerwerk (Pinterest-Stil)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "Horizontaler Schieberegler"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "Rasterspalten"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 Spalten"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 Spalten (Standard)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 Spalten"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "Anzahl der anzuzeigenden Projekte"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "Kategoriefilter-Registerkarten anzeigen"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "Zeigen Sie Filterregisterkarten an, damit Besucher Projekte nach Kategorie filtern können."
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "Hover-Overlay auf Karten anzeigen"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "Titel-/Kategorie-Overlay beim Schweben der Karte anzeigen."
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "Schaltfläche „Alle anzeigen“ anzeigen"
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "Alle Projekte anzeigen"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "Schaltflächentext „Alle anzeigen“."
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "URL der Schaltfläche „Alle anzeigen“."
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "Link für die Schaltfläche „Alle anzeigen“. Lassen Sie das Feld leer, um die Portfolio-Seiten-URL zu verwenden."
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "Abschnittshintergrundfarbe"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "Benutzerdefinierte Hintergrundfarbe für den Portfolio-Bereich. Lassen Sie das Feld leer, um die Design-Standardeinstellung zu verwenden."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "Kartenstil"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "Schattenkarte (erhöht)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "Karte mit Rand"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "Flach (kein Rand/Schatten)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "Glaseffekt"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "Bildseitenverhältnis"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "Quadratisch (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "Querformat (4:3) – Standard"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "Breitbild (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "Porträt (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "Projekttitel auf Karte anzeigen"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "Projektkategorie/Tag auf der Karte anzeigen"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "Projektauszug/Beschreibung anzeigen"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "Portfolio-Inhaltsquelle"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "Wählen Sie „Benutzerdefinierte Elemente (Standalone)“, um unten Ihre eigenen Projekte zu definieren – völlig unabhängig von WordPress-Beiträgen. Wählen Sie „WordPress-Beiträge“ nur, wenn Sie veröffentlichte Beiträge automatisch abrufen möchten."
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ Benutzerdefinierte Elemente – unten definiert (eigenständig, empfohlen)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "WordPress-Beiträge (veröffentlichte Beiträge automatisch mit hervorgehobenem Bild abrufen)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "Element %d – Titel"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "Artikel %d – Kategorie/Tag"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "Element %d – Kurzbeschreibung"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "Element %d – Bild"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "Element %d – Link-URL"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "Element %d – Link in neuem Tab öffnen"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "Projektkarten"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 Teambereich"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "Die Handwerker"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "Lernen Sie unsere Meister kennen"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "Hinter jedem Stich und jeder Kreation stehen talentierte Handwerker und Designer."
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "Rasterkarten"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "Liste (Foto + Info)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "Flach (Minimal)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "Fotoform"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "Kreis"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "Quadratisch"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "Abgerundetes Rechteck"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "Rolle/Position anzeigen"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "Kurzbiografie anzeigen"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "Soziale Links auf Karten anzeigen"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "Benutzerdefinierte Hintergrundfarbe für den Teambereich. Lassen Sie das Feld leer, um den Theme-Standard zu verwenden."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "Mitglied %d – Name"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "Mitglied %d – Rolle/Position"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "Mitglied %d – Kurzbiografie"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "Mitglied %d – Foto"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "Mitglied %d – Twitter-URL"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "Mitglied %d – LinkedIn-URL"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "Mitglied %d – Instagram-URL"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "Mitglied %d – Profil-/Portfolio-URL"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "Lassen Sie das Feld leer, damit die Karte nicht anklickbar ist."
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 Abschnitt „Ressourcen“."
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "Lernen und wachsen"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "Kostenlose Anleitungen und Downloads"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "Kostenlose Tutorials, Vorlagen und herunterladbare Ressourcen, die Ihnen helfen, traditionelle und moderne Techniken zu beherrschen."
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "Liste (Symbol + Text)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "Lassen Sie das Feld leer, um den Theme-Standard zu verwenden."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "Schaltfläche „Herunterladen/Link“ auf Karten anzeigen"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "Dokumentation lesen"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "Standard-Schaltflächentext"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "Wird als Schaltflächenbezeichnung verwendet, sofern sie nicht pro Element überschrieben wird."
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "Ressource %d – Titel"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "Ressource %d – Beschreibung"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "Ressource %d – Symbol"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 Buchen"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 Code"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️Layout"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ Schild"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ Zap"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 Globus"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ CPU"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ Herz"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ Stern"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 Datei"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬Video"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 Musik"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "Ressource %d – Link-URL"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "Ressource %d – Schaltflächentext (optionale Überschreibung)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "Lassen Sie das Feld leer, um den Standard-Schaltflächentext oben zu verwenden."
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "Ressource %d – In neuem Tab öffnen"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "Ressourcenkarten"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 Community-Bereich"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "Treten Sie dem Kreis bei"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "Community-Hub"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "Vernetzen Sie sich mit anderen Kunsthandwerkern, stellen Sie Fragen und teilen Sie Ihre Kreationen."
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "Anzeigemodus"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "Neueste Themen (Liste)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "Forum-Kategorien-Raster"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "Empfohlene Diskussionen + Themen"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "Live-Statistiken + schnelle Aktionen"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "Aufruf zum Handeln + Statistiken"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "Anzahl der Themen/Artikel"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "Community-Statistiken anzeigen"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "Schaltfläche 1 anzeigen"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "Stellen Sie eine Frage"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "Schaltfläche 1 – Text"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "Schaltfläche 1 – Link-URL"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "Legen Sie die URL fest, auf die diese Schaltfläche verweist. Lassen Sie #, um den Link zum Forum-Archiv zu verwenden."
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "Schaltfläche 1 – In neuem Tab öffnen"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "Schaltfläche 2 anzeigen"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "Teilen Sie Ihr Muster"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "Schaltfläche 2 – Text"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "Schaltfläche 2 – Link-URL"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "Schaltfläche 2 – In neuem Tab öffnen"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "Schaltfläche 3 anzeigen"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "Nehmen Sie am Workshop teil"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "Schaltfläche 3 – Text"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "Schaltfläche 3 – Link-URL"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "Schaltfläche 3 – In neuem Tab öffnen"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "Besuchen Sie die vollständigen Community-Foren →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "Besuchen Sie die vollständigen Foren – Linktext"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "Am Ende der meisten Modi wird Text angezeigt, um auf vollständige Foren zu verlinken."
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "Besuchen Sie die vollständigen Foren – Link-URL"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "Lassen Sie #, um automatisch eine Verknüpfung zum bbPress-Forumsarchiv herzustellen."
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "Forumkarten"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 Community-Mitglieder"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "Unsere Gemeinschaft"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "Lernen Sie einige der leidenschaftlichen Kunsthandwerker und Schöpfer unserer wachsenden Community kennen."
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "Anzahl der anzuzeigenden Mitglieder"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ Newsletter-Bereich"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "Bleiben Sie in Verbindung"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "Treten Sie unserem Kreis bei"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "Erhalten Sie monatliche Inspiration, neue Muster, exklusive Rabatte und frühen Zugang zu neuen Kollektionen."
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "Ihre E-Mail-Adresse"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "Platzhalter für das E-Mail-Feld"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 Fußzeileneinstellungen"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "Fußzeilenlogo"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "Laden Sie ein benutzerdefiniertes Logo für die Fußzeile hoch. Lassen Sie das Feld leer, um den Site-Namen zu verwenden."
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "Fußzeile über Text"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "Copyright-Text"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "Verwenden Sie {year}, um das aktuelle Jahr automatisch einzufügen."
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "Hintergrundfarbe der Fußzeile"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "Lassen Sie das Feld leer, um den standardmäßigen dunklen Fußzeilenhintergrund des Themes zu verwenden. Wird ignoriert, wenn unten ein Fußzeilen-Hintergrundbild festgelegt ist."
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "Hintergrundbild der Fußzeile"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "Optional. Überschreibt die oben stehende Hintergrundfarbe der Fußzeile."
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "Überlagerungsfarbe für Fußzeilenbild"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "Eine halbtransparente Tönung, die über dem Fußzeilenbild platziert wird, um die Lesbarkeit des Textes zu gewährleisten."
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "Fußzeilentextfarbe"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "Für die Design-Standardeinstellung leer lassen."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "Farbe des Fußzeilen-Links"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "Farbe für Hyperlinks in der Fußzeile."
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "Fußzeilenspaltenlayout"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 Spalte (zentriert)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 Spalten"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 Spalten (Standard)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "Breit über + 3 schmale Spalten"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "Titel der Spalte 2 (Quick Links)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "Titel der Spalte 3 (Kategorien)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "Titel der Spalte 4 (Social/Connect)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "Twitter / X-URL"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "GitHub-URL"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "LinkedIn-URL"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "Instagram-URL"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "Facebook-URL"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "YouTube-URL"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "Telegramm-URL"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "WhatsApp-URL"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "Lassen Sie das Feld leer, um dieses Symbol auszublenden."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "Spalte „Schnelllinks (Seiten)“ anzeigen"
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "Kategorienspalte anzeigen"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "Spalte „Soziale Links“ anzeigen"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "Fußzeilen-Navigationsmenü anzeigen"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "Weisen Sie unter „Darstellung“ > „Menüs“ ein „Fußzeilen“-Menü zu, damit dieses angezeigt wird."
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "Text „Powered by WordPress“ anzeigen"
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "„Powered by“ / Text in der unteren Leiste"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "Benutzerdefinierter Text wird unterhalb der Copyright-Zeile angezeigt."
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "Trennlinie über der unteren Leiste anzeigen"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ Erweiterte Optionen"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "Umschalten zwischen Dunkel- und Hellmodus anzeigen"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 Standard-Themenmodus"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "Der Modus, den Erstbesucher sehen. Sobald ein Besucher den Schalter betätigt, wird seine eigene Auswahl in seinem Browser gespeichert."
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ Licht"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 Dunkel"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ Automatisch – folgen Sie den Systemeinstellungen des Besuchers"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 Lichtmodus – Benutzerdefinierter Hintergrund"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "Ersetzen Sie den weißen Hintergrund durch eine beliebige Farbe (z. B. Creme, Hellblau). Karten-, Rahmen- und Textschattierungen werden automatisch abgeleitet, sodass der Text immer lesbar bleibt. Für Standardweiß leer lassen."
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 Dunkler Modus – Benutzerdefinierter Hintergrund"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "Ersetzen Sie den marineblauen Hintergrund durch eine beliebige dunkle Farbe (z. B. tiefes Grün, warmes Anthrazit). Abgeleitete Farbtöne sorgen für einen sicheren Kontrast. Für die Standardeinstellung leer lassen."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ Themenbereich"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "Entdecken"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "Nach Thema durchsuchen"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "Finden Sie die Inhalte, die Sie interessieren, sortiert nach Themen."
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "Anzahl der Themen"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "Bild des letzten Beitrags (Icon-Fallback)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "Symbolkacheln"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "Beitragsanzahl anzeigen"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "Themen sortieren nach"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "Die meisten Beiträge zuerst"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "Alphabetisch"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "Themenkarten"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 Abschnitt „Tags“."
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "Schlüsselwörter"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "Beliebte Tags"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "Springen Sie direkt zu den Themen, über die jeder liest."
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "Anzahl der Tags"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ Archivbereich"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "Zeitmaschine"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "Site-Archiv"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "Durchsuchen Sie alles, was wir Monat für Monat veröffentlicht haben."
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "Anzahl der Monate"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "Site-Statistiken anzeigen (Beiträge, Kategorien, Tags, Kommentare)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ Kommentarschutz"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "Zusätzliche Filter, die zusätzlich zu den WordPress-Kernkommentareinstellungen angewendet werden (Einstellungen → Diskussion)."
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "Entfernen Sie ALLE HTML-Tags aus Kommentaren"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress entfernt bereits gefährliche Tags; Dadurch werden JEDES Tag (Links, Fettdruck, Bilder usw.) entfernt, sodass Kommentare immer aus reinem Text bestehen."
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "Kommentare mit Links (URLs) ablehnen"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "Kommentare, die http(s)-URLs oder www enthalten. Adressen werden mit einem freundlichen Fehler abgelehnt – eine sehr wirksame Anti-Spam-Maßnahme."
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "Blockierte Wörter/Zeichen"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "Ein Eintrag pro Zeile. Jeder Kommentar, der eines dieser Wörter oder Zeichenfolgen enthält, wird vor dem Speichern abgelehnt."
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "Mindestkommentarlänge (Zeichen)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = deaktiviert. Lehnt ultrakurzen Spam wie „nett“ ab."
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "Maximale Kommentarlänge (Zeichen)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = deaktiviert. Blockiert Wall-of-Text-Spam-Flut."
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "Wenden Sie Filter auch auf angemeldete Benutzer an"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "Standardmäßig sind Administratoren/Redakteure ausgenommen. Benutzer, die Kommentare moderieren können, sind immer ausgenommen."
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 Seiteneinstellungen"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "Helden-Slider auf Seiten anzeigen"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "Auf statischen Seiten werden nur der Hero Slider und der Newsletter angezeigt – keine anderen Titelseitenabschnitte. Der Schieberegler berücksichtigt auch seine eigene globale Sichtbarkeitseinstellung."
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "Newsletter auf Seiten anzeigen"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "Rendert in voller Breite über der Fußzeile. Berücksichtigt auch die globale Einstellung für die Newsletter-Sichtbarkeit."
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 Reihenfolge und Sichtbarkeit der Abschnitte"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "Der EINZIGE Ort zum Ein-/Ausblenden von Titelseitenabschnitten: Verwenden Sie das Augensymbol. Ziehen Sie Zeilen, um sie neu anzuordnen oder in eine Seitenleistenspalte zu verschieben."
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 Seitenansichten: Abschnitte filtern"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "Wenn Besucher ältere Beiträge durchsuchen (/page/2/ und darüber hinaus mit nummerierter Paginierung), zeigen Sie nur das Blog-Raster und die unten markierten Abschnitte an. Seite 1 zeigt immer das vollständige Layout. Deaktivieren Sie das Kontrollkästchen, um alles auf jeder Seite anzuzeigen."
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "Helden-Slider"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "Einkaufen"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "Gemeinschaft / Forum"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "Team"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "Community-Mitglieder"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "Themen"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "Ausgelagert: %s anzeigen"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "Zwischen Spalten ziehen – Auge ein-/ausblenden"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 Kartenanimationen"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "Globale Standardwerte für Kartenanimationen und Berührungsreaktionen. Sie können diese pro Abschnitt (Blog, Portfolio, Themen usw.) und pro Beitrag überschreiben."
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "Animation (Globaler Standard)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "Berührungs-/Klickreaktion (Globaler Standard)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "Animationsgeschwindigkeit (ms) – Global"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "Animationsdauer in Millisekunden (z. B. 1200). Niedriger = schneller, höher = langsamer."
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "Reaktionsgeschwindigkeit (ms) – Global"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "Dauer der Berührungs-/Klickreaktion in Millisekunden (z. B. 800). Niedriger = schneller, höher = langsamer."
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "Farbmodus (Global)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "Themenpalette (verwendet Thema Primär/Sekundär)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "Benutzerdefinierter Farbstil (global)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "Farbe 1 (Global)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "Farbe 2 / Verlaufsende (Global)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "Shop (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "Themen (Kategorien)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "Legen Sie Abschnitte hier ab, um diese Seitenleiste zu aktivieren"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "Ziehen Sie, um die Spalten neu anzuordnen oder zwischen ihnen zu wechseln"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "Dieser Abschnitt bleibt immer in der Hauptspalte"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "Klicken Sie zum Ausblenden"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "Klicken Sie zum Anzeigen"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "Linke Seitenleiste"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "Hauptspalte"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "Rechte Seitenleiste"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ Ziehen Sie Zeilen, um sie neu anzuordnen – oder ziehen Sie sie in die Felder der linken/rechten Seitenleiste, um ein 2- oder 3-Spalten-Layout zu erstellen."
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 Klicken Sie auf das Augensymbol, um einen Abschnitt anzuzeigen oder auszublenden."
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 Gesperrte Abschnitte (Hero Slider, Newsletter, Blog) bleiben immer in der Hauptspalte."
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— Globaler Standard —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "Kartenanimation"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "Kartenberührungs-/Klickreaktion"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "Kartenanimationsgeschwindigkeit (ms)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "Animationsdauer in Millisekunden (z. B. 1200). 0 = globale Animationsgeschwindigkeit verwenden."
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "Kartenreaktionsgeschwindigkeit (ms)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "Dauer der Berührungs-/Klickreaktion in Millisekunden (z. B. 800). 0 = globale Reaktionsgeschwindigkeit verwenden."
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "Kartenfarbmodus"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "Benutzerdefinierter Farbstil"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "Kartenfarbe 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "Kartenfarbe 2 / Verlaufsende"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "Keine (deaktiviert)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "Stil"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "Wählen Sie einen animierten Trennerstil. Zum Deaktivieren auf „Keine“ setzen."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "Farbe 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "Höhe (px)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "Geschwindigkeit (Sekunden, niedriger = schneller)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "Deckkraft (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ Teiler / Animierte Trennzeichen"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "Animierte Trennlinien für globale Positionen. Die Teiler pro Abschnitt befinden sich in den eigenen Einstellungen jedes Abschnitts (Oberer/Unterer Teiler)."
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "Unter Kopfzeile (Global)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "Oberhalb der Fußzeile (global)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "Forum"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "Mitglieder"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "Schlagworte"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "Oberer Teiler (vor %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "Unterer Teiler (nach %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "Abzeichentext"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "Abschnittstitel"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "Beschreibung anzeigen"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "Abschnittsbeschreibung"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "Schimmerlinie mit Farbverlauf"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "Neon-Puls-Glühen"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "Weiche Welle (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "Doppelwellenparallaxe"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "Marschierende Punkte"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "Marschierende Striche"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "Belutschi-Diamantstreifen"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "Schwungvoller Lichtstrahl"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "Equalizer-Bars"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "Funkelndes Sternenfeld"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "Schräge Streifen bewegen"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "Animierter Zickzack"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "Schwimmende Bokeh-Blasen"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "Aurora-Glühen"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "Stickstich (gestrichelt)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "Scannerlinie"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "Puls-/Herzschlaglinie"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "Kometenspur"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "Sparkle Drift"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "Pixelblöcke laufen"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "Bandfalte"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "Morphing Blob Edge"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "Elektrischer Lichtbogen"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "Fließende Pfeile"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "Konturliniendrift"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "Rotierende geometrische Formen"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "Orbitale Punkte (Ping-Pong)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "Minimaler Farbverlauf"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "Geschichtete Hügel (Parallaxe)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "Aufsteigende Funken"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "Shop-Bereich"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "Forum-Bereich"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "Portfolio-Bereich"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "Blog-Bereich"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "Abschnitt „Themen“."
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "Abschnitt „Tags“."
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "Archivbereich"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "Abschnitt „Ressourcen“."
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "Teambereich"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "Newsletter-Bereich"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "Mitgliederbereich"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "Vor %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "Nach %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "Belutschi-Diamanten (Standard)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "Diamantgitter"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "Punkte"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "Polka Dots (Groß)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "Gitterlinien"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "Kreuzschraffur"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "Diagonale Linien"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "Chevron / Zickzack"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "Sechsecke"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "Dreiecke"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "Pluszeichen"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "Quadrate"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "Ringe / Kreise"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "Sterne"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "Wellen"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "Waage"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "Kreuzstich"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "Konfetti-Formen"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "Isometrische Würfel"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "Hahnentritt"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "Fischgrätmuster"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "Schachbrett"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "Spalier / marokkanisch"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "Vierpass"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "Gitter"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "Ziegelstein"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "Weben / Korb"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "Überlappende Kreise"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "Vierzackige Sterne"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "Argyle"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "Japanische Seigaiha-Wellen"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "Blätter"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "Rosetten / Blumen"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "Zickzack (vertikal)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "Nicht kategorisiert"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%% Rabatt"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "AUS"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "Details anzeigen"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "Admin"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s bei %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "Ihr Beitrag wartet auf die Moderation."
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "Antwort"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "Neueste Beiträge"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "Suchergebnisse"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "Ergebnisse für: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "Ansicht"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "Suchen nach:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "Durchsuchen Sie Beiträge, Seiten..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "Suchen..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "Zurück"
+
+#: single.php:49
+msgid "Next"
+msgstr "Als nächstes"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "Keine Ergebnisse gefunden"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "Für „%s“ wurden leider keine Ergebnisse gefunden. Probieren Sie verschiedene Schlüsselwörter aus."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "Nichts gefunden"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "Von %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "Vorherige Folie"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "Nächste Folie"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "Beiträge"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "Kommentare"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "Bleiben Sie mit unseren neuesten Artikeln, Tutorials und Brancheneinblicken auf dem Laufenden. Regelmäßig frische Inhalte bereitgestellt."
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "Blogbeiträge"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "Empfohlene Diskussionen"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "Diskussionen"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "Antworten"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "Foren"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "Handwerker"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "Geteilte Muster"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "Hilferate"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "Geheime Bedeutung verschiedener Handarbeitsstiche"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "Kunst & Geschichte"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "Vor 2 Stunden"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "So reinigt man handgewebte Vintage-Stoffe sicher"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "Stoffpflege"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "Vor 1 Tag"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "Kommende Ausstellung lokaler Kunsthandwerker in Quetta 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "Ausstellungen"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "Vor 3 Tagen"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "Welche Garnfarben passen am besten zu marineblauen Stoffen?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "Design-Hilfe"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "Vor 1 Woche"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "Beste Belutschi-Muster für Sommerkleidung"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "Vor 2 Wochen"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "So starten Sie Ihr erstes Belutschi-Stickprojekt"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "Tutorials"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "Vor 3 Wochen"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "Workshops"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "Themen"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "Antworten"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s Themen · %2$s Antworten"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "Mitglied"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "Meisterhandwerker"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "Musterdesigner"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "Stickerei-Experte"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "Textilkünstler"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "Workshopleiter"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "Community-Moderator"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "Treffen Sie alle Mitglieder →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "Abonnieren Sie unseren Newsletter und verpassen Sie kein Update. Erhalten Sie exklusive Inhalte, Projektneuigkeiten und Einblicke in Ihren Posteingang."
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "Geben Sie Ihre E-Mail-Adresse ein..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "Abonnieren"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "Weitere Informationen"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "Noch keine Artikel. Gehen Sie zu „Darstellung“ → „Anpassen“ → „Portfolio-Bereich“ und fügen Sie Ihre Projekte hinzu (Titel, Bild, Link)."
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "Unser Portfolio"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "Ausgewählte Projekte"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "Wir präsentieren unsere besten Arbeiten, die Tradition mit Innovation verbinden. Jedes Projekt erzählt eine einzigartige Geschichte von Kreativität und Handwerkskunst."
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "Alle"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "Projektdokumentation"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "Umfassende Dokumentation, die Ihnen den Einstieg erleichtert und Ihnen hilft, das Beste aus unseren Projekten herauszuholen."
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "Entdecken Sie authentisches belutschisches Kunsthandwerk und moderne Designerwaren."
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "Produkt anzeigen"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "Durchsuchen Sie den gesamten Store"

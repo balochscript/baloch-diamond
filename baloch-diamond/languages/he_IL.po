@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Hebrew (he_IL)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Hebrew\nLanguage: he_IL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Hebrew\nLanguage: he_IL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "אבודים במדבר"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "הדף שאתה מחפש נדד אל מדבר באלוצ'י העצום. בואו להדריך אותך בחזרה הביתה."
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "חזרה לבית"
+
+#: archive.php:20
+msgid "Category"
+msgstr "קטגוריה"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "תג"
+
+#: archive.php:53
+msgid "Author"
+msgstr "מחבר"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "ארכיון שנתי"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "ארכיון חודשי"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "ארכיון יומי"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "ארכיון"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "תגובות סגורות."
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "השאר תגובה"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "היה הראשון להגיב"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← בטל תגובה"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "השם שלך*"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "האימייל שלך *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "אתר אינטרנט (אופציונלי)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "כתוב את התגובה שלך..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "מחובר בתור %s."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "להתנתק?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "פרסם תגובה"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "נושא וורדפרס מובחר בהשראת היופי הנצחי של אומנות רקמה של Balochi. המקום שבו מסורת פוגשת מצוינות עיצוב אתרים מודרני."
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {שנה} Baloch Diamond. נוצר באהבה ומורשת."
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "מופעל על ידי WordPress & Baloch Diamond Theme."
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "קישורים מהירים"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "קטגוריות"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "התחבר אלינו"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "משאבים"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "צור קשר"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "בית"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "עוצב עם 💎 על ידי Baloch Diamond. כֹּל הַזְכוּיוֹת שְׁמוּרוֹת."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "החלף נושא"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "קטעי סרגל צד שמאל"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "קטעי סרגל צד ימין"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "תפריט ראשי"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "תפריט כותרת תחתונה"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "בית"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "בלוג"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "Baloch Diamond:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "לחוויה הטובה ביותר, הגדר עמוד ראשי סטטי ודף פוסטים (למשל \"בלוג\") כך שללחצן \"הצג את כל הפוסטים\" יהיה יעד."
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "Go to Settings → Reading"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "לבטל"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "Your comment is too short. Please write at least %d characters."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "הערה נדחתה"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "Your comment is too long. Please keep it under %d characters."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "תגובות המכילות קישורים אינן מותרות באתר זה."
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "התגובה שלך מכילה מילים שאינן מותרות באתר זה."
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "שיפוע יהלום"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "גבול רקום"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "באנר CTA של יהלום"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "באנר קריאה לפעולה עם כותרת וכפתור גרדיאנט, בסגנון Baloch Diamond."
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "Where Tradition Meets Modern Design"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "גלה אומנות אותנטית השזורה בכל פרט."
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "חקור עכשיו"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "Search posts, projects, docs..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "לא נמצאו תוצאות עבור"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "ניווט"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "צפה בארכיון המלא"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "עמודה תחתונה עמודה 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "Widgets in footer column 1"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "עמודה תחתונה עמודה 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "ווידג'טים בעמודה תחתונה 2"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "עמודה תחתונה עמודה 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "ווידג'טים בעמודה 3 התחתונה"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "נא להזין כתובת אימייל חוקית."
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "אתה כבר מנוי!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "רשימת המנויים מלאה. נא לפנות לבעל האתר."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "תודה שנרשמת!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "קרא עוד"
+
+#: header.php:74
+msgid "Search"
+msgstr "חפש"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "ניווט ראשי"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "חשבון"
+
+#: header.php:144
+msgid "Cart"
+msgstr "עגלה"
+
+#: header.php:156
+msgid "Menu"
+msgstr "תפריט"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "סגור תפריט"
+
+#: header.php:205
+msgid "Close search"
+msgstr "סגור חיפוש"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "בלוג"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "עדכונים אחרונים"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "הישאר מעודכן עם המאמרים האחרונים שלנו, הדרכות ותובנות התעשייה."
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "חדש יותר"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "ישן יותר"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "לא נמצאו פוסטים"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "נראה שאיננו יכולים למצוא את מה שאתה מחפש. אולי חיפוש יכול לעזור."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "אין"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "Glow Pulse Border"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "גבול שיפוע מסתובב"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "שימר סוויפ"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "לצוף / לרחף"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "ציור גבול (לולאה אוטומטית)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "גבול ניאון דאש"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "רוק / הטיה בתלת מימד"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "טבעת דופק"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "מבטאים פינתיים"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "זרימת גבול שיפוע"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "כוכב נופל (שביל)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "ריפל טאפ"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "לחץ & פופ"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "Flip Peek"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "זוהר פרץ"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "לְנַעֵר"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "סובב את הפופ"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "מבזק גבול"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "להקפיץ למעלה"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "לחץ על הטיה"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "פרץ ניצוץ"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "גלויות (בלוג / ארכיון)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "גלויות קשורות"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "פורטפוליו / כרטיסי פרויקט"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "קלפי נושא / קטגוריה"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "כרטיסי צוות"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "חנות / כרטיסי מוצר"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "כרטיסי פורום / נושאים"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "כרטיסי משאבים / מסמכים"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "כרטיסי חבר"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "כרטיסי ארכיון"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 אנימציית קלפים (Baloch Diamond)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— השתמש במדור/הגדרה גלובלית —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "אנימציה"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "גע / לחץ על תגובה"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "מהירות אנימציה (ms)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "משך הנפשה באלפיות שניות (למשל 1200). 0 = השתמש בקטע/מהירות אנימציה גלובלית."
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "מהירות תגובה (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "משך התגובה של מגע/קליק באלפיות שניות (למשל 800). 0 = השתמש בקטע/מהירות תגובה גלובלית."
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "מצב צבע"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— השתמש בהגדרה גלובלית —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "לוח נושאים (ראשי/משוני)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "צבעים מותאמים אישית"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "סגנון צבע"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "שיפוע (2 צבעים)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "צבע יחיד"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "צבע 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "צבע 2 (הדרגה)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "הגדרות אלו חלות על כרטיס הפוסט הזה בכל מקום שהוא מופיע."
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 הגדרות יהלומי Baloch"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 צבעים והגדרות קבועות מראש"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "צבע קבוע מראש"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "ברירת מחדל (שמיים + כתום)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "אוקיינוס (כחול + ציאן)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "מדבר (כתום + אדום)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "יער (ירוק)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "רויאל (סגול + ורוד)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 צבעים מותאמים אישית (מוגדר למטה)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "צבע ראשי"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "משמש ללחצנים, קישורים והדגשות."
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "צבע משני"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "משמש למצבי ריחוף והדגשות."
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "המחוון צבע צל של טקסט"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "בחר צבע צל מותאם אישית עבור כותרות המחוון הראשי של הגיבור."
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "אפשר קישוט רקמת Balochi"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "מקשט כל קו שיפוע, פס וכפתור ברחבי האתר (כפתורים, חוצצים, תגים, החלפת מצב כהה, עימוד וכו') עם דפוס תפר רקמה מסורתי של Baloch."
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "צבע חוט רקמה 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "צבע תפר/חוט ראשי (משמש לקו המקווקו של תפר הריצה)."
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "צבע חוט רקמה 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "צבע תפר משני (משמש למוטיב היהלומים הקטנים)."
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 טיפוגרפיה וגופנים"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "גופן ראשי (טקסט גוף)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "העלאה מותאמת אישית (ראה למטה)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "העלה גופן ראשי מותאם אישית"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "העלה קובץ ‎.woff2 לגוף הטקסט. בחר \"העלאה מותאמת אישית\" למעלה לשימוש."
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "גופן כותרת"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "העלה גופן כותרת מותאמת אישית"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "העלה קובץ .woff2 עבור כותרות. בחר \"העלאה מותאמת אישית\" למעלה לשימוש."
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "גופן RTL (פרסית / ערבית / בלוצ'י)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "בחר את משפחת הגופנים עבור סקריפטים פרסיים, בלוצ'י, ערבית ושאר סקריפטים מימין לשמאל (RTL)."
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "העלה גופן RTL מותאם אישית"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "העלה את קובץ הגופן המותאם אישית שלך (מומלץ: .woff2). פועל רק אם \"העלאה מותאמת אישית\" נבחרה למעלה."
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 תכונות ליבה מתקדמות"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "הפעל דפוסי רקמה מונפשים"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "סמן כדי להפעיל אנימציות גלילה ברקע של תפר איטי ואלגנטי."
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "סגנון דפוס רקע"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "בחר את תבנית המוטיב הגיאומטרי המשמשת ברקע מקטעים (אזורים עם דפוסי .balochi כמו פורטפוליו/צוות, ובאופן אופציונלי כל המקטעים/דף)."
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "מצב צבע דפוס"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "פלטת ערכת הנושא משתמשת בצבעי הנושא העיקריים/משניים. עבור להתאמה אישית כדי לבחור צבעי דפוס באופן ידני."
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "צבע דפוס 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "משמש כאשר מצב צבע דפוס הוא מותאם אישית."
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "צבע תבנית 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "אטימות תבנית (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = בלתי נראה, 100 = גלוי לחלוטין. ברירת מחדל 15% (עדין, זהה למקור)."
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "גודל תבנית (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "שולט בקנה מידה/מרווח דפוס (10-300 פיקסלים)."
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "מהירות הנפשה של דפוס (שניות)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "נמוך יותר = מהיר יותר. משמש כאשר דפוסי רקמה מונפשים מופעלים."
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "החל דפוס על"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "היכן מופיעה הדפוס שנבחר."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "קטעי דפוס בלבד (פורטפוליו/צוות/ברירת מחדל)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "כל קטעי דף הבית"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "רקע עמוד שלם"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "אפשר טעינת שימר שלד"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "הדמיית מעברי חסימת תוכן בעלי אופטימיזציה גבוהה ברשתות איטיות."
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 הגדרות כותרת"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "תצוגת מרכז כותרות"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "סמל אתר בלבד"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "סמל + כותרת אתר"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "סמל + כותרת + תיאור"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "כותרת בלבד (ללא סמל)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "כותרת + תיאור (ללא סמל)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "סוג רקע כותרת"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "ברירת מחדל (רקע נושא)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "צבע אחיד"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "מִדרוֹן"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "תמונה מותאמת אישית"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "תמונת רקע של כותרת"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "משמש כאשר \"תמונה מותאמת אישית\" נבחרה למעלה."
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "צבע שכבת כותרת תמונה"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "גוון שקוף למחצה ממוקם מעל תמונת הכותרת כדי לשמור על קריאת הלוגו/תפריט."
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "צבע רקע של כותרת"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "משמש כאשר \"צבע אחיד\" נבחר."
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "צבע שיפוע 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "משמש כאשר \"הדרגה\" נבחרה."
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "צבע שיפוע 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "כיוון שיפוע"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "מלמעלה למטה"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "משמאל לימין"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "אלכסון (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "מלמטה למעלה"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "מימין לשמאל"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "אלכסון (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ סליידר גיבור"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "גובה המחוון"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "בחר גובה מוגדר מראש עבור המחוון הגיבור (מגיב וקל לשימוש)."
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "זעיר - 120 פיקסלים"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "קטן מאוד - 180 פיקסלים"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "קטן קבוע - 240 פיקסלים"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "קומפקטי - 300 פיקסלים"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "צר - 360 פיקסלים"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "דק - 20% מהמסך"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "קצר - 25% מהמסך"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "מיני - 30% מהמסך"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "קטן - 35% מהמסך"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "בינוני-קטן - 40% מהמסך"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "בינוני - 50% מהמסך"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "ברירת מחדל - 55% מהמסך"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "גדול - 65% מהמסך"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "גדול במיוחד - 75% מהמסך"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "מסך מלא - 100% מהמסך"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "קבוע - 400 פיקסלים"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "קבוע - 500 פיקסלים"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "קבוע - 600 פיקסלים"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "קבוע - 700 פיקסלים"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 אפקט מעבר שקופיות"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "בחר כיצד שקופיות משתנות. אתה יכול לצפות בתצוגה מקדימה של האפקט שנבחר ב-Customizer."
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "דעיכה (קלאסית)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "החלק אופקי"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "החלק אנכית"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "זום"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "ספר / היפוך עמוד"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "קובייה תלת מימדית"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "קלפים"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "Coverflow"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "פרלקסה"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "קן ברנס + פייד"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ מהירות מעבר (ms)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "כמה מהר פועלת האנימציה של מעבר השקופיות. נמוך יותר = מהיר יותר."
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ הפעלה אוטומטית של שקופיות"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ השהיית הפעלה אוטומטית (ms)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "כמה זמן כל שקופית נשארת לפני ההחלפה (כאשר הפעלה אוטומטית פועלת)."
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 צבע שכבת טקסט"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "צבע השיפוע מאחורי הכותרת/הקטע של השקופית. ברירת המחדל היא שחור; נסה את צבע המותג שלך לקבלת מראה כהה."
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ חוזק שכבת טקסט (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = שקוף לחלוטין (ללא פס בכלל), 100 = צבע אחיד. ברירת מחדל 80. כוונן בחופשיות - צל טקסט הכותרת שומר על טקסט קריא בערכים נמוכים."
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "מקור המחוון"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "פוסטים אחרונים (עם תמונה מוצגת)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "פוסטים/דפים נבחרים בהתאמה אישית"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "מספר שקופיות (אחרונים)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "מקסימום 7 מגלשות."
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— בחר פוסט או עמוד —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(עמוד)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "שקופית %d — בחר פוסט/עמוד"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "בחר כל פוסט או עמוד שפורסם. עדיפות לפוסטים עם תמונות מוצגות. ★ אומר שיש לו תמונה."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ חנות ראווה (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "פרימיום מרקטפלייס"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "אוספים מלאכותיים"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "חקור בגדים רקומים ביד, מלאכת יד אותנטית של Baloch ומוצרי מעצבים מודרניים שנעשו עם תשומת לב מעולה לפרטים."
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "סגנון תצוגת מוצר"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "פריסת רשת (כרטיסים)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "מחוון גלילה אופקי (ידידותי ל-RTL / LTR)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "כרטיס גדול יחיד + כפתורי ניווט"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "בחר את התצוגה הראשית. כל הפריסות מושכות נתוני מוצר אמיתיים (תמונה, מחיר, הנחה, דירוג)."
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "מסנן חלון ראווה של מוצר"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "כניסות חדשות / מוצרים אחרונים"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "במבצע (מוצרים בהנחה)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "מוצרים מומלצים (מומלץ)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "המוצרים הנמכרים ביותר / פופולריים"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "מספר המוצרים להצגה"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— אין / ריק —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "מוצר מותאם אישית %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "בחר מוצר עבור עמדת כרטיס זה."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "סגנון תג הנחה"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "בחר את הצורה/סגנון של תג ההנחה המוצג במוצרי המבצע."
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "סימניה (נוכחית)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "סרט פינתי אלכסוני"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "חותם עגול"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "תלו תג"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "מדבקת Starburst"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "תג הגלולה"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "פינה מקופלת"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "כרטיס/קופון"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "תג מגן"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "דגל תלוי"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "רוזטה / מדליה"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "מיקום תג הנחה"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "למעלה מימין"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "שמאל למעלה"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "גודל תג הנחה (פיקסלים)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "שולט בגודל התג. מומלץ: 40–80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "צבע תג הנחה"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "צבע טקסט של תג הנחה"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "צבע מבטא של תג הנחה"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "כרטיסי מוצר"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 מדור הבלוג"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "התובנות האחרונות"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "מהסטודיו"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "סיפורים, הדרכות והשראה מעולם האמנות בלוצ'י והעיצוב המודרני."
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "הצג תג מדור"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "הצג את כותרת המדור"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "טקסט לחצן \"קרא עוד\"."
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "הצג תמונה מומלצת"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "הצג את תג התאריך בתמונה"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "הצג את שם המחבר"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "הצג ספירת תגובות"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "הצג תג קטגוריה"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "הצג קטע פוסט"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "הצג את כפתור \"קרא עוד\"."
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "גלויות"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "פוסטים קשורים"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 מצב עימוד בלוג"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "בחר כיצד מבקרים גולשים בפוסטים נוספים בקטע הבלוג. \"ממוספר\" היא הדרך הרגילה של וורדפרס ואין צורך בעמוד נוסף - ניתן להגיע לפוסטים ישנים ב- /page/2/, /page/3/ וכן הלאה."
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 ממוספר - עימוד וורדפרס סטנדרטי בעמוד הראשון (אין צורך בעמוד נוסף)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 קישור לארכיון - קישורי לחצן לדף ארכיון הבלוג (דורש עמוד פוסטים בהגדרות → קריאה)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ טען עוד - כפתור AJAX טוען יותר פוסטים בשורה (ללא רענון עמוד)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "הצג קישור \"הצג את כל הפוסטים\"."
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "קישורים לדף ארכיון הבלוג. עבור אל הגדרות ← קריאה והגדר \"דף פוסטים\" כדי להגדיר את כתובת האתר של הבלוג. דף \"בלוג\" נוצר באופן אוטומטי בהפעלת ערכת נושא."
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "הצג את כל הפוסטים"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "טקסט קישור \"הצג את כל הפוסטים\"."
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "טען עוד פוסטים"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "טקסט לחצן \"טען עוד\"."
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "טוען..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "טקסט \"טוען\"."
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "אין יותר פוסטים להצגה"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "הודעת \"אין יותר פוסטים\"."
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "מוצג כאשר כל הפוסטים נטענים. קישור לארכיון מופיע למטה."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ מדור תיקים"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "העבודה שלנו"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "יצירות מופת ופרויקטים"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "מבחר אצור של עבודות יד הטובות ביותר שלנו ושיתופי פעולה יצירתיים."
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "סגנון פריסה"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "רשת (כרטיסים)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "בנייה (בסגנון פינטרסט)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "מחוון אופקי"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "עמודות רשת"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 עמודות"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 עמודות (ברירת מחדל)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 עמודות"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "מספר הפרויקטים להצגה"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "הצג כרטיסיות מסנן קטגוריות"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "הצג כרטיסיות סינון כדי לאפשר למבקרים לסנן פרויקטים לפי קטגוריה."
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "הצג שכבת ריחוף בכרטיסים"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "הצג שכבת-על של כותרת/קטגוריה בעת ריחוף של הכרטיס."
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "הצג את כפתור \"הצג הכל\"."
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "הצג את כל הפרויקטים"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "טקסט לחצן \"הצג הכל\"."
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "כתובת האתר של לחצן \"הצג הכל\"."
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "קישור ללחצן הצג הכל. השאר ריק כדי להשתמש בכתובת האתר של דף הפורטפוליו."
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "צבע רקע של סעיף"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "צבע רקע מותאם אישית עבור מדור תיק העבודות. השאר ריק כדי להשתמש בברירת המחדל של ערכת הנושא."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "סגנון כרטיס"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "כרטיס צל (מוגבה)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "כרטיס גבול"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "שטוח (ללא גבול/צל)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "אפקט זכוכית"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "יחס גובה-רוחב תמונה"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "ריבוע (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "נוף (4:3) - ברירת מחדל"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "מסך רחב (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "דיוקן (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "הצג את כותרת הפרויקט בכרטיס"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "הצג את קטגוריית הפרויקט/תג בכרטיס"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "הצג קטע/תיאור פרויקט"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "מקור תוכן תיק"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "בחר \"פריטים מותאמים אישית (עצמאי)\" כדי להגדיר פרויקטים משלך למטה - בלתי תלוי לחלוטין בפוסטים של וורדפרס. בחר \"פוסטים בוורדפרס\" רק אם אתה רוצה למשוך פוסטים שפורסמו באופן אוטומטי."
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ פריטים מותאמים אישית - מוגדרים למטה (עצמאי, מומלץ)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "פוסטים של וורדפרס (שליפה אוטומטית של פוסטים שפורסמו עם תמונה מוצגת)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "פריט %d - כותרת"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "פריט %d — קטגוריה / תג"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "פריט %d — תיאור קצר"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "פריט %d — תמונה"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "פריט %d - כתובת URL של קישור"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "פריט %d - פתח קישור בכרטיסייה חדשה"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "כרטיסי פרויקט"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 מדור צוות"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "בעלי המלאכה"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "הכירו את המאסטרים שלנו"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "אומנים ומעצבים מוכשרים מאחורי כל תפר ויצירה."
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "כרטיסי רשת"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "רשימה (תמונה + מידע)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "שטוח (מינימלי)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "צורת תמונה"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "מעגל"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "ריבוע"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "מלבן מעוגל"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "הצג תפקיד / עמדה"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "הצג ביוגרפיה קצרה"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "הצג קישורים חברתיים בכרטיסים"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "צבע רקע מותאם אישית עבור מדור הצוות. השאר ריק עבור ברירת המחדל של העיצוב."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "חבר %d — שם"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "חבר %d — תפקיד/תפקיד"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "חבר %d - ביוגרפיה קצרה"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "חבר %d — תמונה"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "חבר %d - כתובת אתר של טוויטר"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "חבר %d - כתובת אתר של LinkedIn"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "חבר %d - כתובת אתר של אינסטגרם"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "חבר %d - כתובת אתר של פרופיל/תיק"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "השאר ריק כדי להפוך את הכרטיס ללא לחיצה."
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 מדור משאבים"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "למד וגדל"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "מדריכים והורדות בחינם"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "הדרכות חינם, תבניות ומשאבים להורדה שיעזרו לך לשלוט בטכניקות מסורתיות ומודרניות."
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "רשימה (סמל + טקסט)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "השאר ריק עבור ברירת המחדל של העיצוב."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "הצג את לחצן הורדה/קישור בכרטיסים"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "קרא תיעוד"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "טקסט לחצן ברירת מחדל"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "משמש כתווית הכפתור, אלא אם נדחתה לכל פריט."
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "משאב %d - כותרת"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "משאב %d — תיאור"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "משאב %d — סמל"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 ספר"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 קוד"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ פריסה"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ מגן"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ זאפ"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 גלובוס"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ מעבד"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ לב"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ כוכב"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 קובץ"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬 סרטון"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 מוזיקה"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "משאב %d - כתובת URL של קישור"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "משאב %d - טקסט לחצן (עקיפה אופציונלית)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "השאר ריק כדי להשתמש בטקסט של לחצן ברירת המחדל שלמעלה."
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "משאב %d — פתח בכרטיסייה חדשה"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "כרטיסי משאבים"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 מדור קהילה"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "הצטרף למעגל"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "מרכז קהילה"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "התחבר עם אומנים אחרים, שאל שאלות ושתף את היצירות שלך."
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "מצב תצוגה"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "נושאים אחרונים (רשימה)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "רשת קטגוריות הפורום"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "דיונים מומלצים + נושאים"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "סטטיסטיקה חיה + פעולות מהירות"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "קריאה לפעולה + סטטיסטיקה"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "מספר נושאים / פריטים"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "הצג סטטיסטיקות קהילה"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "הצג כפתור 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "שאל שאלה"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "כפתור 1 - טקסט"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "לחצן 1 - כתובת אתר קישור"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "הגדר את כתובת האתר שאליה כפתור זה מצביע. השאר את # כדי להשתמש בקישור לארכיון הפורום."
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "לחצן 1 - פתח בכרטיסייה חדשה"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "הצג כפתור 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "שתף את התבנית שלך"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "כפתור 2 - טקסט"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "לחצן 2 - כתובת אתר קישור"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "כפתור 2 - פתח בכרטיסייה חדשה"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "הצג כפתור 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "הצטרפו לסדנה"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "כפתור 3 - טקסט"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "כפתור 3 - כתובת אתר קישור"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "כפתור 3 - פתח בכרטיסייה חדשה"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "בקר בפורומים קהילתיים מלאים →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "בקר בפורומים מלאים - טקסט קישור"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "טקסט המוצג בתחתית רוב המצבים לקישור לפורומים מלאים."
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "בקר בפורומים מלאים - כתובת אתר קישור"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "השאר # לקישור אוטומטי לארכיון הפורום של bbPress."
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "כרטיסי פורום"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 חברי קהילה"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "הקהילה שלנו"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "פגשו כמה מהאומנים והיוצרים הנלהבים בקהילה ההולכת וגדלה שלנו."
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "מספר החברים להצגה"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ מדור ניוזלטר"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "הישאר מחובר"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "הצטרף למעגל שלנו"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "קבל השראה חודשית, דפוסים חדשים, הנחות בלעדיות וגישה מוקדמת לקולקציות חדשות."
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "כתובת המייל שלך"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "מציין שדה דוא\"ל"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 הגדרות כותרת תחתונה"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "לוגו כותרת תחתונה"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "העלה לוגו מותאם אישית עבור הכותרת התחתונה. השאר ריק כדי להשתמש בשם האתר."
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "כותרת תחתונה על טקסט"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "טקסט זכויות יוצרים"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "השתמש ב-{year} כדי להוסיף אוטומטית את השנה הנוכחית."
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "צבע רקע של כותרת תחתונה"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "השאר ריק לרקע ברירת המחדל של ערכת הכותרת התחתונה הכהה. התעלמות כאשר תמונת רקע של כותרת תחתונה מוגדרת למטה."
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "תמונת רקע של כותרת תחתונה"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "אופציונלי. עוקף את צבע הרקע של הכותרת התחתונה למעלה."
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "צבע שכבת-על של כותרת תחתונה"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "גוון שקוף למחצה ממוקם מעל תמונת הכותרת התחתונה כדי לשמור על קריא טקסט."
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "צבע טקסט תחתון"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "השאר ריק עבור ברירת המחדל של ערכת הנושא."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "צבע קישור כותרת תחתונה"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "צבע עבור היפר-קישורים בתוך הכותרת התחתונה."
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "פריסת עמודה תחתונה"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "עמודה אחת (מרוכזת)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 עמודות"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 עמודות (ברירת מחדל)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "רחב בערך + 3 עמודים צרים"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "כותרת עמודה 2 (קישורים מהירים)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "כותרת עמודה 3 (קטגוריות)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "כותרת עמודה 4 (חברתי/התחברות)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "כתובת URL של Twitter / X"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "כתובת אתר של GitHub"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "כתובת האתר של לינקדאין"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "כתובת האתר של אינסטגרם"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "כתובת האתר של פייסבוק"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "כתובת האתר של YouTube"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "כתובת URL של טלגרם"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "כתובת האתר של WhatsApp"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "השאר ריק כדי להסתיר את הסמל הזה."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "הצג עמודת קישורים מהירים (דפים)."
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "הצג את עמודת הקטגוריות"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "הצג את עמודת הקישורים החברתיים"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "הצג תפריט ניווט בכותרת תחתונה"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "הקצה תפריט \"כותרת תחתונה\" במראה > תפריטים כדי שזה יופיע."
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "הצג טקסט \"מופעל על ידי וורדפרס\"."
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"מופעל על ידי\" / טקסט סרגל תחתון"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "טקסט מותאם אישית המוצג מתחת לשורת זכויות היוצרים."
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "הצג קו מפריד מעל הסרגל התחתון"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ אפשרויות מתקדמות"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "הצג החלפת מצב כהה/בהיר"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 מצב ערכת נושא ברירת מחדל"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "המצב שמבקרים בפעם הראשונה רואים. ברגע שמבקר משתמש במתג, הבחירה שלו נזכרת בדפדפן שלו."
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ אור"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 כהה"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ אוטומטי - עקוב אחר העדפת המערכת של המבקר"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 מצב אור - רקע מותאם אישית"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "החלף את הרקע הלבן בכל צבע (למשל שמנת, תכלת). גווני כרטיסים, גבול וטקסט נגזרים באופן אוטומטי כך שהטקסט תמיד נשאר קריא. השאר ריק עבור לבן ברירת מחדל."
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 מצב כהה - רקע מותאם אישית"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "החלף את הרקע הצי עם כל צבע כהה (למשל ירוק עמוק, פחם חם). גוונים נגזרים שומרים על בטיחות הניגוד. השאר ריק לברירת המחדל."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ מדור נושאים"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "חקור"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "דפדוף לפי נושאים"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "מצא את התוכן שחשוב לך, מאורגן לפי נושא."
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "מספר נושאים"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "תמונת פוסט אחרונה (החלפה של סמל)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "אריחי סמלים"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "הצג ספירת פוסטים"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "הזמינו נושאים לפי"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "רוב הפוסטים תחילה"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "אלפביתי"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "כרטיסי נושא"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 מדור תגיות"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "מילות מפתח"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "תגים פופולריים"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "קפוץ ישר לנושאים שכולם קוראים עליהם."
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "מספר תגים"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ מדור ארכיון"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "מכונת זמן"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "ארכיון האתר"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "עיין בכל מה שפרסמנו, חודש אחר חודש."
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "מספר חודשים"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "הצג סטטיסטיקת אתר (פוסטים, קטגוריות, תגיות, הערות)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ הגנת תגובה"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "מסננים נוספים שהוחלו על גבי הגדרות הליבה של הערות וורדפרס (הגדרות → דיון)."
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "הסר את כל תגי ה-HTML מהערות"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "וורדפרס כבר מסירה תגים מסוכנים; זה מסיר כל תג (קישורים, מודגשות, תמונות...) כך שההערות הן תמיד טקסט רגיל."
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "דחה תגובות המכילות קישורים (כתובות אתרים)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "הערות הכוללות http(s) URL או www. כתובות נדחות בשגיאה ידידותית - אמצעי אנטי-ספאם יעיל מאוד."
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "מילים / תווים חסומים"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "ערך אחד בכל שורה. כל הערה המכילה אחת מהמילים או רצפי התווים הללו נדחית לפני שמירתה."
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "אורך הערה מינימלי (תווים)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = מושבת. דוחה ספאם קצר במיוחד כמו \"נחמד\"."
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "אורך הערה מקסימלי (תווים)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = מושבת. חוסם הצפות דואר זבל של חומת טקסט."
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "החל מסננים גם על משתמשים מחוברים"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "כברירת מחדל, מנהלי מערכת/עורכים פטורים. משתמשים שיכולים למתן תגובות תמיד פטורים."
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 הגדרות עמוד"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "הצג את מחוון הגיבור בדפים"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "דפים סטטיים מציגים רק את ה-Hero Slider ואת הניוזלטר - אין קטעים אחרים בעמוד הראשון. המחוון גם מכבד את הגדרת הנראות הגלובלית שלו."
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "הצג ניוזלטר ב-Pages"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "מוצג ברוחב מלא מעל הכותרת התחתונה. מכבד גם את הגדרת הנראות העולמית של ניוזלטר."
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 סדר ונראות של מדורים"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "המקום היחיד להראות/להסתיר קטעים בעמוד הראשון: השתמש בסמל העין. גרור שורות כדי לסדר מחדש או להעביר אותן לעמודה בסרגל צד."
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 צפיות בדפי: קטעי סינון"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "כאשר מבקרים גולשים בפוסטים ישנים יותר (/page/2/ ואילך באמצעות עימוד ממוספר), הצג רק את רשת הבלוג בתוספת הקטעים המסומנים למטה. עמוד 1 תמיד מציג את הפריסה המלאה. בטל את הסימון כדי להציג הכל בכל עמוד."
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "סליידר גיבור"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "חנות"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "קהילה / פורום"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "תיק השקעות"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "צוות"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "ניוזלטר"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "חברי הקהילה"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "נושאים"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "בדפי: הצג %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "גרור בין עמודות - החלף את העין כדי להציג/להסתיר"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 אנימציות קלפים"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "ברירות מחדל גלובליות עבור אנימציות כרטיסים ותגובות מגע. אתה יכול לעקוף אותם לפי מדור (בלוג, תיק עבודות, נושאים וכו') ולכל פוסט."
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "אנימציה (ברירת מחדל גלובלית)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "תגובת מגע/קליק (ברירת מחדל גלובלית)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "מהירות אנימציה (ms) - גלובלית"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "משך הנפשה באלפיות שניות (למשל 1200). נמוך יותר = מהיר יותר, גבוה יותר = לאט יותר."
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "מהירות תגובה (ms) - גלובלית"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "משך התגובה של מגע/קליק באלפיות שניות (למשל 800). נמוך יותר = מהיר יותר, גבוה יותר = לאט יותר."
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "מצב צבע (גלובלי)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "פלטת ערכות נושא (משתמשת בנושא ראשי/משוני)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "סגנון צבע מותאם אישית (גלובלי)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "צבע 1 (גלובלי)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "צבע 2 / קצה שיפוע (גלובלי)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "חנות (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "נושאים (קטגוריות)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "שחרר כאן קטעים כדי להפעיל את סרגל הצד הזה"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "גרור כדי לסדר מחדש או לעבור בין עמודות"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "קטע זה תמיד נשאר בעמודה הראשית"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "לחץ כדי להסתיר"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "לחץ כדי להציג"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "סרגל צד שמאל"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "עמודה ראשית"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "סרגל צד ימין"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ גרור שורות לסדר מחדש - או גרור אותן לתיבות סרגל הצד השמאלי/ימני כדי ליצור פריסה של 2 או 3 עמודות."
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 לחץ על סמל העין כדי להציג או להסתיר קטע."
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 מדורים נעולים (Hero Slider, ניוזלטר, בלוג) תמיד נשארים בעמודה הראשית."
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "- ברירת מחדל גלובלית -"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "אנימציית כרטיסים"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "תגובת מגע/קליק בכרטיס"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "מהירות הנפשת כרטיס (מילישניות)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "משך הנפשה באלפיות שניות (למשל 1200). 0 = השתמש במהירות הנפשה גלובלית."
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "מהירות תגובה של כרטיס (מילישניות)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "משך התגובה של מגע/קליק באלפיות שניות (למשל 800). 0 = השתמש במהירות תגובה גלובלית."
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "מצב צבע כרטיס"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "סגנון צבע מותאם אישית"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "צבע כרטיס 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "צבע כרטיס 2 / קצה שיפוע"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "אין (נכה)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "סגנון"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "בחר סגנון מפריד מונפש. הגדר ל-None כדי להשבית."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "צבע 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "גובה (px)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "מהירות (שניות, נמוכה יותר = מהירה יותר)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "אטימות (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ חוצצים / מפרידים מונפשים"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "מחיצות מונפשות עבור עמדות גלובליות. מחלקים לכל חלק נמצאים בתוך ההגדרות של כל חלק (מחלק עליון/תחתון)."
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "תחת כותרת (גלובלי)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "כותרת תחתונה מעל (גלובלי)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "פורום"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "חברים"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "תגים"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "מחלק עליון (לפני %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "מחלק תחתון (אחרי %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "טקסט תג"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "כותרת המדור"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "הצג תיאור"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "תיאור הסעיף"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "שיפוע שימר קו"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "ניאון דופק זוהר"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "Soft Wave (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "פרלקס גל כפול"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "צועדת נקודות"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "מקפים צועדים"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "רצועת יהלומי בלוצ'י"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "קרן אור גורפת"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "סרגלי אקולייזר"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "נצנוץ סטארפילד"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "נעים פסים מלוכסנים"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "זיגזג מונפש"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "בועות בוקה צפות"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "אורורה זוהר"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "תפר רקמה (מקווקו)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "קו סורק"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "דופק / קו פעימות לב"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "שביל השביטים"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "Sparkle Drift"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "Pixel Blocks Run"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "קיפול סרט"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "Morphing Blob Edge"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "קשת חשמלית"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "חצים זורמים"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "נסחף קווי מתאר"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "צורות גיאומטריות מסתובבות"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "נקודות מסלוליות (פינג-פונג)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "דהיית שיפוע מינימלית"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "Layered Hills (Parallax)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "ניצוצות עולים"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "מדור חנות"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "מדור הפורום"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "מדור תיקי השקעות"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "מדור הבלוג"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "מדור נושאים"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "מדור תגים"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "מדור ארכיון"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "מדור משאבים"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "מדור צוות"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "מדור ניוזלטר"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "מדור חברים"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "לפני %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "לאחר %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "Balochi Diamonds (ברירת מחדל)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "רשת יהלומים"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "נקודות"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "נקודות פולקה (גדולות)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "קווי רשת"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "הצלבה"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "קווים אלכסוניים"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "שברון / זיגזג"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "משושים"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "משולשים"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "שלטי פלוס"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "ריבועים"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "טבעות / מעגלים"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "כוכבים"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "גלים"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "מאזניים"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "תפר צלב"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "צורות קונפטי"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "קוביות איזומטריות"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "דופ כלב"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "אדרה"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "לוח דמקה"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "סורג / מרוקאי"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "Quatrefoil"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "סריג"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "לבנה"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "אריגה / סל"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "מעגלים חופפים"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "כוכבי ארבע נקודות"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "ארגייל"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "גלי סייגהה יפניים"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "עלים"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "רוזטות / פרחים"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "זיגזג (אנכי)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "לא מסווג"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%% הנחה"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "כבוי"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "הצג פרטים"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "מנהל מערכת"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s ב-%2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "ההערה שלך ממתינה למתן."
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "השב"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "פוסטים אחרונים"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "תוצאות חיפוש"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "תוצאות עבור: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "הצג"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "חפש את:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "חפש פוסטים, דפים..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "חפש..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "הקודם"
+
+#: single.php:49
+msgid "Next"
+msgstr "הבא"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "לא נמצאו תוצאות"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "מצטערים, לא נמצאו תוצאות עבור \"%s\". נסה מילות מפתח שונות."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "שום דבר לא נמצא"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "לפי %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "שקופית קודמת"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "השקף הבא"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "פוסטים"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "הערות"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "הישאר מעודכן עם המאמרים האחרונים שלנו, הדרכות ותובנות התעשייה. תוכן טרי מועבר באופן קבוע."
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "פוסטים בבלוג"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "דיונים מומלצים"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "דיונים"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "תשובות"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "פורומים"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "בעלי מלאכה"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "דפוסים משותפים"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "דרג עזרה"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "משמעות סודית של תפרי רקמה שונים"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "אמנות והיסטוריה"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "לפני שעתיים"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "כיצד לנקות בדים ארוגים ביד וינטג' בבטחה"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "טיפול בד"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "לפני יום אחד"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "תערוכת אומנים מקומיים הקרובה ב-Quetta 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "תערוכות"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "לפני 3 ימים"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "אילו חוטים צבעוניים עובדים הכי טוב עם בדים נייביים?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "עזרה בעיצוב"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "לפני שבוע"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "דפוסי הבלוצ'י הטובים ביותר לבגדי קיץ"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "לפני שבועיים"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "איך להתחיל את פרויקט רקמת Balochi הראשון שלך"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "הדרכות"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "לפני 3 שבועות"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "סדנאות"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "נושאים"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "עונה"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s נושאים · %2$s תשובות"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "חבר"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "אומן אמן"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "מעצב דפוסים"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "מומחה לרקמה"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "אמן טקסטיל"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "מנחה סדנה"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "מנחה קהילה"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "פגוש את כל החברים →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "הירשם לניוזלטר שלנו ולעולם אל תחמיץ עדכון. קבל תוכן בלעדי, חדשות פרויקטים ותובנות שנשלחו לתיבת הדואר הנכנס שלך."
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "הכנס את המייל שלך..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "הירשם"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "מידע נוסף"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "עדיין אין פריטים. עבור אל מראה ← התאמה אישית ← 🖼️ מדור תיק עבודות והוסף את הפרויקטים שלך (כותרת, תמונה, קישור)."
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "הפורטפוליו שלנו"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "פרויקטים מומלצים"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "מציגים את העבודה המשובחת שלנו המשלבת מסורת עם חדשנות. כל פרויקט מספר סיפור ייחודי של יצירתיות ואומנות."
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "הכל"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "תיעוד פרויקט"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "תיעוד מקיף שיעזור לך להתחיל ולהפיק את המרב מהפרויקטים שלנו."
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "גלה מלאכת יד אותנטית של Balochi ומוצרי מעצבים מודרניים."
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "צפה במוצר"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "עיין בחנות המלאה"

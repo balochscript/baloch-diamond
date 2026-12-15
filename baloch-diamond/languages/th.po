@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Thai (th)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Thai\nLanguage: th\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Thai\nLanguage: th\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "หายไปในทะเลทราย"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "หน้าเว็บที่คุณกำลังมองหาได้หลงเข้าไปในทะเลทราย Balochi อันกว้างใหญ่ มาแนะนำคุณกลับบ้านกันเถอะ"
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "กลับไปที่บ้าน"
+
+#: archive.php:20
+msgid "Category"
+msgstr "หมวดหมู่"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "แท็ก"
+
+#: archive.php:53
+msgid "Author"
+msgstr "ผู้เขียน"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "เอกสารสำคัญรายปี"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "ที่เก็บถาวรรายเดือน"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "คลังรายวัน"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "เก็บถาวร"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "ความคิดเห็นถูกปิด"
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "แสดงความคิดเห็น"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "เป็นคนแรกที่จะแสดงความคิดเห็น"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← ยกเลิกการตอบ"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "ชื่อของคุณ *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "อีเมล์ของคุณ *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "เว็บไซต์ (ไม่บังคับ)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "เขียนความคิดเห็นของคุณ..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "เข้าสู่ระบบด้วย %s"
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "ออกจากระบบ?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "โพสต์ความคิดเห็น"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "ธีม WordPress ระดับพรีเมียมที่ได้รับแรงบันดาลใจจากความงามเหนือกาลเวลาของศิลปะการเย็บปักถักร้อยของ Balochi ที่ซึ่งประเพณีมาพบกับความเป็นเลิศด้านการออกแบบเว็บไซต์สมัยใหม่"
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {ปี} บาลอช ไดมอนด์ สร้างขึ้นด้วยความรักและมรดก"
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "ขับเคลื่อนโดย WordPress และธีม Baloch Diamond"
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "ลิงค์ด่วน"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "หมวดหมู่"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "เชื่อมต่อกับเรา"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "ทรัพยากร"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "ติดต่อ"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "บ้าน"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "ประดิษฐ์ด้วย 💎 โดย Baloch Diamond สงวนลิขสิทธิ์."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "สลับธีม"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "ส่วนของแถบด้านข้างซ้าย"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "ส่วนของแถบด้านข้างขวา"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "เมนูหลัก"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "เมนูส่วนท้าย"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "บ้าน"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "บล็อก"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "บาล็อค ไดมอนด์:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "เพื่อประสบการณ์ที่ดีที่สุด ให้ตั้งค่าหน้าแรกแบบคงที่และหน้าโพสต์ (เช่น \"บล็อก\") เพื่อให้ปุ่ม \"ดูโพสต์ทั้งหมด\" มีปลายทาง"
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "ไปที่การตั้งค่า → การอ่าน"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "ยกเลิก"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "ความคิดเห็นของคุณสั้นเกินไป กรุณาเขียนอย่างน้อย %d ตัวอักษร"
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "ความคิดเห็นถูกปฏิเสธ"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "ความคิดเห็นของคุณยาวเกินไป โปรดเก็บไว้ไม่เกิน %d ตัวอักษร"
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "ไม่อนุญาตให้แสดงความคิดเห็นที่มีลิงก์บนเว็บไซต์นี้"
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "ความคิดเห็นของคุณมีคำที่ไม่ได้รับอนุญาตบนไซต์นี้"
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "ไล่ระดับเพชร"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "ขอบปัก"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "แบนเนอร์ CTA ไดมอนด์"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "แบนเนอร์คำกระตุ้นการตัดสินใจพร้อมส่วนหัวและปุ่มไล่ระดับสีในสไตล์ Baloch Diamond"
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "ที่ซึ่งประเพณีมาพบกับการออกแบบสมัยใหม่"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "ค้นพบงานฝีมือที่แท้จริงที่ถักทอในทุกรายละเอียด"
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "สำรวจเลย"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "ค้นหาโพสต์ โครงการ เอกสาร..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "ไม่พบผลลัพธ์สำหรับ"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "การนำทาง"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "ดูเอกสารฉบับเต็ม"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "คอลัมน์ส่วนท้าย 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "วิดเจ็ตในส่วนท้ายคอลัมน์ 1"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "คอลัมน์ส่วนท้าย 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "วิดเจ็ตในส่วนท้ายคอลัมน์ 2"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "คอลัมน์ส่วนท้าย 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "วิดเจ็ตในส่วนท้ายคอลัมน์ 3"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "กรุณากรอกที่อยู่อีเมลที่ถูกต้อง"
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "คุณสมัครสมาชิกแล้ว!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "รายชื่อสมาชิกเต็มแล้ว โปรดติดต่อเจ้าของเว็บไซต์"
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "ขอบคุณสำหรับการสมัคร!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "อ่านเพิ่มเติม"
+
+#: header.php:74
+msgid "Search"
+msgstr "ค้นหา"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "การนำทางหลัก"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "บัญชี"
+
+#: header.php:144
+msgid "Cart"
+msgstr "รถเข็น"
+
+#: header.php:156
+msgid "Menu"
+msgstr "เมนู"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "ปิดเมนู"
+
+#: header.php:205
+msgid "Close search"
+msgstr "ปิดการค้นหา"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "บล็อก"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "อัพเดทล่าสุด"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "ติดตามข่าวสารล่าสุดด้วยบทความ บทช่วยสอน และข้อมูลเชิงลึกด้านอุตสาหกรรมล่าสุดของเรา"
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "ใหม่กว่า"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "แก่กว่า"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "ไม่พบโพสต์"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "ดูเหมือนว่าเราไม่สามารถค้นหาสิ่งที่คุณกำลังมองหาได้ บางทีการค้นหาอาจช่วยได้"
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "ไม่มี"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "เส้นขอบพัลส์เรืองแสง"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "หมุนเส้นขอบไล่ระดับสี"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "ชิมเมอร์กวาด"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "ลอย/ลอย"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "การวาดเส้นขอบ (วนซ้ำอัตโนมัติ)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "เส้นขอบนีออนแดช"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3D ร็อค / เอียง"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "แหวนชีพจร"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "สำเนียงมุม"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "การไหลของเส้นขอบไล่ระดับสี"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "ดาวตก (เทรล)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "ระลอกแตะ"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "กดและป๊อป"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "พลิกดู"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "เรืองแสงระเบิด"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "เขย่า"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "หมุนป๊อป"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "เส้นขอบแฟลช"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "เด้งขึ้น"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "กดเอียง"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "สปาร์คระเบิด"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "ไปรษณียบัตร (บล็อก / เอกสารสำคัญ)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "โปสการ์ดที่เกี่ยวข้อง"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "ผลงาน / บัตรโครงการ"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "การ์ดหัวข้อ / หมวดหมู่"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "การ์ดทีม"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "ร้านค้า/บัตรสินค้า"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "การ์ดฟอรัม / หัวข้อ"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "ทรัพยากร / การ์ดเอกสาร"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "บัตรสมาชิก"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "การ์ดเก็บถาวร"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 การ์ดแอนิเมชั่น (บาล็อค ไดมอนด์)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— ใช้ส่วน/การตั้งค่าส่วนกลาง —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "แอนิเมชั่น"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "แตะ / คลิกปฏิกิริยา"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "ความเร็วแอนิเมชัน (มิลลิวินาที)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "ระยะเวลาของแอนิเมชันเป็นมิลลิวินาที (เช่น 1200) 0 = ใช้ความเร็วของส่วน/ภาพเคลื่อนไหวทั่วโลก"
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "ความเร็วปฏิกิริยา (มิลลิวินาที)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "ระยะเวลาปฏิกิริยาสัมผัส/คลิกในหน่วยมิลลิวินาที (เช่น 800) 0 = ใช้ส่วน/ความเร็วปฏิกิริยาโดยรวม"
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "โหมดสี"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— ใช้การตั้งค่าส่วนกลาง —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "ธีมพาเล็ต (หลัก/รอง)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "สีที่กำหนดเอง"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "สไตล์สี"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "ไล่ระดับสี (2 สี)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "สีเดียว"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "สี 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "สี 2 (ไล่ระดับสี)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "การตั้งค่าเหล่านี้ใช้กับการ์ดของโพสต์นี้ไม่ว่าจะปรากฏที่ใดก็ตาม"
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 การตั้งค่าเพชร Baloch"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 สีและค่าที่ตั้งล่วงหน้า"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "ตั้งค่าสีล่วงหน้า"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "ค่าเริ่มต้น (ฟ้า + ส้ม)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "มหาสมุทร (น้ำเงิน + ฟ้า)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "ทะเลทราย (ส้ม + แดง)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "ป่า (สีเขียว)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "รอยัล (ม่วง + ชมพู)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 สีที่กำหนดเอง (ตั้งค่าด้านล่าง)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "สีหลัก"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "ใช้สำหรับปุ่ม ลิงก์ และการเน้นเสียง"
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "สีรอง"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "ใช้สำหรับสถานะโฮเวอร์และไฮไลท์"
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "สีเงาข้อความของตัวเลื่อน"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "เลือกสีเงาที่กำหนดเองสำหรับชื่อแถบเลื่อนฮีโร่หลัก"
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "เปิดใช้งานการตกแต่งการปัก Balochi"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "ตกแต่งเส้นไล่ระดับสี แถบ และปุ่มทั้งหมดทั่วทั้งไซต์ (ปุ่ม ตัวแบ่ง ป้าย การสลับโหมดมืด การแบ่งหน้า ฯลฯ) ด้วยรูปแบบการเย็บปัก Baloch แบบดั้งเดิม"
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "สีด้ายปัก 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "ตะเข็บหลัก/สีด้าย (ใช้สำหรับเส้นตะเข็บวิ่งประ)"
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "ด้ายปักสี 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "สีตะเข็บรอง (ใช้สำหรับลายเพชรเล็ก)"
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 การพิมพ์และแบบอักษร"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "แบบอักษรหลัก (ข้อความเนื้อหา)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "อัปโหลดแบบกำหนดเอง (ดูด้านล่าง)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "อัปโหลดแบบอักษรหลักที่กำหนดเอง"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "อัปโหลดไฟล์ .woff2 สำหรับข้อความเนื้อหา เลือก \"อัปโหลดแบบกำหนดเอง\" ด้านบนเพื่อใช้"
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "แบบอักษรหัวเรื่อง"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "อัปโหลดแบบอักษรหัวเรื่องที่กำหนดเอง"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "อัปโหลดไฟล์ .woff2 สำหรับส่วนหัว เลือก \"อัปโหลดแบบกำหนดเอง\" ด้านบนเพื่อใช้"
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "แบบอักษร RTL (เปอร์เซีย / อาหรับ / Balochi)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "เลือกตระกูลแบบอักษรสำหรับสคริปต์เปอร์เซีย Balochi อารบิก และสคริปต์ขวาไปซ้าย (RTL) อื่นๆ"
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "อัปโหลดแบบอักษร RTL ที่กำหนดเอง"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "อัปโหลดไฟล์แบบอักษรที่กำหนดเองของคุณ (แนะนำ: .woff2) ใช้งานได้เฉพาะในกรณีที่เลือก \"อัปโหลดแบบกำหนดเอง\" ไว้ด้านบน"
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 คุณสมบัติหลักขั้นสูง"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "เปิดใช้งานรูปแบบการเย็บปักถักร้อยแบบเคลื่อนไหว"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "เลือกเพื่อเปิดใช้งานภาพเคลื่อนไหวการเลื่อนพื้นหลังแบบเย็บร้อยที่ช้าและสวยงาม"
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "สไตล์รูปแบบพื้นหลัง"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "เลือกรูปแบบลวดลายเรขาคณิตที่ใช้ในพื้นหลังของส่วนต่างๆ (พื้นที่รูปแบบ .balochi เช่น ผลงาน/ทีม และอาจเลือกทุกส่วน/หน้าก็ได้)"
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "โหมดสีลวดลาย"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "Theme Palette ใช้สีหลัก/รองของธีมของคุณ สลับไปที่กำหนดเองเพื่อเลือกสีของลวดลายด้วยตนเอง"
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "สีของลวดลาย 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "ใช้เมื่อโหมดสีลวดลายเป็นแบบกำหนดเอง"
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "สีของลวดลาย 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "ความทึบของรูปแบบ (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = มองไม่เห็น, 100 = มองเห็นได้ทั้งหมด ค่าเริ่มต้น 15% (ละเอียดอ่อน เช่นเดียวกับต้นฉบับ)"
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "ขนาดรูปแบบ (พิกเซล)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "ควบคุมขนาด/ระยะห่างของรูปแบบ (10–300px)"
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "ความเร็วภาพเคลื่อนไหวของรูปแบบ (วินาที)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "ต่ำ = เร็วขึ้น ใช้เมื่อเปิดใช้งาน Animated Needlework Patterns"
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "ใช้รูปแบบไปที่"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "ตำแหน่งที่รูปแบบที่เลือกปรากฏ"
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "ส่วนรูปแบบเท่านั้น (พอร์ตโฟลิโอ/ทีม/ค่าเริ่มต้น)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "ส่วนหน้าแรกทั้งหมด"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "พื้นหลังทั้งหน้า"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "เปิดใช้งานการโหลด Skeleton Shimmer"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "จำลองการเปลี่ยนบล็อกเนื้อหาที่ได้รับการปรับปรุงประสิทธิภาพสูงสุดบนเครือข่ายที่ช้า"
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 การตั้งค่าส่วนหัว"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "จอแสดงผลศูนย์ส่วนหัว"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "ไอคอนไซต์เท่านั้น"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "ไอคอน + ชื่อไซต์"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "ไอคอน + ชื่อ + คำอธิบาย"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "ชื่อเรื่องเท่านั้น (ไม่มีไอคอน)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "ชื่อเรื่อง + คำอธิบาย (ไม่มีไอคอน)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "ประเภทพื้นหลังส่วนหัว"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "ค่าเริ่มต้น (พื้นหลังของธีม)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "สีทึบ"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "การไล่ระดับสี"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "รูปภาพที่กำหนดเอง"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "ภาพพื้นหลังส่วนหัว"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "ใช้เมื่อเลือก \"รูปภาพแบบกำหนดเอง\" ด้านบน"
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "สีภาพซ้อนทับส่วนหัว"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "โทนสีกึ่งโปร่งใสวางอยู่เหนือรูปภาพส่วนหัวเพื่อให้โลโก้/เมนูสามารถอ่านได้"
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "สีพื้นหลังของส่วนหัว"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "ใช้เมื่อเลือก \"สีทึบ\""
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "การไล่ระดับสี 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "ใช้เมื่อเลือก \"การไล่ระดับสี\""
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "การไล่ระดับสี 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "ทิศทางการไล่ระดับสี"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "จากบนลงล่าง"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "จากซ้ายไปขวา"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "เส้นทแยงมุม (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "จากล่างขึ้นบน"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "ขวาไปซ้าย"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "เส้นทแยงมุม (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ ฮีโร่สไลเดอร์"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "ความสูงของตัวเลื่อน"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "เลือกความสูงที่กำหนดไว้ล่วงหน้าสำหรับแถบเลื่อนฮีโร่ (ตอบสนองและใช้งานง่าย)"
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "เล็ก — 120px"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "เล็กมาก — 180px"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "แก้ไขขนาดเล็ก — 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "กะทัดรัด — 300px"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "แคบ — 360px"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "บาง — 20% ของหน้าจอ"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "สั้น — 25% ของหน้าจอ"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "มินิ — 30% ของหน้าจอ"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "เล็ก — 35% ของหน้าจอ"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "ขนาดกลาง-เล็ก — 40% ของหน้าจอ"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "ปานกลาง — 50% ของหน้าจอ"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "ค่าเริ่มต้น — 55% ของหน้าจอ"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "ใหญ่ — 65% ของหน้าจอ"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "ขนาดใหญ่พิเศษ — 75% ของหน้าจอ"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "เต็มหน้าจอ — 100% ของหน้าจอ"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "คงที่ — 400 พิกเซล"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "คงที่ — 500 พิกเซล"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "คงที่ — 600 พิกเซล"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "คงที่ — 700 พิกเซล"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "📷 เอฟเฟ็กต์การเปลี่ยนสไลด์"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "เลือกวิธีเปลี่ยนสไลด์ คุณสามารถดูตัวอย่างเอฟเฟกต์ที่เลือกได้ในเครื่องมือปรับแต่ง"
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "จางลง (คลาสสิก)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "สไลด์แนวนอน"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "สไลด์แนวตั้ง"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "ซูม"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "พลิกหนังสือ/หน้า"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "คิวบ์ 3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "การ์ด"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "คัฟเวอร์โฟลว์"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "พารัลแลกซ์"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "เคน เบิร์นส์ + เฟด"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ ความเร็วในการเปลี่ยน (มิลลิวินาที)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "ภาพเคลื่อนไหวการเปลี่ยนสไลด์ทำงานเร็วแค่ไหน ต่ำ = เร็วขึ้น"
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ เล่นสไลด์อัตโนมัติ"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ ดีเลย์การเล่นอัตโนมัติ (มิลลิวินาที)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "แต่ละสไลด์จะคงอยู่นานเท่าใดก่อนที่จะสลับ (เมื่อเปิดการเล่นอัตโนมัติ)"
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 สีซ้อนทับข้อความ"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "สีไล่ระดับสีด้านหลังชื่อสไลด์/ข้อความที่ตัดตอนมา ค่าเริ่มต้นคือสีดำ ลองสีแบรนด์ของคุณเพื่อให้ได้ลุคแบบมีสี"
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ ความแรงของการซ้อนทับข้อความ (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = โปร่งใสทั้งหมด (ไม่มีแถบเลย), 100 = สีทึบ ค่าเริ่มต้น 80 ปรับแต่งได้อย่างอิสระ — เงาข้อความชื่อเรื่องช่วยให้ข้อความอ่านได้โดยใช้ค่าต่ำ"
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "แหล่งที่มาของแถบเลื่อน"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "โพสต์ล่าสุด (พร้อมรูปภาพเด่น)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "โพสต์/เพจที่เลือกเอง"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "จำนวนสไลด์ (ล่าสุด)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "สูงสุด 7 สไลด์"
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— เลือกโพสต์หรือเพจ —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(หน้า)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "สไลด์ %d — เลือกโพสต์/เพจ"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "เลือกโพสต์หรือเพจที่เผยแพร่ โพสต์ที่มีภาพเด่นเป็นที่ต้องการ ★ หมายความว่า มีรูปภาพ"
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ ตู้โชว์ร้านค้า (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "ตลาดพรีเมี่ยม"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "คอลเลกชั่นงานฝีมือ"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "สำรวจเสื้อผ้าปักมือ งานฝีมือ Baloch ของแท้ และสินค้าดีไซเนอร์สมัยใหม่ที่ใส่ใจในรายละเอียดอย่างประณีต"
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "รูปแบบการแสดงสินค้า"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "เค้าโครงตาราง (การ์ด)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "ตัวเลื่อนแบบเลื่อนแนวนอน (รองรับ RTL / LTR)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "การ์ดขนาดใหญ่ใบเดียว + ปุ่มนำทาง"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "เลือกจอแสดงผลหลัก เค้าโครงทั้งหมดดึงข้อมูลผลิตภัณฑ์จริง (รูปภาพ ราคา ส่วนลด คะแนน)"
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "ตัวกรองตู้โชว์สินค้า"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "สินค้ามาใหม่/สินค้าล่าสุด"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "ลดราคา (สินค้าลดราคา)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "สินค้าแนะนำ (แนะนำ)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "สินค้าขายดี/สินค้ายอดนิยม"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "จำนวนผลิตภัณฑ์ที่จะแสดง"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— ไม่มี / ว่างเปล่า —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "ผลิตภัณฑ์ที่กำหนดเอง %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "เลือกผลิตภัณฑ์สำหรับตำแหน่งบัตรนี้"
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "สไตล์ป้ายส่วนลด"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "เลือกรูปทรง/ลักษณะป้ายส่วนลดที่แสดงบนสินค้าลดราคา"
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "บุ๊คมาร์ค (ปัจจุบัน)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "ริบบิ้นมุมแนวทแยง"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "ซีลกลม"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "แฮงค์แท็ก"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "สติ๊กเกอร์ดาวกระจาย"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "ตรายา"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "มุมพับ"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "ตั๋ว / คูปอง"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "ตราโล่"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "ธงแขวน"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "ดอกกุหลาบ / เหรียญ"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "ตำแหน่งป้ายส่วนลด"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "ขวาบน"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "ซ้ายบน"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "ขนาดป้ายส่วนลด (px)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "ควบคุมขนาดป้าย แนะนำ: 40–80"
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "สีป้ายส่วนลด"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "สีข้อความป้ายส่วนลด"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "สีเน้นป้ายส่วนลด"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "บัตรผลิตภัณฑ์"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📸 มาตราบล็อก"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "ข้อมูลเชิงลึกล่าสุด"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "จากสตูดิโอ"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "เรื่องราว บทช่วยสอน และแรงบันดาลใจจากโลกแห่งศิลปะ Balochi และการออกแบบสมัยใหม่"
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "แสดงตราส่วน"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "แสดงชื่อส่วน"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "ข้อความปุ่ม \"อ่านเพิ่มเติม\""
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "แสดงภาพเด่น"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "แสดงป้ายวันที่บนภาพ"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "แสดงชื่อผู้แต่ง"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "แสดงจำนวนความคิดเห็น"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "แสดงป้ายหมวดหมู่"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "แสดงข้อความที่ตัดตอนมาของโพสต์"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "แสดงปุ่ม \"อ่านเพิ่มเติม\""
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "โปสการ์ด"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "โพสต์ที่เกี่ยวข้อง"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 โหมดการแบ่งหน้าบล็อก"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "เลือกวิธีที่ผู้เยี่ยมชมเรียกดูโพสต์เพิ่มเติมในส่วนบล็อก \"Numbered\" เป็นวิธีมาตรฐานของ WordPress และไม่จำเป็นต้องมีหน้าเพิ่มเติม — เข้าถึงโพสต์เก่าๆ ได้ที่ /page/2/, /page/3/ และอื่นๆ"
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 มีหมายเลข — การแบ่งหน้า WordPress มาตรฐานในหน้าแรก (ไม่จำเป็นต้องมีหน้าเพิ่มเติม)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 ลิงก์เก็บถาวร — ปุ่มลิงก์ไปยังหน้าเก็บถาวรของบล็อก (ต้องมีหน้าโพสต์ในการตั้งค่า → การอ่าน)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ โหลดเพิ่มเติม — ปุ่ม AJAX โหลดโพสต์เพิ่มเติมแบบอินไลน์ (ไม่มีการรีเฟรชหน้า)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "แสดงลิงก์ \"ดูโพสต์ทั้งหมด\""
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "ลิงก์ไปยังหน้าเก็บถาวรของบล็อก ไปที่การตั้งค่า → การอ่าน และตั้งค่า \"หน้าโพสต์\" เพื่อกำหนดค่า URL ของบล็อก หน้า \"บล็อก\" จะถูกสร้างขึ้นโดยอัตโนมัติเมื่อเปิดใช้งานธีม"
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "ดูโพสต์ทั้งหมด"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "ข้อความลิงก์ \"ดูโพสต์ทั้งหมด\""
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "โหลดโพสต์เพิ่มเติม"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "ข้อความปุ่ม \"โหลดเพิ่มเติม\""
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "กำลังโหลด..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "ข้อความ \"กำลังโหลด\""
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "ไม่มีโพสต์ที่จะแสดงอีกต่อไป"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "ข้อความ \"ไม่มีโพสต์เพิ่มเติม\""
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "แสดงเมื่อมีการโหลดโพสต์ทั้งหมด ลิงค์เก็บถาวรปรากฏด้านล่าง"
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ ส่วนพอร์ตโฟลิโอ"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "งานของเรา"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "ผลงานชิ้นเอกและโครงการ"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "ผลงานงานฝีมือที่ดีที่สุดและความร่วมมือเชิงสร้างสรรค์ที่คัดสรรมาเป็นอย่างดี"
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "สไตล์เค้าโครง"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "ตาราง (การ์ด)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "การก่ออิฐ (สไตล์ Pinterest)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "ตัวเลื่อนแนวนอน"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "คอลัมน์กริด"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 คอลัมน์"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 คอลัมน์ (ค่าเริ่มต้น)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 คอลัมน์"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "จำนวนโครงการที่จะแสดง"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "แสดงแท็บตัวกรองหมวดหมู่"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "แสดงแท็บตัวกรองเพื่อให้ผู้เยี่ยมชมกรองโครงการตามหมวดหมู่"
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "แสดงการวางซ้อนบนการ์ด"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "แสดงชื่อ/หมวดหมู่ซ้อนทับบนการ์ดโฮเวอร์"
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "แสดงปุ่ม \"ดูทั้งหมด\""
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "ดูโครงการทั้งหมด"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "ข้อความปุ่ม \"ดูทั้งหมด\""
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "URL ปุ่ม \"ดูทั้งหมด\""
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "ลิงก์สำหรับปุ่มดูทั้งหมด เว้นว่างไว้เพื่อใช้ URL หน้าพอร์ตโฟลิโอ"
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "สีพื้นหลังของส่วน"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "สีพื้นหลังที่กำหนดเองสำหรับส่วนพอร์ตโฟลิโอ เว้นว่างไว้เพื่อใช้ค่าเริ่มต้นของธีม"
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "สไตล์การ์ด"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "การ์ดเงา (ยกระดับ)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "การ์ดมีขอบ"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "แบน (ไม่มีขอบ/เงา)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "เอฟเฟกต์แก้ว"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "อัตราส่วนภาพ"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "สี่เหลี่ยมจัตุรัส (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "แนวนอน (4:3) — ค่าเริ่มต้น"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "จอไวด์สกรีน (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "แนวตั้ง (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "แสดงชื่อโครงการบนการ์ด"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "แสดงหมวดหมู่โครงการ/แท็กบนการ์ด"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "แสดงข้อความที่ตัดตอนมา/คำอธิบายโครงการ"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "แหล่งที่มาของเนื้อหาผลงาน"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "เลือก \"รายการที่กำหนดเอง (สแตนด์อโลน)\" เพื่อกำหนดโปรเจ็กต์ของคุณเองด้านล่าง — เป็นอิสระจากโพสต์ WordPress เลือก \"โพสต์ WordPress\" เฉพาะในกรณีที่คุณต้องการดึงโพสต์ที่เผยแพร่โดยอัตโนมัติ"
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ รายการที่กำหนดเอง — กำหนดไว้ด้านล่าง (สแตนด์อโลน แนะนำ)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "โพสต์ WordPress (ดึงโพสต์ที่เผยแพร่อัตโนมัติพร้อมรูปภาพเด่น)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "รายการ %d — หัวข้อ"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "รายการ %d — หมวดหมู่ / แท็ก"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "รายการ %d — คำอธิบายโดยย่อ"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "รายการ %d — รูปภาพ"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "รายการ %d — URL ลิงก์"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "รายการ %d — เปิดลิงก์ในแท็บใหม่"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "การ์ดโครงการ"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 ส่วนทีม"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "ช่างฝีมือ"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "พบกับอาจารย์ของเรา"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "ช่างฝีมือและนักออกแบบผู้มีความสามารถที่อยู่เบื้องหลังทุกฝีเข็มและการสร้างสรรค์"
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "การ์ดกริด"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "รายการ (รูปภาพ + ข้อมูล)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "แบน (น้อยที่สุด)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "รูปร่างภาพถ่าย"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "วงกลม"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "สี่เหลี่ยมจัตุรัส"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "สี่เหลี่ยมผืนผ้าโค้งมน"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "แสดงบทบาท/ตำแหน่ง"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "แสดงประวัติย่อ"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "แสดงลิงก์โซเชียลบนการ์ด"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "สีพื้นหลังที่กำหนดเองสำหรับส่วนของทีม เว้นว่างไว้สำหรับค่าเริ่มต้นของธีม"
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "สมาชิก %d — ชื่อ"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "สมาชิก %d — บทบาท / ตำแหน่ง"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "สมาชิก %d — ประวัติย่อ"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "สมาชิก %d — รูปภาพ"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "สมาชิก %d — URL ของทวิตเตอร์"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "สมาชิก %d — URL ของ LinkedIn"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "สมาชิก %d — URL ของอินสตาแกรม"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "สมาชิก %d — URL โปรไฟล์/ผลงาน"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "เว้นว่างไว้เพื่อทำให้การ์ดไม่สามารถคลิกได้"
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 แผนกทรัพยากร"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "เรียนรู้และเติบโต"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "คำแนะนำและดาวน์โหลดฟรี"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "บทช่วยสอน เทมเพลต และทรัพยากรที่ดาวน์โหลดได้ฟรีเพื่อช่วยให้คุณเชี่ยวชาญเทคนิคแบบดั้งเดิมและสมัยใหม่"
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "รายการ (ไอคอน + ข้อความ)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "เว้นว่างไว้สำหรับค่าเริ่มต้นของธีม"
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "แสดงปุ่มดาวน์โหลด/ลิงก์บนการ์ด"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "อ่านเอกสารประกอบ"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "ข้อความปุ่มเริ่มต้น"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "ใช้เป็นป้ายกำกับปุ่ม เว้นแต่จะมีการแทนที่สำหรับแต่ละรายการ"
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "ทรัพยากร %d — หัวเรื่อง"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "ทรัพยากร %d — คำอธิบาย"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "ทรัพยากร %d — ไอคอน"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 หนังสือ"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 รหัส"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ เค้าโครง"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ โล่"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡แซ่บ"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 ลูกโลก"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ซีพียู"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️หัวใจ"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ติดดาว"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 ไฟล์"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "📷 วีดีโอ"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 ดนตรี"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "ทรัพยากร %d — URL ลิงก์"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "ทรัพยากร %d — ข้อความของปุ่ม (แทนที่หรือไม่ก็ได้)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "เว้นว่างไว้เพื่อใช้ข้อความปุ่มเริ่มต้นด้านบน"
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "ทรัพยากร %d — เปิดในแท็บใหม่"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "การ์ดทรัพยากร"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💌 มาตราชุมชน"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "เข้าร่วมวงกลม"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "ศูนย์กลางชุมชน"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "เชื่อมต่อกับเพื่อนช่างฝีมือ ถามคำถาม และแบ่งปันผลงานสร้างสรรค์ของคุณ"
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "โหมดการแสดงผล"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "หัวข้อล่าสุด (รายการ)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "ตารางหมวดหมู่ฟอรั่ม"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "การสนทนาเด่น + หัวข้อ"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "สถิติสด + การดำเนินการด่วน"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "คำกระตุ้นการตัดสินใจ + สถิติ"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "จำนวนหัวข้อ / รายการ"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "แสดงสถิติชุมชน"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "แสดงปุ่ม 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "ถามคำถาม"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "ปุ่ม 1 — ข้อความ"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "ปุ่ม 1 — URL ลิงก์"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "ตั้งค่า URL ที่ปุ่มนี้ชี้ไป ทิ้ง # ไว้เพื่อใช้ลิงก์เก็บถาวรของฟอรัม"
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "ปุ่ม 1 — เปิดในแท็บใหม่"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "แสดงปุ่ม 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "แบ่งปันรูปแบบของคุณ"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "ปุ่ม 2 — ข้อความ"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "ปุ่ม 2 — URL ลิงก์"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "ปุ่ม 2 — เปิดในแท็บใหม่"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "แสดงปุ่ม 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "เข้าร่วมเวิร์กช็อป"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "ปุ่ม 3 — ข้อความ"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "ปุ่ม 3 — URL ลิงก์"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "ปุ่ม 3 — เปิดในแท็บใหม่"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "เยี่ยมชมฟอรัมชุมชนแบบเต็ม →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "เยี่ยมชมฟอรัมแบบเต็ม — ข้อความลิงก์"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "ข้อความที่แสดงที่ด้านล่างของโหมดส่วนใหญ่เพื่อเชื่อมโยงไปยังฟอรัมแบบเต็ม"
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "เยี่ยมชมฟอรัมแบบเต็ม — URL ลิงก์"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "ปล่อยให้ # เชื่อมโยงอัตโนมัติไปยังที่เก็บถาวรของฟอรัม bbPress"
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "การ์ดฟอรั่ม"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 สมาชิกชุมชน"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "ชุมชนของเรา"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "พบกับช่างฝีมือและนักสร้างสรรค์ผู้หลงใหลในชุมชนที่กำลังเติบโตของเรา"
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "จำนวนสมาชิกที่จะแสดง"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ส่วนจดหมายข่าว"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "เชื่อมต่ออยู่เสมอ"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "เข้าร่วมแวดวงของเรา"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "รับแรงบันดาลใจรายเดือน รูปแบบใหม่ ส่วนลดพิเศษ และสิทธิ์เข้าถึงคอลเลกชันใหม่ก่อนใคร"
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "ที่อยู่อีเมลของคุณ"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "ตัวยึดตำแหน่งช่องอีเมล"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 การตั้งค่าส่วนท้าย"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "โลโก้ส่วนท้าย"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "อัปโหลดโลโก้ที่กำหนดเองสำหรับส่วนท้าย เว้นว่างไว้เพื่อใช้ชื่อเว็บไซต์"
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "ส่วนท้ายเกี่ยวกับข้อความ"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "ข้อความลิขสิทธิ์"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "ใช้ {year} เพื่อแทรกปีปัจจุบันโดยอัตโนมัติ"
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "สีพื้นหลังส่วนท้าย"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "เว้นว่างไว้สำหรับพื้นหลังส่วนท้ายสีเข้มเริ่มต้นของธีม ถูกละเว้นเมื่อตั้งค่าภาพพื้นหลังส่วนท้ายไว้ด้านล่าง"
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "ภาพพื้นหลังส่วนท้าย"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "ไม่จำเป็น. แทนที่สีพื้นหลังส่วนท้ายด้านบน"
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "สีภาพซ้อนทับส่วนท้าย"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "โทนสีกึ่งโปร่งใสวางอยู่เหนือรูปภาพส่วนท้ายเพื่อให้ข้อความอ่านได้"
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "สีข้อความส่วนท้าย"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "เว้นว่างไว้สำหรับค่าเริ่มต้นของธีม"
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "สีของลิงก์ส่วนท้าย"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "สีสำหรับไฮเปอร์ลิงก์ในส่วนท้าย"
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "เค้าโครงคอลัมน์ส่วนท้าย"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 คอลัมน์ (กึ่งกลาง)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 คอลัมน์"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 คอลัมน์ (ค่าเริ่มต้น)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "กว้างประมาณ + 3 คอลัมน์แคบ"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "ชื่อคอลัมน์ 2 (ลิงก์ด่วน)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "หัวข้อคอลัมน์ 3 (หมวดหมู่)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "หัวข้อคอลัมน์ 4 (โซเชียล/การเชื่อมต่อ)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "ทวิตเตอร์ / X URL"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "URL ของ GitHub"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "URL ของ LinkedIn"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "URL ของอินสตาแกรม"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "URL ของเฟซบุ๊ก"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "URL ของ YouTube"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "URL โทรเลข"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "URL ของ WhatsApp"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "เว้นว่างไว้เพื่อซ่อนไอคอนนี้"
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "แสดงคอลัมน์ลิงก์ด่วน (หน้า)"
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "แสดงคอลัมน์หมวดหมู่"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "แสดงคอลัมน์ลิงก์โซเชียล"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "แสดงเมนูการนำทางส่วนท้าย"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "กำหนดเมนู \"ส่วนท้าย\" ในลักษณะที่ปรากฏ > เมนูเพื่อให้สิ่งนี้ปรากฏขึ้น"
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "แสดงข้อความ \"ขับเคลื่อนโดย WordPress\""
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"ขับเคลื่อนโดย\" / ข้อความแถบด้านล่าง"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "ข้อความที่กำหนดเองซึ่งแสดงอยู่ใต้บรรทัดลิขสิทธิ์"
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "แสดงเส้นคั่นเหนือแถบด้านล่าง"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ ตัวเลือกขั้นสูง"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "แสดงการสลับโหมดมืด/สว่าง"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 โหมดธีมเริ่มต้น"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "โหมดที่ผู้เยี่ยมชมครั้งแรกเห็น เมื่อผู้เยี่ยมชมใช้ปุ่มสลับ ตัวเลือกของพวกเขาจะถูกจดจำไว้ในเบราว์เซอร์"
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️บางเบา"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 เข้ม"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ อัตโนมัติ — ทำตามการตั้งค่าระบบของผู้เยี่ยมชม"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 โหมดแสง — พื้นหลังแบบกำหนดเอง"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "แทนที่พื้นหลังสีขาวด้วยสีใดก็ได้ (เช่น ครีม ฟ้าอ่อน) การ์ด เส้นขอบ และเฉดสีข้อความจะได้รับมาโดยอัตโนมัติ ดังนั้นข้อความจึงสามารถอ่านได้เสมอ เว้นว่างไว้เพื่อใช้เป็นสีขาวเริ่มต้น"
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 โหมดมืด — พื้นหลังแบบกำหนดเอง"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "แทนที่พื้นหลังสีกรมท่าด้วยสีเข้ม (เช่น สีเขียวเข้ม สีชาร์โคลสีโทนอุ่น) เฉดสีที่ได้รับจะรักษาความเปรียบต่างให้ปลอดภัย เว้นว่างไว้สำหรับค่าเริ่มต้น"
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ ส่วนหัวข้อ"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "สำรวจ"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "เรียกดูตามหัวข้อ"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "ค้นหาเนื้อหาที่คุณสนใจ จัดเรียงตามหัวเรื่อง"
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "จำนวนหัวข้อ"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "รูปภาพโพสต์ล่าสุด (ไอคอนสำรอง)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "ไอคอนไทล์"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "แสดงจำนวนโพสต์"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "สั่งซื้อหัวข้อโดย"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "กระทู้ส่วนใหญ่มาก่อน"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "ตามตัวอักษร"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "การ์ดหัวข้อ"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 ส่วนแท็ก"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "คำหลัก"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "แท็กยอดนิยม"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "ตรงไปที่หัวข้อที่ทุกคนกำลังอ่านอยู่"
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "จำนวนแท็ก"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ ส่วนเอกสารสำคัญ"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "ไทม์แมชชีน"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "ที่เก็บถาวรของไซต์"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "เรียกดูทุกสิ่งที่เราเผยแพร่เดือนต่อเดือน"
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "จำนวนเดือน"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "แสดงสถิติเว็บไซต์ (โพสต์ หมวดหมู่ แท็ก ความคิดเห็น)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ การป้องกันความคิดเห็น"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "ตัวกรองพิเศษที่ใช้กับการตั้งค่าความคิดเห็นหลักของ WordPress (การตั้งค่า → การสนทนา)"
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "ดึงแท็ก HTML ทั้งหมดออกจากความคิดเห็น"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress ได้ลบแท็กที่เป็นอันตรายออกแล้ว วิธีนี้จะลบทุกแท็ก (ลิงก์ ตัวหนา รูปภาพ...) ดังนั้นความคิดเห็นจึงเป็นข้อความธรรมดาเสมอ"
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "ปฏิเสธความคิดเห็นที่มีลิงก์ (URL)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "ความคิดเห็นที่มี http URL หรือ www ที่อยู่ถูกปฏิเสธโดยมีข้อผิดพลาดที่เป็นมิตร ซึ่งเป็นมาตรการป้องกันสแปมที่มีประสิทธิภาพมาก"
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "คำ / ตัวอักษรที่ถูกบล็อก"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "หนึ่งรายการต่อบรรทัด ความคิดเห็นใดๆ ที่มีคำหรือลำดับอักขระอย่างใดอย่างหนึ่งเหล่านี้จะถูกปฏิเสธก่อนที่จะถูกบันทึก"
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "ความยาวความคิดเห็นขั้นต่ำ (ตัวอักษร)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = ปิดการใช้งาน ปฏิเสธสแปมที่สั้นมากเช่น \"ดี\""
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "ความยาวความคิดเห็นสูงสุด (ตัวอักษร)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = ปิดการใช้งาน บล็อกการส่งสแปมข้อความจำนวนมาก"
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "ใช้ตัวกรองกับผู้ใช้ที่เข้าสู่ระบบด้วย"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "ตามค่าเริ่มต้น ผู้ดูแลระบบ/ผู้แก้ไขจะได้รับการยกเว้น ผู้ใช้ที่สามารถกลั่นกรองความคิดเห็นจะได้รับการยกเว้นเสมอ"
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 การตั้งค่าหน้า"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "แสดงแถบเลื่อนฮีโร่บนเพจ"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "เพจแบบคงที่จะแสดงเฉพาะ Hero Slider และจดหมายข่าวเท่านั้น ไม่มีส่วนหน้าอื่นๆ แถบเลื่อนยังเคารพการตั้งค่าการมองเห็นโดยรวมของตัวเองด้วย"
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "แสดงจดหมายข่าวบนเพจ"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "แสดงผลแบบเต็มความกว้างเหนือส่วนท้าย ยังเคารพการตั้งค่าการเปิดเผยจดหมายข่าวทั่วโลกด้วย"
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 ลำดับส่วนและการมองเห็น"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "ที่เดียวที่จะแสดง/ซ่อนส่วนหน้า: ใช้ไอคอนรูปตา ลากแถวเพื่อเรียงลำดับใหม่หรือย้ายไปยังคอลัมน์แถบด้านข้าง"
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 มุมมองเพจ: ส่วนตัวกรอง"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "เมื่อผู้เยี่ยมชมเรียกดูโพสต์เก่าๆ (/page/2/ และอื่นๆ ผ่านทางการแบ่งหน้าแบบมีตัวเลข) จะแสดงเฉพาะตารางของบล็อกและส่วนที่ทำเครื่องหมายไว้ด้านล่าง หน้าที่ 1 จะแสดงเค้าโครงแบบเต็มเสมอ ยกเลิกการเลือกเพื่อแสดงทุกอย่างในทุกหน้า"
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "ฮีโร่สไลเดอร์"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "ร้านค้า"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "ชุมชน / ฟอรั่ม"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "ผลงาน"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "ทีม"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "จดหมายข่าว"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "สมาชิกชุมชน"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "หัวข้อ"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "เพจ: แสดง %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "ลากระหว่างคอลัมน์ — สลับตาเพื่อแสดง/ซ่อน"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 ภาพเคลื่อนไหวของการ์ด"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "ค่าเริ่มต้นสากลสำหรับภาพเคลื่อนไหวของการ์ดและปฏิกิริยาการสัมผัส คุณสามารถแทนที่สิ่งเหล่านี้ได้ในแต่ละส่วน (บล็อก ผลงาน หัวข้อ ฯลฯ) และต่อโพสต์"
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "ภาพเคลื่อนไหว (ค่าเริ่มต้นสากล)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "ปฏิกิริยาสัมผัส / คลิก (ค่าเริ่มต้นสากล)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "ความเร็วแอนิเมชัน (ms) — ทั่วโลก"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "ระยะเวลาของแอนิเมชันเป็นมิลลิวินาที (เช่น 1200) ต่ำ = เร็วขึ้น สูง = ช้าลง"
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "ความเร็วปฏิกิริยา (ms) — ทั่วโลก"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "ระยะเวลาปฏิกิริยาสัมผัส/คลิกในหน่วยมิลลิวินาที (เช่น 800) ต่ำ = เร็วขึ้น สูง = ช้าลง"
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "โหมดสี (ทั่วโลก)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "Theme Palette (ใช้ธีมหลัก/รอง)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "รูปแบบสีที่กำหนดเอง (สากล)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "สี 1 (ทั่วโลก)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "สี 2 / สิ้นสุดการไล่ระดับสี (สากล)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "ร้านค้า (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "หัวข้อ (หมวดหมู่)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "วางส่วนต่างๆ ที่นี่เพื่อเปิดใช้งานแถบด้านข้างนี้"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "ลากเพื่อเรียงลำดับใหม่หรือย้ายไปมาระหว่างคอลัมน์"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "ส่วนนี้จะอยู่ในคอลัมน์หลักเสมอ"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "คลิกเพื่อซ่อน"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "คลิกเพื่อแสดง"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "แถบด้านข้างซ้าย"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "คอลัมน์หลัก"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "แถบด้านข้างขวา"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ ลากแถวเพื่อเรียงลำดับใหม่ หรือลากลงในกล่องแถบด้านข้างซ้าย/ขวาเพื่อสร้างเค้าโครง 2 หรือ 3 คอลัมน์"
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 คลิกไอคอนรูปตาเพื่อแสดงหรือซ่อนส่วนต่างๆ"
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 ส่วนที่ล็อค (สไลเดอร์ฮีโร่, จดหมายข่าว, บล็อก) จะอยู่ในคอลัมน์หลักเสมอ"
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— ค่าเริ่มต้นสากล —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "แอนิเมชั่นการ์ด"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "ปฏิกิริยาสัมผัสการ์ด/คลิก"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "ความเร็วภาพเคลื่อนไหวของการ์ด (มิลลิวินาที)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "ระยะเวลาของแอนิเมชันเป็นมิลลิวินาที (เช่น 1200) 0 = ใช้ความเร็วภาพเคลื่อนไหวทั่วโลก"
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "ความเร็วปฏิกิริยาของการ์ด (มิลลิวินาที)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "ระยะเวลาปฏิกิริยาสัมผัส/คลิกในหน่วยมิลลิวินาที (เช่น 800) 0 = ใช้ความเร็วปฏิกิริยาทั่วโลก"
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "โหมดสีของการ์ด"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "สไตล์สีที่กำหนดเอง"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "การ์ดสี 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "การ์ดสี 2 / สิ้นสุดการไล่ระดับสี"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "ไม่มี (ปิดการใช้งาน)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "สไตล์"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "เลือกสไตล์ตัวแบ่งภาพเคลื่อนไหว ตั้งค่าเป็นไม่มีเพื่อปิดใช้งาน"
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "สี 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "ความสูง (พิกเซล)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "ความเร็ว (วินาที ต่ำ = เร็วขึ้น)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "ความทึบ (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ ตัวแบ่ง / ตัวคั่นแบบเคลื่อนไหว"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "ตัวแบ่งภาพเคลื่อนไหวสำหรับตำแหน่งทั่วโลก ตัวแบ่งตามส่วนอยู่ภายในการตั้งค่าของแต่ละส่วน (ตัวแบ่งบน/ล่าง)"
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "ใต้ส่วนหัว (ทั่วโลก)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "เหนือส่วนท้าย (ทั่วโลก)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "ฟอรั่ม"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "สมาชิก"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "แท็ก"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "ตัวแบ่งด้านบน (ก่อน %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "ตัวแบ่งด้านล่าง (หลัง %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "ข้อความป้าย"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "ชื่อมาตรา"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "แสดงคำอธิบาย"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "คำอธิบายส่วน"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "เส้นชิมเมอร์ไล่ระดับสี"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "นีออนพัลส์โกลว์"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "ซอฟท์เวฟ (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "ดับเบิ้ลเวฟพารัลแลกซ์"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "มาร์ชกิ้งดอทส์"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "แดชมาร์ชกิ้ง"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "แถบเพชรบาโลชี"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "ลำแสงกวาด"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "บาร์อีควอไลเซอร์"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "ทวิงเกิล สตาร์ฟิลด์"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "การย้ายลายเป๋"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "ซิกแซกแบบเคลื่อนไหว"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "ฟองโบเก้ลอยน้ำ"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "ออโรร่าโกลว์"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "ตะเข็บปัก (ประ)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "สายสแกนเนอร์"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "เส้นชีพจร / การเต้นของหัวใจ"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "เส้นทางดาวหาง"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "สปาร์คเคิลดริฟท์"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "พิกเซลบล็อกวิ่ง"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "พับริบบิ้น"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "Morphing Blob ขอบ"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "อาร์คไฟฟ้า"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "ลูกศรไหล"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "เส้นแสดงรูปร่างดริฟท์"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "การหมุนรูปทรงเรขาคณิต"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "จุดวงโคจร (ปิงปอง)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "การไล่ระดับสีจางลงน้อยที่สุด"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "Layered Hills (พารัลแลกซ์)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "ประกายไฟที่เพิ่มขึ้น"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "แผนกร้านค้า"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "ส่วนฟอรั่ม"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "ส่วนผลงาน"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "ส่วนบล็อก"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "ส่วนหัวข้อ"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "ส่วนแท็ก"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "ส่วนเอกสารสำคัญ"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "ส่วนทรัพยากร"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "ส่วนทีม"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "แผนกจดหมายข่าว"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "ส่วนสมาชิก"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "ก่อน %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "หลังจาก %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "เพชร Balochi (ค่าเริ่มต้น)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "ไดมอนด์กริด"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "จุด"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "ลายจุด (ใหญ่)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "เส้นตาราง"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "ครอสแฮทช์"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "เส้นทแยงมุม"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "เชฟรอน/ซิกแซก"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "รูปหกเหลี่ยม"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "สามเหลี่ยม"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "เครื่องหมายบวก"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "สี่เหลี่ยม"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "แหวน / วงกลม"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "ดาว"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "คลื่น"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "ตาชั่ง"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "ปักครอสติส"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "รูปร่างลูกปา"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "ลูกบาศก์สามมิติ"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "ฮาวด์สทูธ"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "ก้างปลา"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "กระดานหมากรุก"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "โครงสร้างบังตาที่เป็นช่อง/โมร็อกโก"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "ควอทฟอยล์"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "ขัดแตะ"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "อิฐ"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "สาน/ตะกร้า"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "วงกลมที่ทับซ้อนกัน"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "ดาวสี่แฉก"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "อาร์ไกล์"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "คลื่นเซไกฮะของญี่ปุ่น"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "ใบไม้"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "ดอกกุหลาบ / ดอกไม้"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "ซิกแซก (แนวตั้ง)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "ไม่มีหมวดหมู่"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "ส่วนลด %d%%"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "ปิด"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "ดูรายละเอียด"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "ผู้ดูแลระบบ"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s ที่ %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "ความคิดเห็นของคุณกำลังรอการกลั่นกรอง"
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "ตอบกลับ"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "กระทู้ล่าสุด"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "ผลการค้นหา"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "ผลลัพธ์สำหรับ: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "ดู"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "ค้นหา:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "ค้นหาโพสต์ หน้า..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "ค้นหา..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "ก่อนหน้า"
+
+#: single.php:49
+msgid "Next"
+msgstr "ถัดไป"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "ไม่พบผลลัพธ์"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "ขออภัย ไม่พบผลลัพธ์สำหรับ \"%s\" ลองใช้คำหลักอื่น"
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "ไม่พบอะไรเลย"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "โดย %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "สไลด์ก่อนหน้า"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "สไลด์ถัดไป"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "กระทู้"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "ความคิดเห็น"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "ติดตามข่าวสารล่าสุดด้วยบทความ บทช่วยสอน และข้อมูลเชิงลึกด้านอุตสาหกรรมล่าสุดของเรา เนื้อหาสดใหม่จัดส่งเป็นประจำ"
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "โพสต์ในบล็อก"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "การอภิปรายเด่น"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "การอภิปราย"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "ตอบกลับ"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "ฟอรั่ม"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "ช่างฝีมือ"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "รูปแบบที่ใช้ร่วมกัน"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "อัตราความช่วยเหลือ"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "ความหมายลับของการเย็บปักถักร้อยแบบต่างๆ"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "ศิลปะและประวัติศาสตร์"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2 ชั่วโมงที่แล้ว"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "วิธีทำความสะอาดผ้าทอมือวินเทจอย่างปลอดภัย"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "การดูแลผ้า"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1 วันที่ผ่านมา"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "นิทรรศการช่างฝีมือท้องถิ่นที่กำลังจะมีขึ้นใน Quetta 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "นิทรรศการ"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3 วันที่ผ่านมา"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "ด้ายสีใดที่เหมาะกับผ้าสีกรมท่าที่สุด?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "ความช่วยเหลือด้านการออกแบบ"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1 สัปดาห์ก่อน"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "รูปแบบ Balochi ที่ดีที่สุดสำหรับเสื้อผ้าฤดูร้อน"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2 สัปดาห์ก่อน"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "วิธีเริ่มโปรเจ็กต์งานปัก Balochi แรกของคุณ"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "บทช่วยสอน"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3 สัปดาห์ก่อน"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "การประชุมเชิงปฏิบัติการ"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "หัวข้อ"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "ตอบกลับ"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s หัวข้อ · %2$s ตอบกลับ"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "สมาชิก"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "อาจารย์ช่าง"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "นักออกแบบรูปแบบ"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "ผู้เชี่ยวชาญด้านการปัก"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "ศิลปินสิ่งทอ"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "ผู้นำการประชุมเชิงปฏิบัติการ"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "ผู้ดูแลชุมชน"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "พบกับสมาชิกทุกคน →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "สมัครรับจดหมายข่าวของเราและไม่พลาดข่าวสารอัปเดต รับเนื้อหาพิเศษ ข่าวสารโครงการ และข้อมูลเชิงลึกที่ส่งไปยังกล่องจดหมายของคุณ"
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "ใส่อีเมล์ของคุณ..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "สมัครสมาชิก"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "ข้อมูลเพิ่มเติม"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "ยังไม่มีรายการ. ไปที่รูปลักษณ์ → ปรับแต่ง → 🖼️ ส่วนพอร์ตโฟลิโอและเพิ่มโปรเจ็กต์ของคุณ (ชื่อเรื่อง รูปภาพ ลิงก์)"
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "ผลงานของเรา"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "โครงการเด่น"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "จัดแสดงผลงานที่ดีที่สุดของเราที่ผสมผสานประเพณีเข้ากับนวัตกรรม แต่ละโครงการบอกเล่าเรื่องราวที่เป็นเอกลักษณ์ของความคิดสร้างสรรค์และงานฝีมือ"
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "ทั้งหมด"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "เอกสารประกอบโครงการ"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "เอกสารที่ครอบคลุมเพื่อช่วยให้คุณเริ่มต้นและใช้ประโยชน์สูงสุดจากโครงการของเรา"
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "ค้นพบงานฝีมือ Balochi ของแท้และสินค้าดีไซเนอร์สมัยใหม่"
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "ดูผลิตภัณฑ์"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "เรียกดูร้านค้าเต็มรูปแบบ"

@@ -102,6 +102,17 @@ $commenter = wp_get_current_commenter();
                     esc_url( wp_logout_url( get_permalink() ) ),
                     esc_html__( 'Log out?', 'baloch-diamond' )
                 ),
+                'must_log_in'          => sprintf(
+                    '<p class="must-log-in" style="margin-bottom:12px;font-size:0.9rem;color:var(--text-muted)">%s</p>',
+                    sprintf(
+                        /* translators: %s: login URL */
+                        wp_kses(
+                            __( 'You must be <a href="%s" style="color:var(--color-primary);text-decoration:none;font-weight:600">logged in</a> to post a comment.', 'baloch-diamond' ),
+                            array( 'a' => array( 'href' => array(), 'style' => array() ) )
+                        ),
+                        esc_url( wp_login_url( get_permalink() ) )
+                    )
+                ),
                 'submit_button'        => '<button type="submit" id="%2$s" class="btn-gradient %3$s">' . bd_icon( 'send', 16, 16 ) . ' %4$s</button>',
                 'label_submit'         => esc_html__( 'Post Comment', 'baloch-diamond' ),
             ) );

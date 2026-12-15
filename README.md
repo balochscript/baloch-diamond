@@ -10,7 +10,7 @@ A premium, highly-customizable WordPress theme inspired by the timeless beauty o
 [![Tested](https://img.shields.io/badge/Tested%20up%20to-7.0-blue.svg)](https://wordpress.org)
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-purple.svg)](https://php.net)
 [![License](https://img.shields.io/badge/License-GPL%20v2-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Version](https://img.shields.io/badge/Version-1.6.2-orange.svg)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Version-1.7.2-orange.svg)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/balochscript/baloch-diamond/total.svg?color=teal)](../../releases)
 
 [⬇️ Download Latest](../../releases/latest) • [🌐 Live Site](https://balochscript.com) • [📋 Changelog](CHANGELOG.md) • [🐛 Report Bug](../../issues)
@@ -44,9 +44,13 @@ A premium, highly-customizable WordPress theme inspired by the timeless beauty o
 
 ### 🎨 Design & Layout
 - **Balochi-Inspired Patterns** — Elegant, geometric SVG pattern backdrops reflecting traditional needlework (also on sidebar columns).
-- **Optional Animated Patterns** — Slow, beautiful, CSS-powered sliding pattern backgrounds, toggleable via the WordPress Customizer.
+- **Geometric Background Patterns** — 35 pattern styles (global) with theme/custom colors, opacity, size, animation type/speed, and apply-to (sections / all sections / whole page). Includes per-section front-page overrides for 12 sections.
+- **Animated Dividers** — 30 divider styles with 26 placement locations (header/footer/front-page sections), rendered cleanly with transparent/no-overlap styling.
 - **Customizable Color Schemes** — 5 preset palettes (Ocean Breeze, Desert Sunset, Forest Green, Royal Purple, and Baloch Diamond Default) or complete custom colors.
 - **Slider Overlay Control** — Pick any color AND strength (0–100%) for the gradient band behind hero-slide titles.
+- **Hero Slider Effects** — 10 selectable transition effects for the hero slider.
+- **Card Animations & Touch Effects** — 11 card animation styles and 10 touch/hover reaction styles for blog/portfolio/shop cards, with per-context controls, speed, and color settings.
+- **Product Discount Badges** — 11 visual discount badge styles for product cards.
 - **Interactive Palette Switcher** — A clean frontend sliding palette widget for previewing theme colors on-the-fly, with an instant "Reset to Default" button.
 - **Responsive Megamenu** — Style any drop-down into a 4-column full-width grid menu decorated with needlework motifs by adding the `megamenu` CSS class.
 - **Skeleton Shimmer Loading** — Shimmering placeholders that transition beautifully into loaded content.
@@ -68,10 +72,11 @@ A premium, highly-customizable WordPress theme inspired by the timeless beauty o
 - **Comment Protection Customizer section** — strip all HTML from comments, reject comments containing links, blocked-words list (multibyte-safe), min/max comment length, optional enforcement for logged-in users.
 - **Repository-friendly** — no pages created programmatically; uses the WordPress Starter Content API and never touches reading settings on its own.
 
-### 🌐 Safety & Performance
+### 🌐 Safety, Performance & i18n
 - **XSS Hardened** — Fully sanitizes search query strings and general template functions.
 - **Multibyte UTF-8 Support** — Calculates estimated reading times correctly for Persian, Arabic, and Balochi.
 - **Automatic cache-busting** — `filemtime`-based asset versions, so CDNs (e.g. Cloudflare) never serve stale CSS/JS after an update.
+- **Translation Ready** — POT + 31 locale translations included (`ar, bn_BD, cs_CZ, de_DE, el, es_ES, es_MX, fa_IR, fr_FR, he_IL, hi_IN, hu_HU, id_ID, it_IT, ja, ko_KR, ms_MY, nl_NL, pl_PL, pt_BR, pt_PT, ro_RO, ru_RU, sv_SE, th, tr_TR, uk, ur, vi, zh_CN, zh_TW`).
 - No jQuery dependencies on the front end (Vanilla JS).
 
 ---
@@ -116,19 +121,23 @@ Compatible with Loco Translate and Poedit. The theme textdomain is `baloch-diamo
 | 📋 Sections Order & Visibility | Drag & drop between Left/Main/Right zones, eye-toggle show/hide (single source of truth), paged-view section filtering |
 | 🎨 Theme Colors | Pre-designed scheme presets, custom color pickers, Balochi embroidery decoration |
 | 🔤 Typography & Fonts | Body font, Heading font, RTL-specific font selection, custom .woff2 uploads |
-| 🚀 Advanced Core Features | Toggle animated patterns, Toggle skeleton shimmer loading |
+| 🚀 Advanced Core Features | Animated patterns toggle, skeleton shimmer toggle |
 | ⚙️ Advanced Options | Dark/light toggle visibility, **default theme mode (Light/Dark/Auto)**, **custom light & dark background colors** |
 | 🛍️ Shop Showcase | Layout type (grid/slider/single-big), query filter (Recent/Sale/Featured/Popular), product count, 12 manual product selectors |
 | 💬 Forum Showcase | Display mode (5 modes: topics/categories/featured/live-stats/cta), count limit, 6 editable stats, 3 quick action buttons |
 | 👥 Community Members | Title/badge, up to 8 custom members (name, role, avatar, profile link) |
 | 📌 Header | 5 display modes, solid/gradient/image headers, gradient direction + **Account & Cart icons** |
-| 🖼️ Hero Slider | Source selection, slide count, custom post IDs, height presets, **overlay color & strength (0–100%)** |
+| 🖼️ Hero Slider | Source selection, slide count, custom post IDs, height presets, **overlay color & strength (0–100%)**, **10 transition effects** |
 | 💼 Portfolio | 12 custom items, layout/columns/card styles, filter tabs |
 | 📝 Blog | Element toggles, read-more labels, **pagination mode (Numbered/Archive-Link/Load More)** |
 | 🏷️ Topics / 🔖 Tags / 🗄️ Archive | Category cards (image or icon tiles), tag cloud, monthly archive + site stats (hidden by default) |
 | 📚 Resources | 10 card items with custom SVG icon selectors |
 | 👥 Team | 8 custom member cards, role, biography, photo shapes, social links |
 | 📧 Newsletter | Title, description, placeholder, CTA button text |
+| 🎬 Card Animations & Touch | 11 card animation styles + 10 touch/hover reactions, per-context controls, speed & colors |
+| 🏷️ Discount Badges | 11 discount badge visual styles |
+| ➖ Dividers | 30 divider styles, 26 placement locations (header/footer/front-page) |
+| 🧩 Background Patterns | 35 geometric patterns, theme/custom colors, opacity/size/animation, apply scope + 12 per-section overrides |
 | 📄 Page Settings | Hero Slider & Newsletter toggles for static pages |
 | 🛡️ Comment Protection | Strip HTML, block links, blocked words, min/max length, logged-in enforcement |
 | 🦶 Footer | Logo, about/copyright texts, colors, layouts (1–4 col), 8 social networks + 3 widget areas |
@@ -156,7 +165,9 @@ Compatible with Loco Translate and Poedit. The theme textdomain is `baloch-diamo
     ├── readme.txt
     ├── inc/
     │   ├── customizer.php (all section controls + zone sorter)
-    │   └── template-functions.php (comment renderer, visibility helper)
+    │   ├── template-functions.php (comment renderer, visibility/pattern helpers)
+    │   ├── card-animations.php (card animations, touch effects, discount badges)
+    │   └── dividers.php (animated divider styles/locations)
     ├── template-parts/
     │   ├── hero-slider.php
     │   ├── section-shop.php (3 layouts, sidebar-aware)
@@ -175,25 +186,28 @@ Compatible with Loco Translate and Poedit. The theme textdomain is `baloch-diamo
     │   └── content-none.php
     ├── assets/
     │   ├── css/
+    │   │   ├── dividers.css
     │   │   └── editor-style.css
     │   └── js/
     │       ├── main.js
+    │       ├── card-animations.js
     │       ├── sections-sorter.js (multi-zone drag & drop)
     │       └── customizer-preview.js
     └── languages/
-        └── baloch-diamond.pot
+        ├── baloch-diamond.pot
+        └── *.po / *.mo (31 locales)
 
 ---
 
 ## 🚀 Release Workflow
 
-Releases are fully automated via GitHub Actions. Pushing a tag (e.g. `v1.6.2`) will:
+Releases are automated via GitHub Actions. Pushing a tag (e.g. `v1.7.2`) will:
 
-1. ✅ Verify the tag matches the version in `style.css`, `functions.php`, and `readme.txt`
-2. 🧪 Lint every PHP file
-3. 🌐 Refresh the translation `.pot` file
-4. 🤐 Build and attach `baloch-diamond.zip`
-5. 📝 Extract this version's notes from `CHANGELOG.md` into the release body
+1. 🌐 Refresh the translation `.pot` file (`update_pot.py`)
+2. 🤐 Build `baloch-diamond.zip`
+3. 🚀 Create a GitHub Release and attach the ZIP
+
+See [CHANGELOG.md](CHANGELOG.md) for full version history.
 
 ---
 

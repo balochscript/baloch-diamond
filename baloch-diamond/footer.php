@@ -38,7 +38,6 @@ $show_categories = get_theme_mod( 'bd_footer_show_categories', true );
 $show_social_col = get_theme_mod( 'bd_footer_show_social', true );
 $show_menu       = get_theme_mod( 'bd_footer_show_menu', true );
 $show_powered    = get_theme_mod( 'bd_footer_show_powered', true );
-$powered_text    = get_theme_mod( 'bd_footer_powered_text', esc_html__( 'Powered by WordPress & Baloch Diamond Theme.', 'baloch-diamond' ) );
 
 $col2_title = get_theme_mod( 'bd_footer_col2_title', esc_html__( 'Quick Links', 'baloch-diamond' ) );
 $col3_title = get_theme_mod( 'bd_footer_col3_title', esc_html__( 'Categories', 'baloch-diamond' ) );
@@ -95,6 +94,7 @@ $cats  = get_categories( array( 'orderby' => 'count', 'order' => 'DESC', 'number
 <?php echo $link_color_css; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 
 <?php if ( $footer_show ) : ?>
+<?php if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'above_footer' ); } ?>
 <footer class="site-footer<?php echo $footer_has_bg_image ? ' has-bg-image' : ''; ?>"<?php echo $footer_inline_attr; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 
     <div class="footer-top-bar"></div>
@@ -253,8 +253,8 @@ $cats  = get_categories( array( 'orderby' => 'count', 'order' => 'DESC', 'number
                 <?php esc_html_e( 'Crafted with 💎 by Baloch Diamond. All rights reserved.', 'baloch-diamond' ); ?>
             <?php endif; ?>
 
-            <?php if ( $show_powered && $powered_text ) : ?>
-                &nbsp;— <?php echo esc_html( $powered_text ); ?>
+            <?php if ( $show_powered ) : ?>
+                &nbsp;— <?php esc_html_e( 'Powered by WordPress &', 'baloch-diamond' ); ?> <a href="https://balochscript.com/balochdiamond" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Baloch Diamond Theme', 'baloch-diamond' ); ?></a>.
             <?php endif; ?>
         </p>
     </div><!-- .footer-bottom -->

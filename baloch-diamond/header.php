@@ -160,6 +160,7 @@ $header_grad_dir   = get_theme_mod( 'bd_header_gradient_direction', '135deg' );
 
     </div>
 </header>
+<?php if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'under_header' ); } ?>
 
 <!-- Mobile Menu Overlay -->
 <div class="mobile-menu-overlay" id="menuOverlay"></div>

@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Czech (cs_CZ)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Czech\nLanguage: cs_CZ\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Czech\nLanguage: cs_CZ\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "Ztraceni v poušti"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "Stránka, kterou hledáte, se zatoulala do rozlehlé pouště Balochi. Pojďme vás vést zpět domů."
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "Zpět na domovskou stránku"
+
+#: archive.php:20
+msgid "Category"
+msgstr "Kategorie"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "Tag"
+
+#: archive.php:53
+msgid "Author"
+msgstr "Autor"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "Roční archiv"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "Měsíční archiv"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "Denní archiv"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "Archiv"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "Komentáře jsou uzavřeny."
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "Zanechat komentář"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "Buďte první, kdo okomentuje"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← Zrušit odpověď"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "Vaše jméno *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "Váš email *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "Web (volitelné)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "Napište svůj komentář..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "Přihlášen jako %s."
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "Odhlásit se?"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "Přidat komentář"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "Prémiové téma WordPress inspirované nadčasovou krásou vyšívání Balochi. Kde se tradice snoubí s moderním webdesignem."
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {rok} Baloch Diamond. Vyrobeno s láskou a dědictvím."
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "Běží na WordPress & Baloch Diamond Téma."
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "Rychlé odkazy"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "Kategorie"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "Spojte se s námi"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "Zdroje"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "Kontakt"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "Domů"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "Vytvořeno pomocí 💎 od Baloch Diamond. Všechna práva vyhrazena."
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "Přepnout motiv"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "Sekce levého bočního panelu"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "Pravé části bočního panelu"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "Primární menu"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "Nabídka zápatí"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "Domů"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "Blog"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "Baloch Diamond:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "Nejlepšího výsledku dosáhnete, když nastavíte statickou úvodní stránku a stránku s příspěvky (např. „Blog“), aby tlačítko „Zobrazit všechny příspěvky“ mělo cíl."
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "Přejděte do Nastavení → Čtení"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "Odmítnout"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "Váš komentář je příliš krátký. Napište prosím alespoň %d znaků."
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "Komentář zamítnut"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "Váš komentář je příliš dlouhý. Uchovávejte jej do %d znaků."
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "Komentáře obsahující odkazy nejsou na tomto webu povoleny."
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "Váš komentář obsahuje slova, která nejsou na tomto webu povolena."
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "Diamantový přechod"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "Vyšívaný okraj"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "Diamantový CTA banner"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "Banner s výzvou k akci s přechodovým záhlavím a tlačítkem ve stylu Baloch Diamond."
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "Kde se tradice setkává s moderním designem"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "Objevte autentické řemeslné zpracování vetkané do každého detailu."
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "Prozkoumat hned"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "Hledat příspěvky, projekty, dokumenty..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "Pro dotaz nebyly nalezeny žádné výsledky"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "Navigace"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "Zobrazit celý archiv"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "Sloupec zápatí 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "Widgety ve sloupci zápatí 1"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "Sloupec zápatí 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "Widgety ve sloupci zápatí 2"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "Sloupec zápatí 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "Widgety ve sloupci zápatí 3"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "Zadejte prosím platnou e-mailovou adresu."
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "Již jste přihlášeni k odběru!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "Seznam předplatitelů je plný. Kontaktujte prosím vlastníka webu."
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "Děkujeme za přihlášení k odběru!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "Přečtěte si více"
+
+#: header.php:74
+msgid "Search"
+msgstr "Hledat"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "Primární navigace"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "účet"
+
+#: header.php:144
+msgid "Cart"
+msgstr "Košík"
+
+#: header.php:156
+msgid "Menu"
+msgstr "Menu"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "Zavřít nabídku"
+
+#: header.php:205
+msgid "Close search"
+msgstr "Zavřít vyhledávání"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "Blog"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "Nejnovější aktualizace"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "Zůstaňte informováni o našich nejnovějších článcích, návodech a postřezích z oboru."
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "Novější"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "Starší"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "Nebyly nalezeny žádné příspěvky"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "Zdá se, že nemůžeme najít to, co hledáte. Možná pomůže hledání."
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "žádný"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "Hranice pulsu záře"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "Otočný přechodový okraj"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "Shimmer Sweep"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "Plovák / Levitace"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "Kreslení ohraničení (automatická smyčka)"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "Neon Dash Border"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3D Rock / Tilt"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "Pulzní kroužek"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "Rohové akcenty"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "Gradient Border Flow"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "Shooting Star (Trail)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "Ripple Tap"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "Stiskněte & Pop"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "Flip Peek"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "Záře Burst"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "Protřepat"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "Otočit Pop"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "Hraniční blesk"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "Bounce Up"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "Tilt Press"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "Výbuch jiskry"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "Pohlednice (blog / archiv)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "Související pohlednice"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "Portfolio / karty projektů"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "Karty témat / kategorií"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "Týmové karty"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "Karty obchodů / produktů"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "Fórum / Karty témat"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "Karty zdrojů / dokumentů"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "Členské karty"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "Archiv karty"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 Karetní animace (Baloch Diamond)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— Použít sekci/Globální nastavení —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "Animace"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "Reakce na dotyk / kliknutí"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "Rychlost animace (ms)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "Délka animace v milisekundách (např. 1200). 0 = použít rychlost sekce/globální animace."
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "Rychlost reakce (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "Doba trvání reakce na dotek/kliknutí v milisekundách (např. 800). 0 = použít rychlost sekce/globální reakce."
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "Barevný režim"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— Použít globální nastavení —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "Paleta témat (primární/sekundární)"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "Vlastní barvy"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "Barevný styl"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "Přechod (2 barvy)"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "Jednobarevné"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "Barva 1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "Barva 2 (přechod)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "Tato nastavení platí pro kartu tohoto příspěvku, ať se objeví kdekoli."
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 Nastavení Baloch Diamond"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 Barvy a předvolby"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "Předvolba barev"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "Výchozí (obloha + oranžová)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "Oceán (modrá + azurová)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "Poušť (oranžová + červená)"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "Les (zelený)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "Royal (fialová + růžová)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 Vlastní barvy (nastavené níže)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "Primární barva"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "Používá se pro tlačítka, odkazy a akcenty."
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "Sekundární barva"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "Používá se pro stavy při najetí myší a zvýraznění."
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "Posuvník Barva stínu textu"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "Vyberte si vlastní barvu stínu pro titulky posuvníku hlavního hrdiny."
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "Povolit zdobení výšivkou Balochi"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "Ozdobí každou přechodovou čáru, pruh a tlačítko na webu (tlačítka, oddělovače, odznaky, přepínač tmavého režimu, stránkování atd.) tradičním stehovým vzorem Baloch."
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "Barva vyšívací nitě 1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "Primární steh/barva nitě (používá se pro přerušovanou čáru běžícího stehu)."
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "Barva vyšívací nitě 2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "Barva sekundárního stehu (používá se pro motivy malých diamantů)."
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 Typografie a písma"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "Primární písmo (hlavní text)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "Vlastní nahrávání (viz níže)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "Nahrajte vlastní primární písmo"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "Nahrajte soubor .woff2 pro hlavní text. Chcete-li použít výše, vyberte možnost „Vlastní nahrávání“."
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "Písmo nadpisu"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "Nahrajte vlastní písmo nadpisu"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "Nahrajte soubor .woff2 pro nadpisy. Chcete-li použít výše, vyberte možnost „Vlastní nahrávání“."
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "RTL písmo (perština / arabština / balúčština)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "Vyberte rodinu písem pro perské, balúčské, arabské a další skripty zprava doleva (RTL)."
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "Nahrajte vlastní písmo RTL"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "Nahrajte soubor vlastního písma (doporučeno: .woff2). Funguje pouze v případě, že je výše vybrána možnost „Vlastní nahrávání“."
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 Pokročilé základní funkce"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "Povolit animované vzory vyšívání"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "Zaškrtnutím aktivujete pomalé, elegantní animace posouvání na pozadí stehu."
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "Styl vzoru pozadí"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "Vyberte vzor geometrického motivu použitý v pozadí sekcí (oblasti se vzorem .balochi jako Portfolio/Tým a volitelně všechny sekce/stránka)."
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "Režim barev vzoru"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "Paleta motivů používá primární/sekundární barvy motivu. Přepněte na Vlastní a vyberte barvy vzoru ručně."
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "Barva vzoru 1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "Používá se, když je Režim barev vzoru nastaven na Vlastní."
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "Barva vzoru 2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "Neprůhlednost vzoru (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = neviditelné, 100 = plně viditelné. Výchozí 15 % (jemné, stejné jako originál)."
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "Velikost vzoru (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "Ovládá měřítko/rozteč vzoru (10–300 pixelů)."
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "Rychlost animace vzoru (v sekundách)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "Nižší = rychlejší. Používá se, když je povolena možnost Animované vzory vyšívání."
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "Použít vzor na"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "Kde se objeví vybraný vzor."
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "Pouze sekce vzorů (portfolio/tým/výchozí)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "Všechny sekce domovské stránky"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "Pozadí celé stránky"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "Povolit načítání třpytu kostry"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "Simulujte vysoce optimalizované přechody bloků obsahu na pomalých sítích."
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 Nastavení záhlaví"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "Středový displej záhlaví"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "Pouze ikona webu"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "Ikona + Název webu"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "Ikona + Název + Popis"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "Pouze název (bez ikony)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "Název + popis (bez ikony)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "Typ pozadí záhlaví"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "Výchozí (pozadí motivu)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "Plná barva"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "Gradient"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "Vlastní obrázek"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "Obrázek na pozadí záhlaví"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "Používá se, když je výše vybrána možnost „Vlastní obrázek“."
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "Barva překrytí obrázku záhlaví"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "Poloprůhledný odstín umístěný přes obrázek záhlaví, aby bylo logo/nabídka čitelné."
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "Barva pozadí záhlaví"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "Používá se, když je vybrána možnost \"Solid Color\"."
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "Barva přechodu 1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "Používá se, když je vybrána možnost \"Gradient\"."
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "Barva přechodu 2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "Směr přechodu"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "Shora dolů"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "Zleva doprava"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "Úhlopříčka (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "Zespodu nahoru"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "Zprava doleva"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "Úhlopříčka (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ Hero Slider"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "Výška posuvníku"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "Vyberte přednastavenou výšku posuvníku hrdiny (citlivý a snadno použitelný)."
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "Malý – 120 pixelů"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "Velmi malý — 180px"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "Malá Pevná — 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "Kompaktní – 300 pixelů"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "Úzký – 360 pixelů"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "Slim – 20 % obrazovky"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "Krátký – 25 % obrazovky"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "Mini – 30 % obrazovky"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "Malý – 35 % obrazovky"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "Střední-Malé – 40 % obrazovky"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "Střední – 50 % obrazovky"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "Výchozí — 55 % obrazovky"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "Velká — 65 % obrazovky"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "Extra velký – 75 % obrazovky"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "Celá obrazovka — 100 % obrazovky"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "Pevné – 400 pixelů"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "Pevné – 500 pixelů"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "Pevné – 600 pixelů"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "Pevné – 700 pixelů"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 Efekt přechodu snímku"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "Vyberte, jak se budou snímky měnit. Náhled vybraného efektu si můžete prohlédnout v Customizeru."
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "Fade (klasika)"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "Posuňte horizontálně"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "Slide Vertikální"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "Přiblížení"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "Překlopení knihy / stránky"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "Kostka 3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "Karty"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "Krytí"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "Paralaxa"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "Ken Burns + Fade"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ Rychlost přechodu (ms)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "Jak rychle běží animace přechodu snímku. Nižší = rychlejší."
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ Automatické přehrávání snímků"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ Zpoždění automatického přehrávání (ms)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "Jak dlouho zůstane každý snímek před přepnutím (když je zapnuté automatické přehrávání)."
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 Barva překrytí textu"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "Barva přechodu za názvem/úryvkem snímku. Výchozí je černá; vyzkoušejte barvu vaší značky pro tónovaný vzhled."
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ Síla překryvného textu (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = plně průhledná (vůbec žádný pás), 100 = plná barva. Výchozí 80. Volně doladit — stín textu nadpisu udržuje text čitelný při nízkých hodnotách."
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "Posuvník Zdroj"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "Poslední příspěvky (s doporučeným obrázkem)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "Vlastní vybrané příspěvky/stránky"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "Počet snímků (poslední)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "Maximálně 7 snímků."
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— Vyberte příspěvek nebo stránku —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(stránka)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "Snímek %d — Zvolte Příspěvek/Stránka"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "Vyberte libovolný publikovaný příspěvek nebo stránku. Upřednostňují se příspěvky s doporučenými obrázky. ★ znamená, že má obrázek."
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ Ukázka obchodu (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "Prémiové tržiště"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "Řemeslné sbírky"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "Prozkoumejte ručně vyšívané oděvy, autentická balochská řemesla a moderní značkové zboží vyrobené s mimořádným důrazem na detail."
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "Styl zobrazení produktu"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "Rozložení mřížky (karty)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "Horizontální posuvný posuvník (vhodný pro RTL / LTR)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "Jedna velká karta + navigační tlačítka"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "Vyberte hlavní displej. Všechna rozložení táhnou skutečná produktová data (obrázek, cena, sleva, hodnocení)."
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "Filtr prezentace produktů"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "Nové produkty / Nejnovější produkty"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "Ve výprodeji (zlevněné produkty)"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "Doporučené produkty (doporučeno)"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "Nejprodávanější / Oblíbené produkty"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "Počet produktů k zobrazení"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— Žádné / Prázdné —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "Vlastní produkt %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "Vyberte produkt pro tuto pozici karty."
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "Styl odznaku se slevou"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "Vyberte si tvar/styl odznaku se slevou zobrazený na produktech ve slevě."
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "Záložka (aktuální)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "Diagonální rohová stuha"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "Kulaté těsnění"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "Zavěste značku"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "Nálepka Starburst"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "Odznak pilulky"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "Složený roh"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "Vstupenka / kupon"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "Štítový odznak"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "Visící vlajka"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "Rozeta / medaile"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "Pozice slevového odznaku"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "Vpravo nahoře"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "Vlevo nahoře"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "Velikost slevového odznaku (px)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "Ovládá velikost odznaku. Doporučeno: 40–80."
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "Barva odznaku se slevou"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "Barva textu odznaku se slevou"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "Barva přízvuku odznaku se slevou"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "Produktové karty"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 Sekce blogu"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "Nejnovější statistiky"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "Ze studia"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "Příběhy, návody a inspirace ze světa umění Balochi a moderního designu."
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "Zobrazit odznak sekce"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "Zobrazit název sekce"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "Text tlačítka \"Přečíst více\"."
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "Zobrazit doporučený obrázek"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "Zobrazit na obrázku odznak data"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "Zobrazit jméno autora"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "Zobrazit počet komentářů"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "Zobrazit odznak kategorie"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "Zobrazit úryvek příspěvku"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "Zobrazit tlačítko \"Přečíst více\"."
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "Pohlednice"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "Související příspěvky"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 Režim stránkování blogu"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "V sekci blogu zvolte, jak budou návštěvníci procházet další příspěvky. „Očíslované“ je standardní způsob WordPress a nepotřebuje žádnou další stránku – starší příspěvky jsou dostupné na /page/2/, /page/3/ a tak dále."
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 Číslované – standardní stránkování WordPress na přední stránce (není potřeba žádná další stránka)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 Odkaz na archiv – Odkazy tlačítka na stránku archivu blogu (vyžaduje stránku Příspěvky v Nastavení → Čtení)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ Načíst více – Tlačítko AJAX načte více příspěvků v řádku (bez obnovení stránky)"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "Zobrazit odkaz \"Zobrazit všechny příspěvky\"."
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "Odkazy na stránku archivu blogu. Přejděte do Nastavení → Čtení a nastavte „stránku Příspěvky“ pro konfiguraci adresy URL blogu. Při aktivaci motivu se automaticky vytvoří stránka „Blog“."
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "Zobrazit všechny příspěvky"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "Text odkazu \"Zobrazit všechny příspěvky\"."
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "Načíst další příspěvky"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "Text tlačítka \"Načíst více\"."
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "Načítání..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "Text \"Načítání\"."
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "Žádné další příspěvky k zobrazení"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "Zpráva „Žádné další příspěvky“."
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "Zobrazuje se, když jsou načteny všechny příspěvky. Níže se zobrazí odkaz na archiv."
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ Sekce portfolia"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "Naše práce"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "Mistrovská díla a projekty"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "Kurátorský výběr naší nejlepší ruční práce a kreativní spolupráce."
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "Styl rozvržení"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "Mřížka (karty)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "Zednářství (ve stylu Pinterestu)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "Horizontální posuvník"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "Sloupce mřížky"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 sloupce"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 sloupce (výchozí)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 sloupce"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "Počet projektů k zobrazení"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "Zobrazit karty filtru kategorií"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "Zobrazte karty filtrů, aby návštěvníci mohli filtrovat projekty podle kategorií."
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "Zobrazit překryvný obrázek na kartách"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "Zobrazit překryvný název/kategorii na kartě."
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "Zobrazit tlačítko \"Zobrazit vše\"."
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "Zobrazit všechny projekty"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "Text tlačítka \"Zobrazit vše\"."
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "Adresa URL tlačítka „Zobrazit vše“."
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "Odkaz na tlačítko Zobrazit vše. Chcete-li použít adresu URL stránky portfolia, ponechte prázdné."
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "Barva pozadí sekce"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "Vlastní barva pozadí pro sekci portfolia. Chcete-li použít výchozí motiv, ponechte prázdné."
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "Styl karty"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "Stínová karta (zvýšená)"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "Hraniční karta"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "Ploché (bez ohraničení/stínu)"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "Skleněný efekt"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "Poměr stran obrazu"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "Čtverec (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "Na šířku (4:3) — Výchozí"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "Širokoúhlý (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "Portrét (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "Zobrazit název projektu na kartě"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "Zobrazit kategorii projektu/štítek na kartě"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "Zobrazit výňatek/popis projektu"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "Zdroj obsahu portfolia"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "Vyberte „Vlastní položky (samostatné)“ a definujte své vlastní projekty níže – zcela nezávisle na příspěvcích WordPress. Zvolte \"Příspěvky WordPress\" pouze v případě, že chcete automaticky stahovat publikované příspěvky."
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ Vlastní položky – definované níže (samostatné, doporučené)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "Příspěvky WordPress (automatické stahování publikovaných příspěvků s doporučeným obrázkem)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "Položka %d — Název"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "Položka %d — Kategorie / Značka"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "Položka %d — Krátký popis"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "Položka %d — Obrázek"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "Položka %d — URL odkazu"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "Položka %d — Otevřít odkaz na nové kartě"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "Projektové karty"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 Týmová sekce"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "Řemeslníci"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "Seznamte se s našimi mistry"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "Za každým stehem a výtvorem stojí talentovaní řemeslníci a designéři."
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "Mřížkové karty"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "Seznam (foto + informace)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "Ploché (minimální)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "Tvar fotografie"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "Kruh"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "náměstí"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "Zaoblený obdélník"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "Zobrazit roli / pozici"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "Zobrazit krátký životopis"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "Zobrazit sociální odkazy na kartách"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "Vlastní barva pozadí pro týmovou sekci. Nechte prázdné pro výchozí motiv."
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "Člen %d — Jméno"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "Člen %d – Role / Pozice"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "Člen %d — Krátký životopis"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "Člen %d — Fotografie"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "Člen %d — Twitter URL"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "Člen %d — LinkedIn URL"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "Člen %d — Instagram URL"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "Člen %d — Adresa URL profilu/portfolia"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "Nechte prázdné, aby na kartu nebylo možné kliknout."
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 Sekce zdrojů"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "Učit se a růst"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "Bezplatné průvodce a soubory ke stažení"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "Bezplatné výukové programy, šablony a zdroje ke stažení, které vám pomohou zvládnout tradiční i moderní techniky."
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "Seznam (ikona + text)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "Nechte prázdné pro výchozí motiv."
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "Zobrazit tlačítko Stáhnout/Odkaz na kartách"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "Přečtěte si dokumentaci"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "Výchozí text tlačítka"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "Používá se jako štítek tlačítka, pokud není přepsán u položky."
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "Zdroj %d — Název"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "Zdroj %d — Popis"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "Zdroj %d — ikona"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 Kniha"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 Kód"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ Rozložení"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️ Štít"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ Zap"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 Zeměkoule"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️ CPU"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ Srdce"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ Hvězda"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 Soubor"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬 Video"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 Hudba"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "Zdroj %d — URL odkazu"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "Zdroj %d — Text tlačítka (volitelné přepsání)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "Chcete-li použít výchozí text tlačítka výše, ponechte prázdné."
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "Zdroj %d — Otevřít na nové kartě"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "Karty zdrojů"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 Komunitní sekce"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "Připojte se ke kruhu"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "Komunitní centrum"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "Spojte se s ostatními řemeslníky, ptejte se a sdílejte své výtvory."
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "Režim zobrazení"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "Nejnovější témata (seznam)"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "Mřížka kategorií fóra"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "Doporučené diskuze + témata"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "Živé statistiky + rychlé akce"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "Výzva k akci + statistiky"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "Počet témat / položek"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "Zobrazit statistiky komunity"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "Zobrazit tlačítko 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "Zeptejte se"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "Tlačítko 1 — Text"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "Tlačítko 1 – URL odkazu"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "Nastavte adresu URL, na kterou toto tlačítko ukazuje. Chcete-li použít odkaz na archiv fóra, ponechte #."
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "Tlačítko 1 — Otevřít na nové kartě"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "Zobrazit tlačítko 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "Sdílejte svůj vzor"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "Tlačítko 2 — Text"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "Tlačítko 2 — URL odkazu"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "Tlačítko 2 — Otevřít na nové kartě"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "Zobrazit tlačítko 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "Připojte se k workshopu"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "Tlačítko 3 — Text"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "Tlačítko 3 — URL odkazu"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "Tlačítko 3 — Otevřít na nové kartě"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "Navštivte kompletní komunitní fóra →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "Navštivte Úplná fóra — Text odkazu"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "Text zobrazený v dolní části většiny režimů s odkazem na plná fóra."
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "Navštivte Úplná fóra — URL odkazu"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "Nechte # pro automatické propojení na archiv fóra bbPress."
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "Karty fóra"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 Členové komunity"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "Naše komunita"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "Seznamte se s některými z vášnivých řemeslníků a tvůrců v naší rostoucí komunitě."
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "Počet členů k zobrazení"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ Sekce Newsletter"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "Zůstaňte ve spojení"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "Připojte se k našemu kruhu"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "Získejte měsíční inspiraci, nové vzory, exkluzivní slevy a včasný přístup k novým kolekcím."
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "Vaše e-mailová adresa"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "Zástupný symbol pole e-mailu"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 Nastavení zápatí"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "Logo zápatí"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "Nahrajte vlastní logo pro zápatí. Chcete-li použít název webu, ponechte prázdné."
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "Zápatí o textu"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "Text o autorských právech"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "Použijte {year} k automatickému vložení aktuálního roku."
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "Barva pozadí zápatí"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "Ponechte prázdné pro výchozí tmavé pozadí zápatí motivu. Ignorováno, pokud je níže nastaven obrázek na pozadí zápatí."
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "Obrázek na pozadí zápatí"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "Volitelný. Přepíše barvu pozadí zápatí výše."
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "Barva překrytí obrázku zápatí"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "Poloprůhledný odstín umístěný přes obrázek zápatí, aby byl text čitelný."
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "Barva textu zápatí"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "Nechte prázdné pro výchozí motiv."
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "Barva odkazu zápatí"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "Barva pro hypertextové odkazy uvnitř zápatí."
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "Rozložení sloupce zápatí"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 sloupec (uprostřed)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 sloupce"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 sloupce (výchozí)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "Široký asi + 3 úzké sloupce"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "Název sloupce 2 (Rychlé odkazy)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "Název sloupce 3 (kategorie)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "Název sloupce 4 (sociální sítě / připojení)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "Twitter / X URL"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "Adresa URL GitHubu"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "URL LinkedIn"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "Adresa URL Instagramu"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "Facebook URL"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "Adresa URL YouTube"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "Adresa URL telegramu"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "Adresa URL WhatsApp"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "Chcete-li tuto ikonu skrýt, ponechte prázdné."
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "Zobrazit sloupec Rychlé odkazy (stránky)."
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "Zobrazit sloupec kategorie"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "Zobrazit sloupec Odkazy na sociální sítě"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "Zobrazit nabídku navigace v zápatí"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "Přiřaďte nabídku „Zápatí“ v části Vzhled > Nabídky, aby se zobrazila."
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "Zobrazit text „Powered by WordPress“."
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "\"Powered by\" / Text na spodní liště"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "Vlastní text zobrazený pod čarou autorských práv."
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "Zobrazit oddělovací čáru nad spodní lištou"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ Pokročilé možnosti"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "Zobrazit přepínání tmavého/světlého režimu"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 Výchozí režim motivu"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "Režim, který vidí první návštěvníci. Jakmile návštěvník použije přepínač, jeho vlastní volba se zapamatuje v jeho prohlížeči."
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ Světlo"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 Tma"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ Auto – postupujte podle systémových preferencí návštěvníka"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 Světelný režim – vlastní pozadí"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "Nahraďte bílé pozadí jakoukoli barvou (např. krémová, světle modrá). Odstíny karet, okrajů a textu jsou odvozeny automaticky, takže text zůstává vždy čitelný. Pro výchozí bílou ponechte prázdné."
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 Tmavý režim – vlastní pozadí"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "Námořnické pozadí nahraďte jakoukoli tmavou barvou (např. sytě zelenou, teplou uhlovou). Odvozené odstíny udržují kontrast v bezpečí. Pro výchozí nastavení ponechte prázdné."
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️ Sekce Témata"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "Prozkoumat"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "Procházet podle tématu"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "Najděte obsah, který vás zajímá, uspořádaný podle předmětu."
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "Počet témat"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "Obrázek nejnovějšího příspěvku (záložní ikona)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "Dlaždice ikon"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "Zobrazit počet příspěvků"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "Řadit témata podle"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "Většina příspěvků jako první"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "Abecedně"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "Tématické karty"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 Sekce Tagy"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "Klíčová slova"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "Populární tagy"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "Skočte přímo k tématům, o kterých všichni čtou."
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "Počet značek"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ Sekce Archiv"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "Stroj času"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "Archiv stránek"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "Prohlédněte si vše, co jsme publikovali, měsíc po měsíci."
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "Počet měsíců"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "Zobrazit statistiky webu (příspěvky, kategorie, značky, komentáře)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ Ochrana komentářů"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "Další filtry použité nad základním nastavením komentářů WordPress (Nastavení → Diskuze)."
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "Odstraňte VŠECHNY HTML tagy z komentářů"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress již nebezpečné značky odstraňuje; tím se odstraní KAŽDÝ tag (odkazy, tučné písmo, obrázky…), takže komentáře jsou vždy prostý text."
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "Odmítnout komentáře obsahující odkazy (URL)"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "Komentáře, které obsahují http(s) URL nebo www. adresy jsou odmítnuty s přátelskou chybou — velmi účinné opatření proti spamu."
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "Blokovaná slova / znaky"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "Jeden záznam na řádek. Jakýkoli komentář obsahující jedno z těchto slov nebo sekvencí znaků je před uložením odmítnut."
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "Minimální délka komentáře (v znacích)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = zakázáno. Odmítá ultrakrátký spam jako „pěkný“."
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "Maximální délka komentáře (v znacích)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = zakázáno. Blokuje záplavy textového spamu."
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "Použít filtry také na přihlášené uživatele"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "Ve výchozím nastavení jsou správci/editoři osvobozeni. Uživatelé, kteří mohou moderovat komentáře, jsou vždy osvobozeni."
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 Nastavení stránky"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "Zobrazit jezdec hrdiny na stránkách"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "Statické stránky zobrazují pouze Posuvník hrdinů a Newsletter – žádné další sekce na titulní stránce. Posuvník také respektuje své vlastní globální nastavení viditelnosti."
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "Zobrazit newsletter na stránkách"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "Vykreslí se na celou šířku nad zápatím. Také respektuje globální nastavení viditelnosti Newsletteru."
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 Pořadí sekcí a viditelnost"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "JEDINÉ místo pro zobrazení/skrytí sekcí na titulní stránce: použijte ikonu oka. Přetažením řádků změníte pořadí nebo je přesunete do sloupce postranního panelu."
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 Stránkovaná zobrazení: Filtr sekcí"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "Když návštěvníci procházejí starší příspěvky (/strana/2/ a dále prostřednictvím číslovaného stránkování), zobrazte pouze mřížku blogu a níže zaškrtnuté sekce. Stránka 1 vždy zobrazuje celé rozložení. Zrušením zaškrtnutí zobrazíte vše na každé stránce."
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "Hero Slider"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "Obchod"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "Komunita / Fórum"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "Portfolio"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "Tým"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "Newsletter"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "Členové komunity"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "Témata"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "Stránka: zobrazit %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "Táhněte mezi sloupci – přepínáním oka zobrazit/skrýt"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 Animace karet"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "Globální výchozí hodnoty pro animace karet a dotykové reakce. Můžete je přepsat podle sekce (Blog, Portfolio, Témata atd.) a podle příspěvku."
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "Animace (globální výchozí)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "Reakce na dotyk / kliknutí (globální výchozí nastavení)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "Rychlost animace (ms) — Globální"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "Délka animace v milisekundách (např. 1200). Nižší = rychlejší, vyšší = pomalejší."
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "Rychlost reakce (ms) — Globální"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "Doba trvání reakce na dotek/kliknutí v milisekundách (např. 800). Nižší = rychlejší, vyšší = pomalejší."
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "Barevný režim (globální)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "Paleta motivů (používá primární/sekundární motiv)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "Vlastní barevný styl (globální)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "Barva 1 (globální)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "Barva 2 / konec přechodu (globální)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "Nakupovat (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "Témata (kategorie)"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "Chcete-li aktivovat tento postranní panel, přetáhněte sem sekce"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "Přetažením změníte pořadí nebo se přesunete mezi sloupci"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "Tato sekce vždy zůstává v hlavním sloupci"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "Kliknutím skryjete"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "Kliknutím zobrazíte"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "Levý postranní panel"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "Hlavní sloupec"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "Pravý postranní panel"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ Přetažením řádků změňte pořadí – nebo je přetáhněte do polí levého/pravého bočního panelu a vytvořte rozvržení se 2 nebo 3 sloupci."
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 Kliknutím na ikonu oka sekci zobrazíte nebo skryjete."
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 Uzamčené sekce (Hero Slider, Newsletter, Blog) vždy zůstávají v hlavním sloupci."
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— Globální výchozí —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "Animace karet"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "Reakce na dotyk/kliknutí karty"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "Rychlost animace karty (ms)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "Délka animace v milisekundách (např. 1200). 0 = použít globální rychlost animace."
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "Rychlost reakce karty (ms)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "Doba trvání reakce na dotek/kliknutí v milisekundách (např. 800). 0 = použít globální rychlost reakce."
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "Režim barvy karty"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "Vlastní barevný styl"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "Barva karty 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "Barva karty 2 / Konec přechodu"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "Žádné (zakázáno)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "styl"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "Vyberte styl animovaného rozdělovače. Chcete-li deaktivovat, nastavte na Žádné."
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "Barva 2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "výška (px)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "Rychlost (sekundy, nižší = rychlejší)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "Neprůhlednost (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ Oddělovače / animované oddělovače"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "Animované oddělovače pro globální pozice. Oddělovače sekcí jsou uvnitř vlastního nastavení každé sekce (Top/Bottom Divider)."
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "Pod záhlavím (globální)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "Nad zápatím (globální)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "fórum"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "členové"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "Tagy"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "Horní oddělovač (před %s)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "Spodní oddělovač (po %s)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "Text odznaku"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "Název sekce"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "Zobrazit popis"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "Popis sekce"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "Gradient Shimmer Line"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "Neonová pulzní záře"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "Měkká vlna (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "Dvojvlnná paralaxa"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "Pochodové tečky"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "Pochodové čárky"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "Diamantový proužek Balochi"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "Zametací světelný paprsek"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "Lišty ekvalizéru"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "Třpytivé hvězdné pole"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "Pohyblivé šikmé pruhy"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "Animovaný cikcak"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "Plovoucí bokeh bubliny"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "Aurora Glow"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "Vyšívací steh (přerušovaný)"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "Skenerová linka"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "Linie pulzu / tepu"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "Kometní stezka"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "Sparkle Drift"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "Pixel Blocks Run"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "Přeložení stuhy"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "Morphing Blob Edge"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "Elektrický oblouk"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "Tekoucí šipky"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "Drift vrstevnic"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "Rotující geometrické tvary"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "Orbitální tečky (ping-pong)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "Minimální blednutí přechodu"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "Layered Hills (paralaxa)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "Rising Sparks"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "Sekce obchodu"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "Sekce fóra"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "Sekce portfolia"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "Sekce blogu"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "Sekce témat"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "Sekce značek"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "Archivní sekce"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "Sekce zdrojů"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "Týmová sekce"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "Sekce Newsletter"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "Členská sekce"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "Před %s"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "Po %s"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "Balochi Diamonds (výchozí)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "Diamantová mřížka"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "Tečky"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "Puntíky (velké)"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "Mřížkové čáry"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "Křížový šraf"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "Diagonální čáry"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "Šipka / cik-cak"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "Šestiúhelníky"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "Trojúhelníky"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "Znamení plus"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "Čtverce"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "Prsteny / Kruhy"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "hvězdy"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "Vlny"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "Váhy"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "Křížkový steh"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "Tvary konfet"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "Izometrické kostky"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "Houndstooth"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "Rybí kost"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "Šachovnice"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "Trellis / Maroko"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "Čtyřlístek"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "Mřížka"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "Cihla"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "Vazba / Košík"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "Překrývající se kruhy"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "Čtyřbodové hvězdy"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "Argyle"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "Japonské vlny Seigaiha"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "Listy"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "Rozety / Květiny"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "Cikcak (vertikálně)"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "Nezařazené"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%% sleva"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "VYPNUTO"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "Zobrazit podrobnosti"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "Admin"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s v %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "Váš komentář čeká na moderování."
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "Odpovědět"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "Nejnovější příspěvky"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "Výsledky vyhledávání"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "Výsledky pro: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "Zobrazit"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "Hledat:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "Hledat příspěvky, stránky..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "Hledat..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "Předchozí"
+
+#: single.php:49
+msgid "Next"
+msgstr "Další"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "Nebyly nalezeny žádné výsledky"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "Litujeme, pro \"%s\" nebyly nalezeny žádné výsledky. Zkuste jiná klíčová slova."
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "Nic nenalezeno"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "Od %s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "Předchozí snímek"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "Další snímek"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "Příspěvky"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "Komentáře"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "Zůstaňte informováni o našich nejnovějších článcích, návodech a postřezích z oboru. Pravidelně dodávaný čerstvý obsah."
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "Příspěvky na blogu"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "Doporučené diskuze"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "Diskuse"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "Odpovědi"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "Fóra"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "Řemeslníci"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "Vzory sdílené"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "Hodnocení pomoci"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "Tajný význam různých vyšívání stehů"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "Umění a historie"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "před 2 hodinami"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "Jak bezpečně čistit vintage ručně tkané látky"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "Péče o tkaniny"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "před 1 dnem"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "Nadcházející výstava místních řemeslníků v Quettě 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "Výstavy"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "před 3 dny"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "Které barevné nitě se nejlépe hodí k námořnickým tkaninám?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "Nápověda k návrhu"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "před 1 týdnem"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "Nejlepší vzory Balochi pro letní oblečení"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "před 2 týdny"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "Jak začít svůj první projekt výšivky Balochi"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "Tutoriály"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "před 3 týdny"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "Workshopy"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "témata"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "odpovědi"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "Témata: %1$s · Odpovědi: %2$s"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "člen"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "Mistr řemeslník"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "Návrhář vzorů"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "Expert na vyšívání"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "Textilní umělec"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "Vedoucí dílny"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "Moderátor komunity"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "Seznamte se se všemi členy →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "Přihlaste se k odběru našeho newsletteru a nezmeškáte žádnou aktualizaci. Získejte exkluzivní obsah, zprávy o projektech a statistiky doručované do vaší schránky."
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "Zadejte svůj email..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "Přihlásit se k odběru"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "Více informací"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "Zatím žádné položky. Přejděte do sekce Vzhled → Přizpůsobit → 🖼️ Sekce portfolia a přidejte své projekty (Název, Obrázek, Odkaz)."
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "Naše portfolio"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "Vybrané projekty"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "Představujeme naši nejlepší práci spojující tradici s inovacemi. Každý projekt vypráví jedinečný příběh kreativity a řemeslné zručnosti."
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "všechny"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "Projektová dokumentace"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "Komplexní dokumentace, která vám pomůže začít a co nejlépe využít naše projekty."
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "Objevte autentická baločská řemesla a moderní designové zboží."
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "Zobrazit produkt"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "Procházet celý obchod"

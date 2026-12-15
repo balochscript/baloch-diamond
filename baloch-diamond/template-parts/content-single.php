@@ -121,7 +121,7 @@ $category = bd_get_first_category();
             </h3>
             <div class="related-posts-grid">
                 <?php while ( $related_query->have_posts() ) : $related_query->the_post(); ?>
-                    <a href="<?php the_permalink(); ?>" class="related-post-card">
+                    <a href="<?php the_permalink(); ?>" class="related-post-card"<?php echo bd_card_data_attrs( 'related', get_the_ID() ); ?>>
                         <?php if ( has_post_thumbnail() ) : ?>
                             <?php the_post_thumbnail( 'bd-related' ); ?>
                         <?php else : ?>

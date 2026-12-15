@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 
-<article id="post-<?php the_ID(); ?>" <?php post_class( 'post-card' ); ?>>
+<article id="post-<?php the_ID(); ?>" <?php post_class( 'post-card' ); ?><?php echo bd_card_data_attrs( 'blog', get_the_ID() ); ?>>
 
     <!-- Image -->
     <div class="post-card-img-wrapper">

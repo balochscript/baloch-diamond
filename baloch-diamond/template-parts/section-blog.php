@@ -120,7 +120,7 @@ $has_more_posts = ( $blog_count < $total_publish );
 
         <?php while ( $blog_query->have_posts() ) : $blog_query->the_post(); ?>
 
-        <article class="post-card">
+        <article class="post-card"<?php echo bd_card_data_attrs( 'blog', get_the_ID() ); ?>>
 
             <?php if ( $show_thumbnail ) : ?>
             <div class="post-card-img-wrapper">

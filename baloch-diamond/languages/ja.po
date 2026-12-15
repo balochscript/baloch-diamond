@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Japanese (ja)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLanguage: ja\nLanguage-Team: Japanese\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Japanese\nLanguage: ja\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "砂漠で迷った"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "あなたが探しているページは、広大なバロチ砂漠に迷い込んでしまいました。家まで案内しましょう。"
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "ホームに戻る"
+
+#: archive.php:20
+msgid "Category"
+msgstr "カテゴリ"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "タグ"
+
+#: archive.php:53
+msgid "Author"
+msgstr "著者"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "年間アーカイブ"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "月別アーカイブ"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "毎日のアーカイブ"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "アーカイブ"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "コメントは閉じられています。"
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "コメントを残す"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "最初にコメントしてみませんか"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← 返信をキャンセル"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "あなたの名前 *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "あなたのメールアドレス *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "ウェブサイト (オプション)"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "コメントを書いてください..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "%s としてログインしています。"
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "ログアウト？"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "コメントを投稿する"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "Balochi の針仕事芸術の時代を超えた美しさにインスピレーションを得たプレミアム WordPress テーマ。伝統と現代の卓越した Web デザインが出会う場所。"
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {年} バロック ダイヤモンド。愛情と伝統を込めて作られています。"
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "WordPress と Baloch ダイヤモンド テーマを利用しています。"
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "クイックリンク"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "カテゴリー"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "私たちとつながりましょう"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "リソース"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "お問い合わせ"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "ホーム"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "Baloch Diamond による 💎 を使用して作成されました。無断転載を禁じます。"
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "テーマの切り替え"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "左側のサイドバーセクション"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "右側のサイドバーのセクション"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "プライマリーメニュー"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "フッターメニュー"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "ホーム"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "ブログ"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "バロックダイヤモンド:"
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "最適なエクスペリエンスを得るには、静的なフロント ページと投稿ページ (例: 「ブログ」) を設定して、[すべての投稿を表示] ボタンに宛先があるようにします。"
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "「設定」→「読書」に移動します"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "解雇する"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "コメントが短すぎます。少なくとも %d 文字を入力してください。"
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "コメントが拒否されました"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "コメントが長すぎます。 %d 文字以内にしてください。"
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "このサイトではリンクを含むコメントは禁止されています。"
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "コメントにはこのサイトでは使用できない単語が含まれています。"
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "ダイヤモンドのグラデーション"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "刺繍ボーダー"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "ダイヤモンド CTA バナー"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "Baloch Diamond スタイルの、グラデーションの見出しとボタンを備えた CTA バナー。"
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "伝統とモダンなデザインが出会う場所"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "細部にまで織り込まれた本物の職人技をご覧ください。"
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "今すぐ探索してみよう"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "投稿、プロジェクト、ドキュメントを検索..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "結果が見つかりませんでした"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "ナビゲーション"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "アーカイブ全体を表示"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "フッター列 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "フッター列 1 のウィジェット"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "フッター列 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "フッター列 2 のウィジェット"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "フッター列 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "フッター列 3 のウィジェット"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "あなたはすでに購読しています!"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "購読リストがいっぱいです。サイト所有者にお問い合わせください。"
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "ご購読いただきありがとうございます!"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "続きを読む"
+
+#: header.php:74
+msgid "Search"
+msgstr "検索"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "プライマリナビゲーション"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "アカウント"
+
+#: header.php:144
+msgid "Cart"
+msgstr "カート"
+
+#: header.php:156
+msgid "Menu"
+msgstr "メニュー"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "メニューを閉じる"
+
+#: header.php:205
+msgid "Close search"
+msgstr "検索を閉じる"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "ブログ"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "最新のアップデート"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "最新の記事、チュートリアル、業界の洞察を常に入手してください。"
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "新しい"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "古い"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "投稿が見つかりませんでした"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "あなたが探しているものは見つからないようです。おそらく検索すると役に立つかもしれません。"
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "なし"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "グローパルスボーダー"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "回転グラデーション境界線"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "シマースイープ"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "浮遊/浮遊"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "ボーダー描画（オートループ）"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "ネオンダッシュボーダー"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3Dロック/ティルト"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "パルスリング"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "コーナーアクセント"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "グラデーションボーダーフロー"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "流れ星(軌跡)"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "リップルタップ"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "プレス＆ポップ"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "フリップピーク"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "グローバースト"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "シェイク"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "回転ポップ"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "ボーダーフラッシュ"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "バウンスアップ"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "チルトプレス"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "スパークバースト"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "ポストカード (ブログ/アーカイブ)"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "関連ポストカード"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "ポートフォリオ/プロジェクトカード"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "トピック/カテゴリーカード"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "チームカード"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "ショップ/商品カード"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "フォーラム/トピックカード"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "リソース/ドキュメントカード"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "メンバーカード"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "アーカイブカード"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 カードアニメーション (バロックダイヤモンド)"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— 使用セクション/グローバル設定 —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "アニメーション"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "タッチ/クリック反応"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "アニメーション速度 (ミリ秒)"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "アニメーションの継続時間 (ミリ秒単位) (例: 1200)。 0 = セクション/グローバル アニメーション速度を使用します。"
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "反応速度 (ms)"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "タッチ/クリックの反応時間 (ミリ秒単位) (例: 800)。 0 = セクション/グローバル反応速度を使用します。"
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "カラーモード"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— グローバル設定を使用する —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "テーマパレット（プライマリ/セカンダリ）"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "カスタムカラー"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "カラースタイル"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "グラデーション（2色）"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "単色"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "カラー1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "カラー 2 (グラデーション)"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "これらの設定は、この投稿のカードが表示される場所に適用されます。"
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 バロックダイヤモンドのセッティング"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 カラーとプリセット"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "カラープリセット"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "デフォルト (空 + オレンジ)"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "オーシャン (ブルー + シアン)"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "砂漠（オレンジ+レッド）"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "森(緑)"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "ロイヤル(パープル+ピンク)"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 カスタムカラー (下記に設定)"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "原色"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "ボタン、リンク、アクセントに使用されます。"
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "二次色"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "ホバー状態とハイライトに使用されます。"
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "スライダーのテキストの影の色"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "メインヒーローのスライダータイトルのカスタムシャドウカラーを選択します。"
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "Balochi 刺繍装飾を有効にする"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "サイト全体のすべてのグラデーション ライン、バー、ボタン (ボタン、仕切り、バッジ、ダークモードの切り替え、ページネーションなど) を、伝統的な Baloch 刺繍ステッチ パターンで装飾します。"
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "刺繍糸の色1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "主要なステッチ/糸の色 (ランニングステッチの破線に使用)。"
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "刺繍糸の色2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "二次ステッチカラー (小さなダイヤモンドモチーフに使用)。"
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 タイポグラフィーとフォント"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "プライマリ フォント (本文)"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "カスタムアップロード (以下を参照)"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "カスタムプライマリフォントをアップロードする"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "本文用の .woff2 ファイルをアップロードします。上の「カスタムアップロード」を選択して使用します。"
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "見出しフォント"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "カスタム見出しフォントをアップロードする"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "見出し用の .woff2 ファイルをアップロードします。上の「カスタムアップロード」を選択して使用します。"
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "RTL フォント (ペルシア語/アラビア語/Balochi)"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "ペルシア語、Balochi、アラビア語、およびその他の右から左へ書く (RTL) スクリプトのフォント ファミリを選択します。"
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "カスタム RTL フォントをアップロードする"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "カスタム フォント ファイル (推奨: .woff2) をアップロードします。上で「カスタムアップロード」が選択されている場合にのみ機能します。"
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 高度なコア機能"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "アニメーション刺繍パターンを有効にする"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "チェックを入れると、ゆっくりとしたエレガントなステッチの背景スクロール アニメーションが有効になります。"
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "背景パターンのスタイル"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "セクションの背景 (ポートフォリオ/チームなどの .balochi-pattern 領域、およびオプションですべてのセクション/ページ) で使用される幾何学的なモチーフ パターンを選択します。"
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "パターンカラーモード"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "テーマ パレットでは、テーマの 1 次/2 次色が使用されます。カスタムに切り替えて、パターンの色を手動で選択します。"
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "パターンカラー1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "パターンカラーモードがカスタムの場合に使用されます。"
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "パターンカラー2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "パターンの不透明度 (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = 非表示、100 = 完全に表示。デフォルトは 15% (微妙、オリジナルと同じ)。"
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "パターンサイズ (px)"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "パターンのスケール/間隔 (10 ～ 300px) を制御します。"
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "パターンアニメーション速度(秒)"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "低い = 速い。アニメーション刺繍パターンが有効な場合に使用されます。"
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "パターンの適用先"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "選択したパターンが表示される場所。"
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "パターンセクションのみ (ポートフォリオ/チーム/デフォルト)"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "ホームページのすべてのセクション"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "ページ全体の背景"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "スケルトン シマーの読み込みを有効にする"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "低速ネットワーク上で高度に最適化されたコンテンツ ブロックの遷移をシミュレートします。"
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 ヘッダー設定"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "ヘッダー中央表示"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "サイトアイコンのみ"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "アイコン + サイトのタイトル"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "アイコン + タイトル + 説明"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "タイトルのみ (アイコンなし)"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "タイトル + 説明 (アイコンなし)"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "ヘッダーの背景の種類"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "デフォルト (テーマの背景)"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "ソリッドカラー"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "勾配"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "カスタムイメージ"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "ヘッダーの背景画像"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "上記で「カスタムイメージ」を選択した場合に使用します。"
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "ヘッダー画像のオーバーレイの色"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "ロゴ/メニューを読みやすくするために、ヘッダー画像の上に半透明の色合いを配置します。"
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "ヘッダーの背景色"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "「単色」を選択した場合に使用します。"
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "グラデーションカラー1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "「グラデーション」を選択した場合に使用します。"
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "グラデーションカラー2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "グラデーションの方向"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "上から下へ"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "左から右へ"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "斜め（↘）"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "下から上へ"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "右から左へ"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "斜め（↗）"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ ヒーロースライダー"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "スライダーの高さ"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "ヒーロー スライダーのプリセットの高さを選択します (応答性が高く使いやすい)。"
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "極小 — 120ピクセル"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "非常に小さい — 180 ピクセル"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "小型固定 — 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "コンパクト — 300ピクセル"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "狭い — 360ピクセル"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "スリム — 画面の 20%"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "短い — 画面の 25%"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "ミニ — 画面の 30%"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "小 - 画面の 35%"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "中～小 — 画面の 40%"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "中 — 画面の 50%"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "デフォルト — 画面の 55%"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "大 — 画面の 65%"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "特大 — 画面の 75%"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "全画面 — 画面の 100%"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "固定 — 400 ピクセル"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "固定 — 500 ピクセル"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "固定 — 600 ピクセル"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "固定 — 700 ピクセル"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 スライドトランジションエフェクト"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "スライドの変化方法を選択します。カスタマイザーで選択したエフェクトをプレビューできます。"
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "フェード（クラシック）"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "水平にスライド"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "垂直にスライド"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "ズーム"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "本 / ページめくり"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "キューブ3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "カード"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "カバーフロー"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "視差"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "ケン・バーンズ + フェード"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ 遷移速度 (ミリ秒)"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "スライド遷移アニメーションの実行速度。低い = 速い。"
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ スライドの自動再生"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ 自動再生遅延 (ミリ秒)"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "切り替わるまでの各スライドの滞在時間 (自動再生がオンの場合)。"
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 テキストオーバーレイの色"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "スライドのタイトル/抜粋の後ろのグラデーションカラー。デフォルトは黒です。あなたのブランドカラーを試して、色合いを変えてみましょう。"
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ テキストオーバーレイ強度 (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = 完全に透明 (バンドがまったくない)、100 = 単色。デフォルトは 80。自由に微調整できます。タイトル テキストの影により、低い値でもテキストが読みやすくなります。"
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "スライダーソース"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "最近の投稿 (注目の画像付き)"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "カスタム選択された投稿/ページ"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "スライド数 (最近)"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "最大 7 つのスライド。"
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— 投稿またはページを選択 —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "(ページ)"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "スライド %d — 投稿/ページを選択"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "公開された投稿またはページを選択します。画像付きの投稿が優先されます。 ★は画像ありです。"
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ ショップショーケース (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "プレミアムマーケットプレイス"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "職人のコレクション"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "手刺繍のアパレル、本物のバロック工芸品、細部にまでこだわって作られたモダンなデザイナー製品をご覧ください。"
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "製品の表示スタイル"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "グリッドレイアウト (カード)"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "水平スクロール可能なスライダー (RTL / LTR フレンドリー)"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "1 つの大きなカード + ナビゲーション ボタン"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "メインディスプレイを選択します。すべてのレイアウトは実際の商品データ (画像、価格、割引、評価) を取得します。"
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "製品ショーケースフィルター"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "新着商品・最近の商品"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "セール中（割引商品）"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "注目の製品（おすすめ）"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "ベストセラー/人気商品"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "表示する製品の数"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— なし / 空 —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "カスタム製品 %d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "このカードの位置に対応する製品を選択してください。"
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "割引バッジのスタイル"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "セール商品に表示されている割引バッジの形状/スタイルを選択してください。"
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "ブックマーク(現在)"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "斜めコーナーリボン"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "丸シール"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "ハングタグ"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "スターバーストステッカー"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "ピルバッジ"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "折り畳まれたコーナー"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "チケット・クーポン"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "シールドバッジ"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "懸垂旗"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "ロゼット・メダル"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "割引バッジの位置"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "右上"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "左上"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "割引バッジのサイズ (px)"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "バッジのサイズを制御します。推奨: 40 ～ 80。"
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "割引バッジの色"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "割引バッジの文字色"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "割引バッジのアクセントカラー"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "製品カード"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 ブログセクション"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "最新の洞察"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "スタジオから"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "Balochi アートとモダン デザインの世界からのストーリー、チュートリアル、インスピレーション。"
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "セクションバッジを表示"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "セクションのタイトルを表示"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "「続きを読む」ボタンのテキスト"
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "注目の画像を表示"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "画像に日付バッジを表示"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "著者名を表示"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "コメント数を表示"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "カテゴリバッジを表示"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "投稿の抜粋を表示"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "「続きを読む」ボタンを表示する"
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "ポストカード"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "関連記事"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 ブログのページネーションモード"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "訪問者がブログ セクションでさらに投稿を閲覧する方法を選択します。 「番号付き」は WordPress の標準的な方法であり、追加のページは必要ありません。古い投稿には /page/2/、/page/3/ などからアクセスできます。"
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 番号付き — フロントページに標準の WordPress ページネーション (追加のページは必要ありません)"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 アーカイブ リンク — ブログ アーカイブ ページへのボタン リンク ([設定] → [閲覧] の [投稿] ページが必要です)"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ さらに読み込む — AJAX ボタンにより、さらに多くの投稿がインラインで読み込まれます (ページの更新はありません)。"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "「すべての投稿を表示」リンクを表示"
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "ブログアーカイブページへのリンクです。 「設定」→「閲覧」に進み、「投稿ページ」を設定してブログのURLを設定します。テーマをアクティブ化すると、「ブログ」ページが自動的に作成されます。"
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "すべての投稿を表示"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "「すべての投稿を表示」リンクテキスト"
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "さらに投稿を読み込む"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "「さらに読み込む」ボタンのテキスト"
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "読み込み中..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "「読み込み中」テキスト"
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "これ以上表示する投稿はありません"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "「これ以上投稿はありません」というメッセージ"
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "すべての投稿が読み込まれたときに表示されます。アーカイブのリンクが下に表示されます。"
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ ポートフォリオセクション"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "私たちの仕事"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "傑作とプロジェクト"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "厳選された最高級の手作り作品とクリエイティブなコラボレーション。"
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "レイアウトスタイル"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "グリッド (カード)"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "石積み (Pinterest スタイル)"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "水平スライダー"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "グリッド列"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2列"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 列 (デフォルト)"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4列"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "表示するプロジェクトの数"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "カテゴリフィルタータブを表示"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "フィルター タブを表示して、訪問者がカテゴリ別にプロジェクトをフィルターできるようにします。"
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "カード上にホバーオーバーレイを表示"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "カードのホバーにタイトル/カテゴリのオーバーレイを表示します。"
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "「すべて表示」ボタンを表示"
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "すべてのプロジェクトを表示"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "「すべて表示」ボタンのテキスト"
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "「すべて表示」ボタンURL"
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "「すべて表示」ボタンへのリンク。ポートフォリオ ページの URL を使用するには、空のままにしておきます。"
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "セクションの背景色"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "ポートフォリオセクションのカスタム背景色。テーマのデフォルトを使用するには、空のままにします。"
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "カードスタイル"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "シャドウカード（昇格）"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "ボーダーカード"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "フラット（枠なし・影なし）"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "ガラス効果"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "画像のアスペクト比"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "正方形 (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "風景 (4:3) — デフォルト"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "ワイドスクリーン (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "ポートレート (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "カードにプロジェクトのタイトルを表示"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "カードにプロジェクト カテゴリ/タグを表示"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "プロジェクトの抜粋/説明を表示"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "ポートフォリオのコンテンツソース"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "「カスタム項目 (スタンドアロン)」を選択して、WordPress の投稿から完全に独立して、以下の独自のプロジェクトを定義します。公開された投稿を自動的に取得する場合にのみ、「WordPress 投稿」を選択してください。"
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ カスタム項目 — 以下で定義 (スタンドアロン、推奨)"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "WordPress 投稿 (注目の画像を含む公開済み投稿を自動取得)"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "アイテム %d — タイトル"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "アイテム %d — カテゴリ/タグ"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "項目 %d — 簡単な説明"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "アイテム %d — 画像"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "アイテム %d — リンク URL"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "アイテム %d — リンクを新しいタブで開く"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "プロジェクトカード"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥チームセクション"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "職人たち"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "私たちのマスターたちをご紹介します"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "才能ある職人とデザイナーがすべてのステッチと作品を支えています。"
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "グリッドカード"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "リスト（写真＋情報）"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "フラット（最小）"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "写真の形"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "サークル"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "正方形"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "角丸長方形"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "役割/役職を表示"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "短い略歴を表示"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "カードにソーシャル リンクを表示する"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "チームセクションのカスタム背景色。テーマのデフォルトの場合は空のままにします。"
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "メンバー %d — 名前"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "メンバー %d — 役割/役職"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "メンバー %d — 簡単なプロフィール"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "メンバー %d — 写真"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "メンバー %d — Twitter URL"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "メンバー %d — LinkedIn URL"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "メンバー %d — Instagram URL"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "メンバー %d — プロフィール/ポートフォリオ URL"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "カードをクリックできないようにするには、空のままにします。"
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 リソースセクション"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "学び、成長する"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "無料のガイドとダウンロード"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "伝統的および最新のテクニックを習得するのに役立つ無料のチュートリアル、テンプレート、ダウンロード可能なリソース。"
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "リスト (アイコン + テキスト)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "テーマのデフォルトの場合は空のままにします。"
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "カードにダウンロード/リンク ボタンを表示する"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "ドキュメントを読む"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "デフォルトのボタンテキスト"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "項目ごとにオーバーライドされない限り、ボタンのラベルとして使用されます。"
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "リソース %d — タイトル"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "リソース %d — 説明"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "リソース %d — アイコン"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 本"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 コード"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️ レイアウト"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️シールド"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ ザップ"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 地球儀"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️CPU"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ハート"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐スター"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 ファイル"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬 ビデオ"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 音楽"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "リソース %d — リンク URL"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "リソース %d — ボタンのテキスト (オプションのオーバーライド)"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "上記のデフォルトのボタンテキストを使用するには、空のままにしておきます。"
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "リソース %d — 新しいタブで開く"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "リソースカード"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 コミュニティセクション"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "サークルに参加しましょう"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "コミュニティハブ"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "仲間の職人とつながり、質問したり、作品を共有したりできます。"
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "表示モード"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "最新トピックス（一覧）"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "フォーラムカテゴリグリッド"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "注目のディスカッション + トピック"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "ライブ統計 + クイックアクション"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "行動喚起 + 統計"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "トピック数/項目数"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "コミュニティ統計を表示する"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "ボタン1を表示"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "質問する"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "ボタン 1 — テキスト"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "ボタン 1 — リンク URL"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "このボタンが指す URL を設定します。フォーラムのアーカイブ リンクを使用するには、# をそのままにしておきます。"
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "ボタン 1 — 新しいタブで開く"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "ボタン 2 を表示"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "パターンを共有する"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "ボタン 2 — テキスト"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "ボタン 2 — リンク URL"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "ボタン 2 — 新しいタブで開く"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "ボタン 3 を表示"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "ワークショップに参加する"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "ボタン 3 — テキスト"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "ボタン 3 — リンク URL"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "ボタン 3 — 新しいタブで開く"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "完全なコミュニティ フォーラムにアクセス →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "フォーラム全文にアクセス — リンクテキスト"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "完全なフォーラムにリンクするテキストは、ほとんどのモードの下部に表示されます。"
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "フォーラム全体にアクセス — リンク URL"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "bbPress フォーラム アーカイブに自動リンクするには # を残します。"
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "フォーラムカード"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 コミュニティメンバー"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "私たちのコミュニティ"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "成長を続けるコミュニティの情熱的な職人やクリエイターを紹介します。"
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "表示するメンバーの数"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️ ニュースレターセクション"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "つながりを保つ"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "私たちのサークルに参加してください"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "毎月のインスピレーション、新しいパターン、限定割引、新しいコレクションへの早期アクセスを入手してください。"
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "あなたのメールアドレス"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "電子メールフィールドのプレースホルダー"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 フッター設定"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "フッターのロゴ"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "フッターのカスタム ロゴをアップロードします。サイト名を使用する場合は空のままにしてください。"
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "フッターのテキストについて"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "著作権テキスト"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "現在の年を自動挿入するには、{year} を使用します。"
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "フッターの背景色"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "テーマのデフォルトの暗いフッター背景の場合は、空のままにします。以下にフッター背景画像が設定されている場合は無視されます。"
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "フッターの背景画像"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "オプション。上記のフッターの背景色をオーバーライドします。"
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "フッター画像のオーバーレイの色"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "テキストを読みやすくするためにフッター画像の上に半透明の色合いを配置します。"
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "フッターのテキストの色"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "テーマのデフォルトの場合は空のままにします。"
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "フッターリンクの色"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "フッター内のハイパーリンクの色。"
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "フッター列のレイアウト"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 列 (中央揃え)"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3列"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 列 (デフォルト)"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "幅約 + 狭い列 3 つ"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "列 2 タイトル (クイック リンク)"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "列 3 タイトル (カテゴリ)"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "列 4 タイトル (ソーシャル/コネクト)"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "ツイッター / X URL"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "GitHub URL"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "LinkedIn の URL"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "インスタグラムのURL"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "フェイスブックのURL"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "YouTubeのURL"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "電報URL"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "WhatsApp URL"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "このアイコンを非表示にするには、空のままにします。"
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "クイック リンク (ページ) 列を表示"
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "カテゴリ列を表示"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "ソーシャルリンク列を表示"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "フッターナビゲーションメニューを表示"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "これを表示するには、[外観] > [メニュー] で「フッター」メニューを割り当てます。"
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "「Powered by WordPress」テキストを表示"
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "「Powered by」/下部バーのテキスト"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "著作権行の下にカスタム テキストが表示されます。"
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "下部バーの上に区切り線を表示"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ 詳細オプション"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "ダーク/ライトモード切り替えを表示"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 デフォルトのテーマモード"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "初めて訪問した人が見るモード。訪問者がトグルを使用すると、訪問者自身の選択がブラウザに記憶されます。"
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ 光"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 ダーク"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ 自動 — 訪問者のシステム設定に従います"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 ライトモード — カスタム背景"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "白い背景を任意の色（クリーム、ライトブルーなど）に置き換えます。カード、枠線、テキストの色合いが自動的に生成されるため、テキストは常に読みやすくなります。デフォルトの白の場合は空のままにします。"
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 ダークモード — カスタム背景"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "ネイビーの背景を暗い色（深緑、温かみのある木炭など）に置き換えます。派生シェードによりコントラストが安全に保たれます。デフォルトでは空のままにしておきます。"
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️トピックセクション"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "探検する"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "トピック別に参照"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "テーマごとに整理された興味のあるコンテンツを見つけてください。"
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "トピック数"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "最新の投稿画像 (アイコン代替)"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "アイコンタイル"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "投稿数を表示"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "トピックの順序付け"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "最も多い投稿が最初"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "アルファベット順"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "トピックカード"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 タグセクション"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "キーワード"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "人気のタグ"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "誰もが読んでいる主題に直接ジャンプします。"
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "タグの数"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️ アーカイブセクション"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "タイムマシン"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "サイトアーカイブ"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "私たちが発行したすべてのものを月ごとに閲覧してください。"
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "月数"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "サイト統計を表示 (投稿、カテゴリー、タグ、コメント)"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️ コメント保護"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "WordPress のコアコメント設定に加えて追加のフィルターが適用されます ([設定] → [ディスカッション])。"
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "コメントからすべての HTML タグを削除"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress はすでに危険なタグを削除しています。これにより、すべてのタグ (リンク、太字、画像など) が削除されるため、コメントは常にプレーンテキストになります。"
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "リンク（URL）を含むコメントを拒否する"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "http(s) URL または www を含むコメント。アドレスはフレンドリ エラーで拒否されます。これは非常に効果的なスパム対策です。"
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "ブロックされた単語/文字"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "1 行に 1 つのエントリ。これらの単語または文字シーケンスのいずれかを含むコメントは、保存される前に拒否されます。"
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "コメントの最小長 (文字数)"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = 無効。 「いいね」などの超短いスパムを拒否します。"
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "コメントの最大長(文字数)"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = 無効。ウォールオブテキストスパムの洪水をブロックします。"
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "ログインしているユーザーにもフィルターを適用する"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "デフォルトでは、管理者/編集者は除外されます。コメントを管理できるユーザーは常に免除されます。"
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 ページ設定"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "ページにヒーロー スライダーを表示"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "静的ページにはヒーロー スライダーとニュースレターのみが表示され、他のフロントページ セクションは表示されません。スライダーは、独自のグローバル可視性設定も尊重します。"
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "ニュースレターをページに表示する"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "フッターの上に全幅でレンダリングします。グローバルなニュースレターの公開設定も尊重されます。"
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 セクションの順序と可視性"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "フロントページのセクションを表示/非表示にする唯一の場所: 目のアイコンを使用します。行をドラッグして順序を変更するか、サイドバーの列に移動します。"
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 ページビュー: フィルターセクション"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "訪問者が古い投稿 (/page/2/ 以降の番号付きページネーション経由) を参照する場合は、ブログ グリッドと以下のチェックマークが付いているセクションのみを表示します。ページ 1 には常に完全なレイアウトが表示されます。すべてのページのすべてを表示するには、チェックを外します。"
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "ヒーロースライダー"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "ショップ"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "コミュニティ/フォーラム"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "ポートフォリオ"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "チーム"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "ニュースレター"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "コミュニティメンバー"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "トピックス"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "ページング: %s を表示"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "列間をドラッグ — 目の表示/非表示を切り替えます"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 カードアニメーション"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "カードアニメーションとタッチ反応のグローバルデフォルト。これらはセクションごと (ブログ、ポートフォリオ、トピックなど) および投稿ごとに上書きできます。"
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "アニメーション (グローバルデフォルト)"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "タッチ/クリック反応 (グローバルデフォルト)"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "アニメーション速度 (ミリ秒) — グローバル"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "アニメーションの継続時間 (ミリ秒単位) (例: 1200)。低い = 速く、高い = 遅くなります。"
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "反応速度 (ミリ秒) — グローバル"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "タッチ/クリックの反応時間 (ミリ秒単位) (例: 800)。低い = 速く、高い = 遅くなります。"
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "カラーモード (グローバル)"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "テーマ パレット (テーマのプライマリ/セカンダリを使用)"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "カスタム カラー スタイル (グローバル)"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "カラー 1 (グローバル)"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "カラー 2 / グラデーションエンド (グローバル)"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "ショップ (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "トピックス（カテゴリー）"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "このサイドバーをアクティブにするには、ここにセクションをドロップします"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "ドラッグして列を並べ替えたり列間を移動したりできます"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "このセクションは常にメイン列に残ります"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "クリックして非表示にします"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "クリックして表示"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "左側のサイドバー"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "メインコラム"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "右サイドバー"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ 行をドラッグして順序を変更するか、行を左/右のサイドバー ボックスにドラッグして 2 列または 3 列のレイアウトを作成します。"
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 目のアイコンをクリックしてセクションを表示または非表示にします。"
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 ロックされたセクション (ヒーロー スライダー、ニュースレター、ブログ) は常にメイン列に残ります。"
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— グローバルデフォルト —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "カードアニメーション"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "カードのタッチ/クリック反応"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "カードアニメーション速度 (ミリ秒)"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "アニメーションの継続時間 (ミリ秒単位) (例: 1200)。 0 = グローバル アニメーション速度を使用します。"
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "カード反応速度 (ms)"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "タッチ/クリックの反応時間 (ミリ秒単位) (例: 800)。 0 = グローバルな反応速度を使用します。"
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "カードカラーモード"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "カスタムカラースタイル"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "カードの色 1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "カードカラー2 / グラデーションエンド"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "なし (無効)"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "スタイル"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "アニメーション化された区切り線のスタイルを選択します。無効にするには、[なし] に設定します。"
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "カラー2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "高さ (ピクセル)"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "速度 (秒、小さい = 速い)"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "不透明度 (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ ディバイダー/アニメーションセパレーター"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "グローバルポジションのアニメーションディバイダー。セクションごとの区切り線は、各セクションの独自の設定 (上部/下部区切り線) 内にあります。"
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "ヘッダー下 (グローバル)"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "フッターの上 (グローバル)"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "フォーラム"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "メンバー"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "タグ"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "上部の区切り線 (%s の前)"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "下部ディバイダー (%s 後)"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "バッジのテキスト"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "セクションのタイトル"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "説明を表示"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "セクションの説明"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "グラデーションシマーライン"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "ネオンパルスグロー"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "ソフトウェーブ(SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "二重波視差"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "マーチングドット"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "マーチングダッシュ"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "バローチ ダイヤモンド ストリップ"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "スイープ光線"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "イコライザーバー"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "トゥインクルスターフィールド"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "斜めのストライプを移動する"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "アニメーションのジグザグ"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "浮かぶボケ味の泡"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "オーロラグロー"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "刺繍ステッチ（点線）"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "スキャナライン"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "脈拍・心拍ライン"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "彗星の軌跡"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "スパークルドリフト"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "ピクセルブロックの実行"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "リボン折り"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "モーフィングブロブエッジ"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "電気アーク"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "流れる矢"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "等高線のドリフト"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "幾何学的形状の回転"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "オービタル ドット (ピンポン)"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "最小限のグラデーションフェード"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "層状の丘 (視差)"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "ライジングスパークス"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "ショップセクション"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "フォーラムセクション"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "ポートフォリオセクション"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "ブログセクション"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "トピックスセクション"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "タグセクション"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "アーカイブセクション"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "リソースセクション"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "チームセクション"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "ニュースレターセクション"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "会員セクション"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "%s より前"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "%s以降"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "バローチ ダイヤモンド (デフォルト)"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "ダイヤモンドグリッド"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "ドット"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "水玉（大）"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "グリッド線"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "クロスハッチ"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "斜線"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "シェブロン / ジグザグ"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "六角形"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "三角形"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "プラス記号"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "正方形"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "リング/サークル"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "星"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "波"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "天秤"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "クロスステッチ"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "紙吹雪の形"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "アイソメトリックキューブ"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "千鳥格子"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "ヘリンボーン"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "チェッカーボード"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "トレリス / モロッコ料理"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "四つ葉"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "格子"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "レンガ"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "編み物・バスケット"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "重なり合う円"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "四芒星"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "アーガイル"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "日本の青海波"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "葉"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "ロゼット・花"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "ジグザグ（縦）"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "未分類"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%%オフ"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "オフ"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "詳細を見る"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "管理者"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%2$s の %1$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "あなたのコメントは管理者の承認待ちです。"
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "返信"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "最新の投稿"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "検索結果"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "結果: %s"
+
+#: search.php:122
+msgid "View"
+msgstr "見る"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "検索:"
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "投稿やページを検索..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "検索..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "前へ"
+
+#: single.php:49
+msgid "Next"
+msgstr "次へ"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "結果が見つかりませんでした"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "申し訳ありませんが、「%s」に関する結果は見つかりませんでした。別のキーワードを試してください。"
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "何も見つかりませんでした"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "%s によって"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "前のスライド"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "次のスライド"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "投稿"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "コメント"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "最新の記事、チュートリアル、業界の洞察を常に入手してください。新鮮なコンテンツを定期的に配信。"
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "ブログ投稿"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "注目のディスカッション"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "ディスカッション"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "返信"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "フォーラム"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "職人"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "パターンの共有"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "ヘルプレート"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "さまざまな縫い目の秘密の意味"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "芸術と歴史"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2時間前"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "ヴィンテージ手織り生地を安全に掃除する方法"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "ファブリックケア"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1日前"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "2026 年クエッタで開催される地元の職人の展示会"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "展示会"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3日前"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "ネイビーの生地にはどの色の糸がよく合いますか?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "デザインヘルプ"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1週間前"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "夏服に最適な Balochi パターン"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2週間前"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "初めての Balochi 刺繍プロジェクトを始める方法"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "チュートリアル"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3週間前"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "ワークショップ"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "トピックス"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "返信する"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s 件のトピック · %2$s 件の返信"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "メンバー"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "名工"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "パターンデザイナー"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "刺繍の専門家"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "テキスタイルアーティスト"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "ワークショップリーダー"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "コミュニティモデレーター"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "メンバー全員を紹介 →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "ニュースレターを購読して最新情報を見逃すことはありません。独占的なコンテンツ、プロジェクトのニュース、洞察を受信箱に届けます。"
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "メールアドレスを入力してください..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "購読する"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "詳細情報"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "まだアイテムはありません。外観 → カスタマイズ → 🖼️ ポートフォリオ セクションに移動し、プロジェクト (タイトル、画像、リンク) を追加します。"
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "私たちのポートフォリオ"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "注目のプロジェクト"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "伝統と革新を融合させた最高の作品を展示します。それぞれのプロジェクトは、創造性と職人技のユニークなストーリーを語ります。"
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "すべて"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "プロジェクトのドキュメント"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "プロジェクトを開始し、最大限に活用するために役立つ包括的なドキュメント。"
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "本物の Balochi 工芸品やモダンなデザイナー製品を発見してください。"
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "製品を見る"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "ストア全体を閲覧する"

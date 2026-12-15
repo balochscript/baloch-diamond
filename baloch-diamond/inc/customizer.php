@@ -283,6 +283,359 @@ function bd_customize_register( $wp_customize ) {
 		'type'        => 'checkbox',
 	) );
 
+	// Background pattern style
+	$wp_customize->add_setting( 'bd_bg_pattern_style', array(
+		'default'           => 'balochi',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$bd_pattern_choices = function_exists( 'bd_get_bg_pattern_choices' ) ? bd_get_bg_pattern_choices() : array( 'balochi' => 'Balochi Diamonds (Default)' );
+	$wp_customize->add_control( 'bd_bg_pattern_style', array(
+		'label'       => esc_html__( 'Background Pattern Style', 'baloch-diamond' ),
+		'description' => esc_html__( 'Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page).', 'baloch-diamond' ),
+		'section'     => 'bd_advanced_section',
+		'type'        => 'select',
+		'choices'     => $bd_pattern_choices,
+		'priority'    => 12,
+	) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_color_mode', array(
+		'default'           => 'theme',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_bg_pattern_color_mode', array(
+		'label'       => esc_html__( 'Pattern Color Mode', 'baloch-diamond' ),
+		'description' => esc_html__( 'Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually.', 'baloch-diamond' ),
+		'section'     => 'bd_advanced_section',
+		'type'        => 'select',
+		'choices'     => array(
+			'theme'  => esc_html__( 'Theme Palette (Primary/Secondary)', 'baloch-diamond' ),
+			'custom' => esc_html__( 'Custom Colors', 'baloch-diamond' ),
+		),
+		'priority'        => 13,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_style', 'balochi' ) !== 'none';
+		},
+	) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_color1', array(
+		'default'           => '',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_bg_pattern_color1', array(
+		'label'           => esc_html__( 'Pattern Color 1', 'baloch-diamond' ),
+		'description'     => esc_html__( 'Used when Pattern Color Mode is Custom.', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'priority'        => 14,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_color_mode', 'theme' ) === 'custom';
+		},
+	) ) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_color2', array(
+		'default'           => '',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_bg_pattern_color2', array(
+		'label'           => esc_html__( 'Pattern Color 2', 'baloch-diamond' ),
+		'description'     => esc_html__( 'Used when Pattern Color Mode is Custom.', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'priority'        => 15,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_color_mode', 'theme' ) === 'custom';
+		},
+	) ) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_opacity', array(
+		'default'           => 15,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_bg_pattern_opacity', array(
+		'label'           => esc_html__( 'Pattern Opacity (%)', 'baloch-diamond' ),
+		'description'     => esc_html__( '0 = invisible, 100 = fully visible. Default 15% (subtle, same as original).', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'type'            => 'range',
+		'input_attrs'     => array( 'min' => 0, 'max' => 100, 'step' => 1 ),
+		'priority'        => 16,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_style', 'balochi' ) !== 'none';
+		},
+	) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_size', array(
+		'default'           => 60,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_bg_pattern_size', array(
+		'label'           => esc_html__( 'Pattern Size (px)', 'baloch-diamond' ),
+		'description'     => esc_html__( 'Controls pattern scale/spacing (10–300px).', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'type'            => 'range',
+		'input_attrs'     => array( 'min' => 10, 'max' => 300, 'step' => 2 ),
+		'priority'        => 17,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_style', 'balochi' ) !== 'none';
+		},
+	) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_animation_speed', array(
+		'default'           => 12,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_bg_pattern_animation_speed', array(
+		'label'           => esc_html__( 'Pattern Animation Speed (seconds)', 'baloch-diamond' ),
+		'description'     => esc_html__( 'Lower = faster. Used when Animated Needlework Patterns is enabled.', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'type'            => 'range',
+		'input_attrs'     => array( 'min' => 1, 'max' => 60, 'step' => 1 ),
+		'priority'        => 18,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_style', 'balochi' ) !== 'none' && get_theme_mod( 'bd_animated_patterns', true );
+		},
+	) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_animation_type', array(
+		'default'           => 'stitchPulse',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_bg_pattern_animation_type', array(
+		'label'           => esc_html__( 'Pattern Animation Type', 'baloch-diamond' ),
+		'description'     => esc_html__( 'Choose how the pattern moves when animation is enabled.', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'type'            => 'select',
+		'choices'         => array(
+			'stitchPulse'  => esc_html__( 'Stitch Pulse (Diagonal Scroll)', 'baloch-diamond' ),
+			'stitchPan'    => esc_html__( 'Pan (Horizontal)', 'baloch-diamond' ),
+			'stitchDrift'  => esc_html__( 'Drift (Diagonal Slow)', 'baloch-diamond' ),
+			'stitchBreathe'=> esc_html__( 'Breathe (Fade In/Out)', 'baloch-diamond' ),
+			'stitchFloat'  => esc_html__( 'Float (Gentle Up/Down)', 'baloch-diamond' ),
+		),
+		'priority'        => 18,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_style', 'balochi' ) !== 'none' && get_theme_mod( 'bd_animated_patterns', true );
+		},
+	) );
+
+	$wp_customize->add_setting( 'bd_bg_pattern_apply', array(
+		'default'           => 'sections',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_bg_pattern_apply', array(
+		'label'           => esc_html__( 'Apply Pattern To', 'baloch-diamond' ),
+		'description'     => esc_html__( 'Where the selected pattern appears.', 'baloch-diamond' ),
+		'section'         => 'bd_advanced_section',
+		'type'            => 'select',
+		'choices'         => array(
+			'sections'     => esc_html__( 'Pattern Sections Only (Portfolio/Team/default)', 'baloch-diamond' ),
+			'all_sections' => esc_html__( 'All Homepage Sections', 'baloch-diamond' ),
+			'page'         => esc_html__( 'Whole Page Background', 'baloch-diamond' ),
+		),
+		'priority'        => 19,
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_bg_pattern_style', 'balochi' ) !== 'none';
+		},
+	) );
+
+	// -----------------------------------------------------------------
+	// Per-section background pattern overrides (front page sections)
+	// -----------------------------------------------------------------
+	$bd_pattern_section_panels = array(
+		'slider'     => 'bd_slider_section',
+		'shop'       => 'bd_shop_section',
+		'portfolio'  => 'bd_portfolio_section',
+		'forum'      => 'bd_forum_section',
+		'blog'       => 'bd_blog_section',
+		'resources'  => 'bd_resources_section',
+		'team'       => 'bd_team_section',
+		'newsletter' => 'bd_newsletter_section',
+		'members'    => 'bd_members_section',
+		'topics'     => 'bd_topics_section',
+		'tags'       => 'bd_tags_section',
+		'archive'    => 'bd_archive_section',
+	);
+	$bd_pattern_section_labels = function_exists( 'bd_get_bg_pattern_section_keys' ) ? bd_get_bg_pattern_section_keys() : array();
+	$bd_pattern_style_choices = array( 'global' => esc_html__( '— Use Global Pattern Setting —', 'baloch-diamond' ) );
+	foreach ( $bd_pattern_choices as $k => $v ) {
+		$bd_pattern_style_choices[ $k ] = $v;
+	}
+	foreach ( $bd_pattern_section_panels as $bd_psec_key => $bd_psec_section ) {
+		$bd_psec_label = isset( $bd_pattern_section_labels[ $bd_psec_key ] ) ? $bd_pattern_section_labels[ $bd_psec_key ] : ucfirst( $bd_psec_key );
+		$bd_pprio = 260;
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_style", array(
+			'default'           => 'global',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_style", array(
+			'label'       => esc_html__( 'Background Pattern (This Section)', 'baloch-diamond' ),
+			'description' => esc_html__( 'Override the global background pattern for this section. "Global" keeps the Advanced setting.', 'baloch-diamond' ),
+			'section'     => $bd_psec_section,
+			'type'        => 'select',
+			'choices'     => $bd_pattern_style_choices,
+			'priority'    => $bd_pprio,
+		) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_color_mode", array(
+			'default'           => 'global',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_color_mode", array(
+			'label'           => esc_html__( 'Pattern Color Mode (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'type'            => 'select',
+			'choices'         => array(
+				'global' => esc_html__( 'Use Global Color Mode', 'baloch-diamond' ),
+				'theme'  => esc_html__( 'Theme Palette (Primary/Secondary)', 'baloch-diamond' ),
+				'custom' => esc_html__( 'Custom Colors', 'baloch-diamond' ),
+			),
+			'priority'        => $bd_pprio + 1,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$v = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				return $v !== 'global' && $v !== 'none';
+			},
+		) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_color1", array(
+			'default'           => '',
+			'sanitize_callback' => 'sanitize_hex_color',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, "bd_bg_pattern_{$bd_psec_key}_color1", array(
+			'label'           => esc_html__( 'Pattern Color 1 (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'priority'        => $bd_pprio + 2,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$style = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				return $style !== 'global' && $style !== 'none' && get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_color_mode", 'global' ) === 'custom';
+			},
+		) ) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_color2", array(
+			'default'           => '',
+			'sanitize_callback' => 'sanitize_hex_color',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, "bd_bg_pattern_{$bd_psec_key}_color2", array(
+			'label'           => esc_html__( 'Pattern Color 2 (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'priority'        => $bd_pprio + 3,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$style = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				return $style !== 'global' && $style !== 'none' && get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_color_mode", 'global' ) === 'custom';
+			},
+		) ) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_opacity", array(
+			'default'           => 15,
+			'sanitize_callback' => 'absint',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_opacity", array(
+			'label'           => esc_html__( 'Pattern Opacity % (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'type'            => 'range',
+			'input_attrs'     => array( 'min' => 0, 'max' => 100, 'step' => 1 ),
+			'priority'        => $bd_pprio + 4,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$v = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				return $v !== 'global' && $v !== 'none';
+			},
+		) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_size", array(
+			'default'           => 60,
+			'sanitize_callback' => 'absint',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_size", array(
+			'label'           => esc_html__( 'Pattern Size px (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'type'            => 'range',
+			'input_attrs'     => array( 'min' => 10, 'max' => 300, 'step' => 2 ),
+			'priority'        => $bd_pprio + 5,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$v = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				return $v !== 'global' && $v !== 'none';
+			},
+		) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_animation", array(
+			'default'           => 'global',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_animation", array(
+			'label'           => esc_html__( 'Pattern Animation (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'type'            => 'select',
+			'choices'         => array(
+				'global' => esc_html__( 'Use Global Animation Setting', 'baloch-diamond' ),
+				'on'     => esc_html__( 'On (Animate)', 'baloch-diamond' ),
+				'off'    => esc_html__( 'Off (Static)', 'baloch-diamond' ),
+			),
+			'priority'        => $bd_pprio + 6,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$v = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				return $v !== 'global' && $v !== 'none';
+			},
+		) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_animation_type", array(
+			'default'           => 'global',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_animation_type", array(
+			'label'           => esc_html__( 'Pattern Animation Type (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'type'            => 'select',
+			'choices'         => array(
+				'global'       => esc_html__( 'Use Global Animation Type', 'baloch-diamond' ),
+				'stitchPulse'  => esc_html__( 'Stitch Pulse (Diagonal Scroll)', 'baloch-diamond' ),
+				'stitchPan'    => esc_html__( 'Pan (Horizontal)', 'baloch-diamond' ),
+				'stitchDrift'  => esc_html__( 'Drift (Diagonal Slow)', 'baloch-diamond' ),
+				'stitchBreathe'=> esc_html__( 'Breathe (Fade In/Out)', 'baloch-diamond' ),
+				'stitchFloat'  => esc_html__( 'Float (Gentle Up/Down)', 'baloch-diamond' ),
+			),
+			'priority'        => $bd_pprio + 7,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$style = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				$anim  = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_animation", 'global' );
+				return $style !== 'global' && $style !== 'none' && $anim !== 'off';
+			},
+		) );
+
+		$wp_customize->add_setting( "bd_bg_pattern_{$bd_psec_key}_animation_speed", array(
+			'default'           => 12,
+			'sanitize_callback' => 'absint',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( "bd_bg_pattern_{$bd_psec_key}_animation_speed", array(
+			'label'           => esc_html__( 'Pattern Animation Speed sec (This Section)', 'baloch-diamond' ),
+			'section'         => $bd_psec_section,
+			'type'            => 'range',
+			'input_attrs'     => array( 'min' => 1, 'max' => 60, 'step' => 1 ),
+			'priority'        => $bd_pprio + 8,
+			'active_callback' => function() use ( $bd_psec_key ) {
+				$style = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_style", 'global' );
+				$anim  = get_theme_mod( "bd_bg_pattern_{$bd_psec_key}_animation", 'global' );
+				return $style !== 'global' && $style !== 'none' && $anim !== 'off';
+			},
+		) );
+	}
+
+
+
 	// Skeleton Loading
 	$wp_customize->add_setting( 'bd_skeleton_loading', array(
 		'default'           => true,
@@ -475,6 +828,76 @@ function bd_customize_register( $wp_customize ) {
 		),
 	) );
 
+	// ---- Slide Transition / Animation ----
+	$wp_customize->add_setting( 'bd_slider_effect', array(
+		'default'           => 'fade',
+		'sanitize_callback' => 'bd_sanitize_select',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_slider_effect', array(
+		'label'       => esc_html__( '🎬 Slide Transition Effect', 'baloch-diamond' ),
+		'description' => esc_html__( 'Choose how slides change. You can preview the selected effect in the Customizer.', 'baloch-diamond' ),
+		'section'     => 'bd_slider_section',
+		'type'        => 'select',
+		'choices'     => array(
+			'fade'     => esc_html__( 'Fade (classic)', 'baloch-diamond' ),
+			'slide'    => esc_html__( 'Slide Horizontal', 'baloch-diamond' ),
+			'slidev'   => esc_html__( 'Slide Vertical', 'baloch-diamond' ),
+			'zoom'     => esc_html__( 'Zoom', 'baloch-diamond' ),
+			'book'     => esc_html__( 'Book / Page Flip', 'baloch-diamond' ),
+			'cube'     => esc_html__( 'Cube 3D', 'baloch-diamond' ),
+			'cards'    => esc_html__( 'Cards', 'baloch-diamond' ),
+			'cover'    => esc_html__( 'Coverflow', 'baloch-diamond' ),
+			'parallax' => esc_html__( 'Parallax', 'baloch-diamond' ),
+			'ken'      => esc_html__( 'Ken Burns + Fade', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_slider_transition_speed', array(
+		'default'           => 800,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_slider_transition_speed', array(
+		'label'       => esc_html__( '⏱️ Transition Speed (ms)', 'baloch-diamond' ),
+		'description' => esc_html__( 'How fast the slide transition animation runs. Lower = faster.', 'baloch-diamond' ),
+		'section'     => 'bd_slider_section',
+		'type'        => 'range',
+		'input_attrs' => array(
+			'min'  => 200,
+			'max'  => 2000,
+			'step' => 100,
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_slider_autoplay', array(
+		'default'           => true,
+		'sanitize_callback' => 'bd_sanitize_checkbox',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_slider_autoplay', array(
+		'label'   => esc_html__( '▶️ Auto Play Slides', 'baloch-diamond' ),
+		'section' => 'bd_slider_section',
+		'type'    => 'checkbox',
+	) );
+
+	$wp_customize->add_setting( 'bd_slider_autoplay_delay', array(
+		'default'           => 5000,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_slider_autoplay_delay', array(
+		'label'       => esc_html__( '⏳ Auto Play Delay (ms)', 'baloch-diamond' ),
+		'description' => esc_html__( 'How long each slide stays before switching (when Auto Play is on).', 'baloch-diamond' ),
+		'section'     => 'bd_slider_section',
+		'type'        => 'range',
+		'input_attrs' => array(
+			'min'  => 1500,
+			'max'  => 12000,
+			'step' => 500,
+		),
+	) );
+
 	// ---- Text Overlay (the color band under slide titles) ----
 	$wp_customize->add_setting( 'bd_slider_overlay_color', array(
 		'default'           => '#000000',
@@ -663,6 +1086,93 @@ function bd_customize_register( $wp_customize ) {
 		) );
 	}
 
+	// --- Discount Badge (Product Cards) ---
+	$wp_customize->add_setting( 'bd_discount_badge_style', array(
+		'default'           => 'bookmark',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_discount_badge_style', array(
+		'label'       => esc_html__( 'Discount Badge Style', 'baloch-diamond' ),
+		'description' => esc_html__( 'Choose the discount badge shape/style shown on sale products.', 'baloch-diamond' ),
+		'section'     => 'bd_shop_section',
+		'type'        => 'select',
+		'choices'     => array(
+			'bookmark'    => esc_html__( 'Bookmark (Current)', 'baloch-diamond' ),
+			'ribbon'      => esc_html__( 'Diagonal Corner Ribbon', 'baloch-diamond' ),
+			'seal'        => esc_html__( 'Round Seal', 'baloch-diamond' ),
+			'tag'         => esc_html__( 'Hang Tag', 'baloch-diamond' ),
+			'starburst'   => esc_html__( 'Starburst Sticker', 'baloch-diamond' ),
+			'pill'        => esc_html__( 'Pill Badge', 'baloch-diamond' ),
+			'corner-fold' => esc_html__( 'Folded Corner', 'baloch-diamond' ),
+			'ticket'      => esc_html__( 'Ticket / Coupon', 'baloch-diamond' ),
+			'shield'      => esc_html__( 'Shield Badge', 'baloch-diamond' ),
+			'flag'        => esc_html__( 'Hanging Flag', 'baloch-diamond' ),
+			'rosette'     => esc_html__( 'Rosette / Medal', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_discount_badge_position', array(
+		'default'           => 'top-right',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_discount_badge_position', array(
+		'label'   => esc_html__( 'Discount Badge Position', 'baloch-diamond' ),
+		'section' => 'bd_shop_section',
+		'type'    => 'select',
+		'choices' => array(
+			'top-right' => esc_html__( 'Top Right', 'baloch-diamond' ),
+			'top-left'  => esc_html__( 'Top Left', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_discount_badge_size', array(
+		'default'           => 52,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( 'bd_discount_badge_size', array(
+		'label'       => esc_html__( 'Discount Badge Size (px)', 'baloch-diamond' ),
+		'description' => esc_html__( 'Controls the badge size. Recommended: 40–80.', 'baloch-diamond' ),
+		'section'     => 'bd_shop_section',
+		'type'        => 'number',
+		'input_attrs' => array( 'min' => 28, 'max' => 140, 'step' => 2 ),
+	) );
+
+	$wp_customize->add_setting( 'bd_discount_badge_color', array(
+		'default'           => '#e11d48',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_discount_badge_color', array(
+		'label'   => esc_html__( 'Discount Badge Color', 'baloch-diamond' ),
+		'section' => 'bd_shop_section',
+	) ) );
+
+	$wp_customize->add_setting( 'bd_discount_badge_text_color', array(
+		'default'           => '#ffffff',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_discount_badge_text_color', array(
+		'label'   => esc_html__( 'Discount Badge Text Color', 'baloch-diamond' ),
+		'section' => 'bd_shop_section',
+	) ) );
+
+	$wp_customize->add_setting( 'bd_discount_badge_accent_color', array(
+		'default'           => '#fde68a',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'refresh',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_discount_badge_accent_color', array(
+		'label'   => esc_html__( 'Discount Badge Accent Color', 'baloch-diamond' ),
+		'section' => 'bd_shop_section',
+	) ) );
+
+	// --- Card Animation (Shop / Product Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_shop_section', 'shop', esc_html__( 'Product Cards', 'baloch-diamond' ) );
+
 	// ================================================
 	// SECTION 4: BLOG
 	// ================================================
@@ -785,6 +1295,12 @@ function bd_customize_register( $wp_customize ) {
 		'section' => 'bd_blog_section',
 		'type'    => 'checkbox',
 	) );
+
+	// --- Card Animation (Blog / Post Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_blog_section', 'blog', esc_html__( 'Post Cards', 'baloch-diamond' ) );
+
+	// --- Card Animation (Related Posts) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_blog_section', 'related', esc_html__( 'Related Posts', 'baloch-diamond' ) );
 
 	// --- Blog Pagination Mode ---
 	$wp_customize->add_setting( 'bd_blog_pagination_mode', array(
@@ -1154,6 +1670,9 @@ function bd_customize_register( $wp_customize ) {
 		) );
 	}
 
+	// --- Card Animation (Portfolio / Project Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_portfolio_section', 'portfolio', esc_html__( 'Project Cards', 'baloch-diamond' ) );
+
 	// ================================================
 	// SECTION 6: TEAM — STANDALONE FULL CUSTOMIZATION
 	// ================================================
@@ -1379,6 +1898,9 @@ function bd_customize_register( $wp_customize ) {
 		) );
 	}
 
+	// --- Card Animation (Team Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_team_section', 'team', esc_html__( 'Team Cards', 'baloch-diamond' ) );
+
 	// ================================================
 	// SECTION 7: RESOURCES — FULL CUSTOMIZATION
 	// ================================================
@@ -1548,6 +2070,9 @@ function bd_customize_register( $wp_customize ) {
 			'type'    => 'checkbox',
 		) );
 	}
+
+	// --- Card Animation (Resource / Doc Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_resources_section', 'resources', esc_html__( 'Resource Cards', 'baloch-diamond' ) );
 
 	// ================================================
 	// SECTION 8: FORUM / COMMUNITY — FULL CUSTOMIZATION WITH BUTTON LINKS + HIDE/SHOW
@@ -1754,6 +2279,9 @@ function bd_customize_register( $wp_customize ) {
 		'type'        => 'url',
 	) );
 
+	// --- Card Animation (Forum / Topic Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_forum_section', 'forum', esc_html__( 'Forum Cards', 'baloch-diamond' ) );
+
 	// ================================================
 	// SECTION: MEMBERS / COMMUNITY
 	// ================================================
@@ -1762,8 +2290,6 @@ function bd_customize_register( $wp_customize ) {
 		'panel'    => 'bd_panel',
 		'priority' => 52,
 	) );
-
-	
 
 	bd_add_section_header_controls( $wp_customize, 'members', 'bd_members_section', array(
 		'badge' => esc_html__( 'Join the Circle', 'baloch-diamond' ),
@@ -1781,6 +2307,9 @@ function bd_customize_register( $wp_customize ) {
 		'type'        => 'number',
 		'input_attrs' => array( 'min' => 3, 'max' => 8 ),
 	) );
+
+	// --- Card Animation (Member Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_members_section', 'members', esc_html__( 'Member Cards', 'baloch-diamond' ) );
 
 	// ================================================
 	// SECTION 9: NEWSLETTER
@@ -2058,17 +2587,6 @@ function bd_customize_register( $wp_customize ) {
 		'type'    => 'checkbox',
 	) );
 
-	// Custom "Powered by" / bottom bar text
-	$wp_customize->add_setting( 'bd_footer_powered_text', array(
-		'default'           => esc_html__( 'Powered by WordPress & Baloch Diamond Theme.', 'baloch-diamond' ),
-		'sanitize_callback' => 'sanitize_text_field',
-	) );
-	$wp_customize->add_control( 'bd_footer_powered_text', array(
-		'label'       => esc_html__( '"Powered by" / Bottom Bar Text', 'baloch-diamond' ),
-		'description' => esc_html__( 'Custom text shown below the copyright line.', 'baloch-diamond' ),
-		'section'     => 'bd_footer_section',
-		'type'        => 'text',
-	) );
 
 	// Bottom bar separator
 	$wp_customize->add_setting( 'bd_footer_show_separator', array(
@@ -2213,6 +2731,9 @@ function bd_customize_register( $wp_customize ) {
 		),
 	) );
 
+	// --- Card Animation (Topic / Category Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_topics_section', 'topics', esc_html__( 'Topic Cards', 'baloch-diamond' ) );
+
 	// ================================================
 	// SECTION: POPULAR TAGS — hidden by default
 	// ================================================
@@ -2278,6 +2799,9 @@ function bd_customize_register( $wp_customize ) {
 		'section' => 'bd_archive_section',
 		'type'    => 'checkbox',
 	) );
+
+	// --- Card Animation (Archive Cards) ---
+	bd_add_card_animation_controls( $wp_customize, 'bd_archive_section', 'archive', esc_html__( 'Archive Cards', 'baloch-diamond' ) );
 
 	// ================================================
 	// SECTION: COMMENT PROTECTION
@@ -2479,6 +3003,150 @@ function bd_customize_register( $wp_customize ) {
 			)
 		);
 	}
+
+	// ==========================================
+	// CARD ANIMATIONS (GLOBAL) — in Baloch Diamond Settings panel
+	// ==========================================
+	$wp_customize->add_section( 'bd_card_animations', array(
+		'title'       => esc_html__( '🎴 Card Animations', 'baloch-diamond' ),
+		'description' => esc_html__( 'Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post.', 'baloch-diamond' ),
+		'panel'       => 'bd_panel',
+		'priority'    => 36,
+	) );
+
+	$wp_customize->add_setting( 'bd_card_anim_global', array(
+		'default'           => 'none',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_card_anim_global', array(
+		'label'   => esc_html__( 'Animation (Global Default)', 'baloch-diamond' ),
+		'section' => 'bd_card_animations',
+		'type'    => 'select',
+		'choices' => array(
+			'none'          => esc_html__( 'None', 'baloch-diamond' ),
+			'glow'          => esc_html__( 'Glow Pulse Border', 'baloch-diamond' ),
+			'rotate-border' => esc_html__( 'Rotating Gradient Border', 'baloch-diamond' ),
+			'shimmer'       => esc_html__( 'Shimmer Sweep', 'baloch-diamond' ),
+			'lift'          => esc_html__( 'Float / Levitate', 'baloch-diamond' ),
+			'border-draw'   => esc_html__( 'Border Draw (Auto Loop)', 'baloch-diamond' ),
+			'neon-dash'     => esc_html__( 'Neon Dash Border', 'baloch-diamond' ),
+			'tilt'          => esc_html__( '3D Rock / Tilt', 'baloch-diamond' ),
+			'pulse-ring'    => esc_html__( 'Pulse Ring', 'baloch-diamond' ),
+			'corners'       => esc_html__( 'Corner Accents', 'baloch-diamond' ),
+			'gradient-flow' => esc_html__( 'Gradient Border Flow', 'baloch-diamond' ),
+			'shooting-star' => esc_html__( 'Shooting Star (Trail)', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_card_touch_global', array(
+		'default'           => 'none',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_card_touch_global', array(
+		'label'   => esc_html__( 'Touch / Click Reaction (Global Default)', 'baloch-diamond' ),
+		'section' => 'bd_card_animations',
+		'type'    => 'select',
+		'choices' => array(
+			'none'         => esc_html__( 'None', 'baloch-diamond' ),
+			'ripple'       => esc_html__( 'Ripple Tap', 'baloch-diamond' ),
+			'press-pop'    => esc_html__( 'Press & Pop', 'baloch-diamond' ),
+			'flip-peek'    => esc_html__( 'Flip Peek', 'baloch-diamond' ),
+			'glow-burst'   => esc_html__( 'Glow Burst', 'baloch-diamond' ),
+			'shake'        => esc_html__( 'Shake', 'baloch-diamond' ),
+			'rotate-pop'   => esc_html__( 'Rotate Pop', 'baloch-diamond' ),
+			'border-flash' => esc_html__( 'Border Flash', 'baloch-diamond' ),
+			'bounce-up'    => esc_html__( 'Bounce Up', 'baloch-diamond' ),
+			'tilt-press'   => esc_html__( 'Tilt Press', 'baloch-diamond' ),
+			'spark-burst'  => esc_html__( 'Spark Burst', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_card_speed_global', array(
+		'default'           => 800,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_card_speed_global', array(
+		'label'       => esc_html__( 'Animation Speed (ms) — Global', 'baloch-diamond' ),
+		'description' => esc_html__( 'Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower.', 'baloch-diamond' ),
+		'section'     => 'bd_card_animations',
+		'type'        => 'number',
+		'input_attrs' => array( 'min' => 100, 'max' => 20000, 'step' => 50 ),
+	) );
+
+	$wp_customize->add_setting( 'bd_card_reaction_speed_global', array(
+		'default'           => 800,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_card_reaction_speed_global', array(
+		'label'       => esc_html__( 'Reaction Speed (ms) — Global', 'baloch-diamond' ),
+		'description' => esc_html__( 'Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower.', 'baloch-diamond' ),
+		'section'     => 'bd_card_animations',
+		'type'        => 'number',
+		'input_attrs' => array( 'min' => 100, 'max' => 20000, 'step' => 50 ),
+	) );
+
+	$wp_customize->add_setting( 'bd_card_color_mode', array(
+		'default'           => 'theme',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_card_color_mode', array(
+		'label'   => esc_html__( 'Color Mode (Global)', 'baloch-diamond' ),
+		'section' => 'bd_card_animations',
+		'type'    => 'select',
+		'choices' => array(
+			'theme'  => esc_html__( 'Theme Palette (uses theme Primary/Secondary)', 'baloch-diamond' ),
+			'custom' => esc_html__( 'Custom Colors', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( 'bd_card_color_style', array(
+		'default'           => 'gradient',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( 'bd_card_color_style', array(
+		'label'           => esc_html__( 'Custom Color Style (Global)', 'baloch-diamond' ),
+		'section'         => 'bd_card_animations',
+		'type'            => 'select',
+		'choices'         => array(
+			'gradient' => esc_html__( 'Gradient (2 Colors)', 'baloch-diamond' ),
+			'single'   => esc_html__( 'Single Color', 'baloch-diamond' ),
+		),
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_card_color_mode', 'theme' ) === 'custom';
+		},
+	) );
+
+	$wp_customize->add_setting( 'bd_card_color1', array(
+		'default'           => '#38bdf8',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_card_color1', array(
+		'label'           => esc_html__( 'Color 1 (Global)', 'baloch-diamond' ),
+		'section'         => 'bd_card_animations',
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_card_color_mode', 'theme' ) === 'custom';
+		},
+	) ) );
+
+	$wp_customize->add_setting( 'bd_card_color2', array(
+		'default'           => '#f97316',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, 'bd_card_color2', array(
+		'label'           => esc_html__( 'Color 2 / Gradient End (Global)', 'baloch-diamond' ),
+		'section'         => 'bd_card_animations',
+		'active_callback' => function() {
+			return get_theme_mod( 'bd_card_color_mode', 'theme' ) === 'custom' && get_theme_mod( 'bd_card_color_style', 'gradient' ) === 'gradient';
+		},
+	) ) );
 
 }
 
@@ -2798,6 +3466,292 @@ add_action( 'customize_register', 'bd_register_sorter_control_class', 1 );
 add_action( 'customize_register', 'bd_customize_register', 10 );
 
 /**
+ * Helper: add card animation controls into an existing section.
+ */
+function bd_add_card_animation_controls( $wp_customize, $section, $context_key, $label_prefix = '' ) {
+	$prefix = $label_prefix ? $label_prefix . ' — ' : '';
+
+	$anim_choices = array(
+		'global'        => esc_html__( '— Global Default —', 'baloch-diamond' ),
+		'none'          => esc_html__( 'None', 'baloch-diamond' ),
+		'glow'          => esc_html__( 'Glow Pulse Border', 'baloch-diamond' ),
+		'rotate-border' => esc_html__( 'Rotating Gradient Border', 'baloch-diamond' ),
+		'shimmer'       => esc_html__( 'Shimmer Sweep', 'baloch-diamond' ),
+		'lift'          => esc_html__( 'Float / Levitate', 'baloch-diamond' ),
+		'border-draw'   => esc_html__( 'Border Draw (Auto Loop)', 'baloch-diamond' ),
+		'neon-dash'     => esc_html__( 'Neon Dash Border', 'baloch-diamond' ),
+		'tilt'          => esc_html__( '3D Rock / Tilt', 'baloch-diamond' ),
+		'pulse-ring'    => esc_html__( 'Pulse Ring', 'baloch-diamond' ),
+		'corners'       => esc_html__( 'Corner Accents', 'baloch-diamond' ),
+		'gradient-flow' => esc_html__( 'Gradient Border Flow', 'baloch-diamond' ),
+		'shooting-star' => esc_html__( 'Shooting Star (Trail)', 'baloch-diamond' ),
+	);
+	$touch_choices = array(
+		'global'       => esc_html__( '— Global Default —', 'baloch-diamond' ),
+		'none'         => esc_html__( 'None', 'baloch-diamond' ),
+		'ripple'       => esc_html__( 'Ripple Tap', 'baloch-diamond' ),
+		'press-pop'    => esc_html__( 'Press & Pop', 'baloch-diamond' ),
+		'flip-peek'    => esc_html__( 'Flip Peek', 'baloch-diamond' ),
+		'glow-burst'   => esc_html__( 'Glow Burst', 'baloch-diamond' ),
+		'shake'        => esc_html__( 'Shake', 'baloch-diamond' ),
+		'rotate-pop'   => esc_html__( 'Rotate Pop', 'baloch-diamond' ),
+		'border-flash' => esc_html__( 'Border Flash', 'baloch-diamond' ),
+		'bounce-up'    => esc_html__( 'Bounce Up', 'baloch-diamond' ),
+		'tilt-press'   => esc_html__( 'Tilt Press', 'baloch-diamond' ),
+		'spark-burst'  => esc_html__( 'Spark Burst', 'baloch-diamond' ),
+	);
+
+	$wp_customize->add_setting( "bd_card_anim_{$context_key}", array(
+		'default'           => 'global',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( "bd_card_anim_{$context_key}", array(
+		'label'   => $prefix . esc_html__( 'Card Animation', 'baloch-diamond' ),
+		'section' => $section,
+		'type'    => 'select',
+		'choices' => $anim_choices,
+	) );
+
+	$wp_customize->add_setting( "bd_card_touch_{$context_key}", array(
+		'default'           => 'global',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( "bd_card_touch_{$context_key}", array(
+		'label'   => $prefix . esc_html__( 'Card Touch/Click Reaction', 'baloch-diamond' ),
+		'section' => $section,
+		'type'    => 'select',
+		'choices' => $touch_choices,
+	) );
+
+	$wp_customize->add_setting( "bd_card_speed_{$context_key}", array(
+		'default'           => 0,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( "bd_card_speed_{$context_key}", array(
+		'label'       => $prefix . esc_html__( 'Card Animation Speed (ms)', 'baloch-diamond' ),
+		'description' => esc_html__( 'Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed.', 'baloch-diamond' ),
+		'section'     => $section,
+		'type'        => 'number',
+		'input_attrs' => array( 'min' => 0, 'max' => 20000, 'step' => 50 ),
+	) );
+
+	$wp_customize->add_setting( "bd_card_reaction_speed_{$context_key}", array(
+		'default'           => 0,
+		'sanitize_callback' => 'absint',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( "bd_card_reaction_speed_{$context_key}", array(
+		'label'       => $prefix . esc_html__( 'Card Reaction Speed (ms)', 'baloch-diamond' ),
+		'description' => esc_html__( 'Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed.', 'baloch-diamond' ),
+		'section'     => $section,
+		'type'        => 'number',
+		'input_attrs' => array( 'min' => 0, 'max' => 20000, 'step' => 50 ),
+	) );
+
+	$wp_customize->add_setting( "bd_card_color_mode_{$context_key}", array(
+		'default'           => 'global',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( "bd_card_color_mode_{$context_key}", array(
+		'label'   => $prefix . esc_html__( 'Card Color Mode', 'baloch-diamond' ),
+		'section' => $section,
+		'type'    => 'select',
+		'choices' => array(
+			'global' => esc_html__( '— Global Default —', 'baloch-diamond' ),
+			'theme'  => esc_html__( 'Theme Palette (uses theme Primary/Secondary)', 'baloch-diamond' ),
+			'custom' => esc_html__( 'Custom Colors', 'baloch-diamond' ),
+		),
+	) );
+
+	$wp_customize->add_setting( "bd_card_color_style_{$context_key}", array(
+		'default'           => 'global',
+		'sanitize_callback' => 'sanitize_text_field',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( "bd_card_color_style_{$context_key}", array(
+		'label'           => $prefix . esc_html__( 'Custom Color Style', 'baloch-diamond' ),
+		'section'         => $section,
+		'type'            => 'select',
+		'choices'         => array(
+			'global'   => esc_html__( '— Global Default —', 'baloch-diamond' ),
+			'gradient' => esc_html__( 'Gradient (2 Colors)', 'baloch-diamond' ),
+			'single'   => esc_html__( 'Single Color', 'baloch-diamond' ),
+		),
+		'active_callback' => function() use ( $context_key ) {
+			return get_theme_mod( "bd_card_color_mode_{$context_key}", 'global' ) === 'custom';
+		},
+	) );
+
+	$wp_customize->add_setting( "bd_card_color1_{$context_key}", array(
+		'default'           => '#38bdf8',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, "bd_card_color1_{$context_key}", array(
+		'label'           => $prefix . esc_html__( 'Card Color 1', 'baloch-diamond' ),
+		'section'         => $section,
+		'active_callback' => function() use ( $context_key ) {
+			return get_theme_mod( "bd_card_color_mode_{$context_key}", 'global' ) === 'custom';
+		},
+	) ) );
+
+	$wp_customize->add_setting( "bd_card_color2_{$context_key}", array(
+		'default'           => '#f97316',
+		'sanitize_callback' => 'sanitize_hex_color',
+		'transport'         => 'postMessage',
+	) );
+	$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, "bd_card_color2_{$context_key}", array(
+		'label'           => $prefix . esc_html__( 'Card Color 2 / Gradient End', 'baloch-diamond' ),
+		'section'         => $section,
+		'active_callback' => function() use ( $context_key ) {
+			$mode = get_theme_mod( "bd_card_color_mode_{$context_key}", 'global' );
+			$style = get_theme_mod( "bd_card_color_style_{$context_key}", 'global' );
+			return $mode === 'custom' && $style !== 'single';
+		},
+	) ) );
+
+	// ==========================================
+	// DIVIDERS / ANIMATED SEPARATORS
+	// ==========================================
+	$bd_divider_styles = function_exists( 'bd_get_divider_style_choices' ) ? bd_get_divider_style_choices() : array( 'none' => __( 'None (Disabled)', 'baloch-diamond' ) );
+
+	$bd_register_divider_location = function( $loc_key, $loc_label, $section, $priority ) use ( $wp_customize, $bd_divider_styles ) {
+		$prefix = 'bd_divider_' . $loc_key . '_';
+
+		$wp_customize->add_setting( $prefix . 'style', array(
+			'default'           => 'none',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( $prefix . 'style', array(
+			'label'       => $loc_label . ' — ' . esc_html__( 'Style', 'baloch-diamond' ),
+			'description' => esc_html__( 'Choose an animated divider style. Set to None to disable.', 'baloch-diamond' ),
+			'section'     => $section,
+			'type'        => 'select',
+			'choices'     => $bd_divider_styles,
+			'priority'    => $priority,
+		) );
+
+		$wp_customize->add_setting( $prefix . 'color1', array(
+			'default'           => '#38bdf8',
+			'sanitize_callback' => 'sanitize_hex_color',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, $prefix . 'color1', array(
+			'label'           => $loc_label . ' — ' . esc_html__( 'Color 1', 'baloch-diamond' ),
+			'section'         => $section,
+			'priority'        => $priority + 1,
+			'active_callback' => function() use ( $prefix ) {
+				return get_theme_mod( $prefix . 'style', 'none' ) !== 'none';
+			},
+		) ) );
+
+		$wp_customize->add_setting( $prefix . 'color2', array(
+			'default'           => '#f97316',
+			'sanitize_callback' => 'sanitize_hex_color',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new WP_Customize_Color_Control( $wp_customize, $prefix . 'color2', array(
+			'label'           => $loc_label . ' — ' . esc_html__( 'Color 2', 'baloch-diamond' ),
+			'section'         => $section,
+			'priority'        => $priority + 2,
+			'active_callback' => function() use ( $prefix ) {
+				return get_theme_mod( $prefix . 'style', 'none' ) !== 'none';
+			},
+		) ) );
+
+		$wp_customize->add_setting( $prefix . 'height', array(
+			'default'           => 16,
+			'sanitize_callback' => 'absint',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( $prefix . 'height', array(
+			'label'           => $loc_label . ' — ' . esc_html__( 'Height (px)', 'baloch-diamond' ),
+			'section'         => $section,
+			'type'            => 'range',
+			'input_attrs'     => array( 'min' => 4, 'max' => 120, 'step' => 1 ),
+			'priority'        => $priority + 3,
+			'active_callback' => function() use ( $prefix ) {
+				return get_theme_mod( $prefix . 'style', 'none' ) !== 'none';
+			},
+		) );
+
+		$wp_customize->add_setting( $prefix . 'speed', array(
+			'default'           => 3,
+			'sanitize_callback' => function( $v ) {
+				$v = floatval( $v );
+				if ( $v < 0.2 ) { $v = 0.2; }
+				if ( $v > 20 ) { $v = 20; }
+				return $v;
+			},
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( $prefix . 'speed', array(
+			'label'           => $loc_label . ' — ' . esc_html__( 'Speed (seconds, lower = faster)', 'baloch-diamond' ),
+			'section'         => $section,
+			'type'            => 'number',
+			'input_attrs'     => array( 'min' => 0.2, 'max' => 20, 'step' => 0.1 ),
+			'priority'        => $priority + 4,
+			'active_callback' => function() use ( $prefix ) {
+				return get_theme_mod( $prefix . 'style', 'none' ) !== 'none';
+			},
+		) );
+
+		$wp_customize->add_setting( $prefix . 'opacity', array(
+			'default'           => 100,
+			'sanitize_callback' => 'absint',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( $prefix . 'opacity', array(
+			'label'           => $loc_label . ' — ' . esc_html__( 'Opacity (%)', 'baloch-diamond' ),
+			'section'         => $section,
+			'type'            => 'range',
+			'input_attrs'     => array( 'min' => 0, 'max' => 100, 'step' => 5 ),
+			'priority'        => $priority + 5,
+			'active_callback' => function() use ( $prefix ) {
+				return get_theme_mod( $prefix . 'style', 'none' ) !== 'none';
+			},
+		) );
+	};
+
+	// Global locations
+	$wp_customize->add_section( 'bd_dividers_global', array(
+		'title'       => esc_html__( '✨ Dividers / Animated Separators', 'baloch-diamond' ),
+		'description' => esc_html__( 'Animated dividers for global positions. Per-section dividers are inside each section\'s own settings (Top/Bottom Divider).', 'baloch-diamond' ),
+		'panel'       => 'bd_panel',
+		'priority'    => 37,
+	) );
+
+	$bd_register_divider_location( 'under_header', esc_html__( 'Under Header (Global)', 'baloch-diamond' ), 'bd_dividers_global', 10 );
+	$bd_register_divider_location( 'above_footer', esc_html__( 'Above Footer (Global)', 'baloch-diamond' ), 'bd_dividers_global', 30 );
+
+	// Per-section locations
+	$bd_divider_section_map = array(
+		'slider'     => array( 'section' => 'bd_slider_section',     'label' => __( 'Hero Slider', 'baloch-diamond' ) ),
+		'shop'       => array( 'section' => 'bd_shop_section',       'label' => __( 'Shop', 'baloch-diamond' ) ),
+		'portfolio'  => array( 'section' => 'bd_portfolio_section',  'label' => __( 'Portfolio', 'baloch-diamond' ) ),
+		'forum'      => array( 'section' => 'bd_forum_section',      'label' => __( 'Forum', 'baloch-diamond' ) ),
+		'blog'       => array( 'section' => 'bd_blog_section',       'label' => __( 'Blog', 'baloch-diamond' ) ),
+		'resources'  => array( 'section' => 'bd_resources_section',  'label' => __( 'Resources', 'baloch-diamond' ) ),
+		'team'       => array( 'section' => 'bd_team_section',       'label' => __( 'Team', 'baloch-diamond' ) ),
+		'newsletter' => array( 'section' => 'bd_newsletter_section', 'label' => __( 'Newsletter', 'baloch-diamond' ) ),
+		'members'    => array( 'section' => 'bd_members_section',    'label' => __( 'Members', 'baloch-diamond' ) ),
+		'topics'     => array( 'section' => 'bd_topics_section',     'label' => __( 'Topics', 'baloch-diamond' ) ),
+		'tags'       => array( 'section' => 'bd_tags_section',       'label' => __( 'Tags', 'baloch-diamond' ) ),
+		'archive'    => array( 'section' => 'bd_archive_section',    'label' => __( 'Archive', 'baloch-diamond' ) ),
+	);
+	foreach ( $bd_divider_section_map as $key => $info ) {
+		$bd_register_divider_location( 'before_' . $key, sprintf( __( 'Top Divider (Before %s)', 'baloch-diamond' ), $info['label'] ), $info['section'], 200 );
+		$bd_register_divider_location( 'after_' . $key, sprintf( __( 'Bottom Divider (After %s)', 'baloch-diamond' ), $info['label'] ), $info['section'], 220 );
+	}
+
+}
+
+/**
  * Helper function to add consistent section headers
  */
 function bd_add_section_header_controls( $wp_customize, $section_id, $section_name, $defaults ) {
@@ -2864,11 +3818,13 @@ function bd_sanitize_select( $input, $setting ) {
  * Customizer Preview JS
  */
 function bd_customizer_preview_js() {
+	$preview_js = get_template_directory() . '/assets/js/customizer-preview.js';
+	$preview_ver = file_exists( $preview_js ) ? BD_VERSION . '.' . filemtime( $preview_js ) : BD_VERSION;
 	wp_enqueue_script(
 		'bd-customizer-preview',
 		get_template_directory_uri() . '/assets/js/customizer-preview.js',
 		array( 'customize-preview' ),
-		BD_VERSION,
+		$preview_ver,
 		true
 	);
 }

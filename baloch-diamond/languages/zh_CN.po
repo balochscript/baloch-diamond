@@ -1,0 +1,3417 @@
+# Baloch Diamond theme translation
+# Language: Chinese (Simplified) (zh_CN)
+msgid ""
+msgstr ""
+"Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLanguage: zh_CN\nLanguage-Team: Chinese (Simplified)\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+msgid ""
+msgstr "Project-Id-Version: Baloch Diamond 1.6.3\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-13 00:00+0000\nPO-Revision-Date: 2026-12-13 00:00+0000\nLast-Translator: Arena Agent\nLanguage-Team: Chinese (Simplified)\nLanguage: zh_CN\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\nX-Generator: Arena Agent\nX-Domain: baloch-diamond\n"
+
+#: 404.php:23
+msgid "Lost in the Desert"
+msgstr "迷失在沙漠中"
+
+#: 404.php:28
+msgid "The page you\\'re looking for has wandered off into the vast Balochi desert. Let\\'s guide you back home."
+msgstr "您正在寻找的页面已经进入了广阔的俾路支沙漠。让我们带您回家。"
+
+#: 404.php:40
+#: home.php:79
+#: index.php:75
+msgid "Back to Home"
+msgstr "返回首页"
+
+#: archive.php:20
+msgid "Category"
+msgstr "类别"
+
+#: archive.php:36
+msgid "Tag"
+msgstr "标签"
+
+#: archive.php:53
+msgid "Author"
+msgstr "作者"
+
+#: archive.php:74
+msgid "Yearly Archive"
+msgstr "年度档案"
+
+#: archive.php:83
+msgid "Monthly Archive"
+msgstr "每月存档"
+
+#: archive.php:92
+msgid "Daily Archive"
+msgstr "每日档案"
+
+#: archive.php:101
+#: inc/customizer.php:3542
+msgid "Archive"
+msgstr "存档"
+
+#: comments.php:64
+msgid "Comments are closed."
+msgstr "评论已关闭。"
+
+#: comments.php:74
+msgid "Leave a Comment"
+msgstr "发表评论"
+
+#: comments.php:75
+msgid "Be the First to Comment"
+msgstr "成为第一个发表评论的人"
+
+#: comments.php:83
+msgid "← Cancel Reply"
+msgstr "← 取消回复"
+
+#: comments.php:89
+msgid "Your Name *"
+msgstr "你的名字 *"
+
+#: comments.php:90
+msgid "Your Email *"
+msgstr "您的电子邮件 *"
+
+#: comments.php:92
+msgid "Website (optional)"
+msgstr "网站（可选）"
+
+#: comments.php:94
+msgid "Write your comment..."
+msgstr "写下你的评论..."
+
+#: comments.php:99
+msgid "Logged in as %s."
+msgstr "以 %s 身份登录。"
+
+#: comments.php:103
+msgid "Log out?"
+msgstr "退出？"
+
+#: comments.php:106
+msgid "Post Comment"
+msgstr "发表评论"
+
+#: footer.php:25
+#: inc/customizer.php:2152
+msgid "A premium WordPress theme inspired by the timeless beauty of Balochi needlework artistry. Where tradition meets modern web design excellence."
+msgstr "高级 WordPress 主题，灵感源自俾路支刺绣艺术的永恒之美。传统与现代卓越网页设计的结合。"
+
+#: footer.php:26
+#: inc/customizer.php:2163
+msgid "© {year} Baloch Diamond. Crafted with love and heritage."
+msgstr "© {year} 俾路支钻石。用爱和传承精心打造。"
+
+#: footer.php:41
+#: inc/customizer.php:2378
+msgid "Powered by WordPress & Baloch Diamond Theme."
+msgstr "由 WordPress 和俾路支钻石主题提供支持。"
+
+#: footer.php:43
+#: footer.php:48
+#: inc/customizer.php:2267
+msgid "Quick Links"
+msgstr "快速链接"
+
+#: footer.php:44
+#: inc/customizer.php:2277
+#: template-parts/section-archive.php:50
+msgid "Categories"
+msgstr "类别"
+
+#: footer.php:45
+#: inc/customizer.php:2287
+msgid "Connect With Us"
+msgstr "与我们联系"
+
+#: footer.php:49
+#: inc/customizer.php:2748
+#: inc/customizer.php:3019
+msgid "Resources"
+msgstr "资源"
+
+#: footer.php:50
+msgid "Contact"
+msgstr "联系方式"
+
+#: footer.php:165
+#: header.php:126
+#: header.php:181
+msgid "Home"
+msgstr "首页"
+
+#: footer.php:254
+msgid "Crafted with 💎 by Baloch Diamond. All rights reserved."
+msgstr "由 Baloch Diamond 💎 精心打造。版权所有。"
+
+#: footer.php:268
+msgid "Toggle theme"
+msgstr "切换主题"
+
+#: front-page.php:239
+msgid "Left sidebar sections"
+msgstr "左侧边栏部分"
+
+#: front-page.php:249
+msgid "Right sidebar sections"
+msgstr "右侧边栏部分"
+
+#: functions.php:86
+msgid "Primary Menu"
+msgstr "主菜单"
+
+#: functions.php:87
+msgid "Footer Menu"
+msgstr "页脚菜单"
+
+#: functions.php:142
+msgctxt "Theme starter content"
+msgid "Home"
+msgstr "首页"
+
+#: functions.php:146
+msgctxt "Theme starter content"
+msgid "Blog"
+msgstr "博客"
+
+#: functions.php:183
+msgid "Baloch Diamond:"
+msgstr "俾路支钻石："
+
+#: functions.php:184
+msgid "For the best experience, set a static Front page and a Posts page (e.g. \"Blog\") so the \"View All Posts\" button has a destination."
+msgstr "为了获得最佳体验，请设置静态首页和帖子页面（例如“博客”），以便“查看所有帖子”按钮有一个目的地。"
+
+#: functions.php:185
+msgid "Go to Settings → Reading"
+msgstr "转到设置→阅读"
+
+#: functions.php:187
+msgid "Dismiss"
+msgstr "解雇"
+
+#: functions.php:351
+msgid "Your comment is too short. Please write at least %d characters."
+msgstr "你的评论太短了。请至少写入 %d 个字符。"
+
+#: functions.php:354
+#: functions.php:366
+#: functions.php:377
+msgid "Comment Rejected"
+msgstr "评论被拒绝"
+
+#: functions.php:363
+msgid "Your comment is too long. Please keep it under %d characters."
+msgstr "你的评论太长了。请将其控制在 %d 个字符以内。"
+
+#: functions.php:376
+msgid "Comments containing links are not allowed on this site."
+msgstr "本网站不允许发表包含链接的评论。"
+
+#: functions.php:393
+msgid "Your comment contains words that are not allowed on this site."
+msgstr "您的评论包含本网站不允许的词语。"
+
+#: functions.php:466
+msgid "Diamond Gradient"
+msgstr "钻石渐变"
+
+#: functions.php:472
+msgid "Embroidered Border"
+msgstr "绣花边框"
+
+#: functions.php:482
+msgid "Diamond CTA Banner"
+msgstr "钻石 CTA 横幅"
+
+#: functions.php:483
+msgid "A call-to-action banner with a gradient heading and button, in the Baloch Diamond style."
+msgstr "具有渐变标题和按钮的号召性用语横幅，采用俾路支钻石风格。"
+
+#: functions.php:487
+msgid "Where Tradition Meets Modern Design"
+msgstr "传统与现代设计的碰撞"
+
+#: functions.php:491
+msgid "Discover authentic craftsmanship woven into every detail."
+msgstr "探索融入每个细节的正宗工艺。"
+
+#: functions.php:496
+msgid "Explore Now"
+msgstr "立即探索"
+
+#: functions.php:641
+msgid "Search posts, projects, docs..."
+msgstr "搜索帖子、项目、文档..."
+
+#: functions.php:642
+msgid "No results found for"
+msgstr "没有找到结果"
+
+#: functions.php:643
+#: header.php:171
+msgid "Navigation"
+msgstr "导航"
+
+#: functions.php:644
+msgid "View Full Archive"
+msgstr "查看完整档案"
+
+#: functions.php:663
+msgid "Footer Column 1"
+msgstr "页脚栏 1"
+
+#: functions.php:665
+msgid "Widgets in footer column 1"
+msgstr "页脚第 1 列中的小部件"
+
+#: functions.php:673
+msgid "Footer Column 2"
+msgstr "页脚栏 2"
+
+#: functions.php:675
+msgid "Widgets in footer column 2"
+msgstr "页脚第 2 列中的小部件"
+
+#: functions.php:683
+msgid "Footer Column 3"
+msgstr "页脚栏 3"
+
+#: functions.php:685
+msgid "Widgets in footer column 3"
+msgstr "页脚第 3 列中的小部件"
+
+#: functions.php:1230
+msgid "Please enter a valid email address."
+msgstr "请输入有效的电子邮件地址。"
+
+#: functions.php:1234
+msgid "You are already subscribed!"
+msgstr "您已经订阅了！"
+
+#: functions.php:1239
+msgid "Subscription list is full. Please contact the site owner."
+msgstr "订阅列表已满。请联系网站所有者。"
+
+#: functions.php:1244
+msgid "Thanks for subscribing!"
+msgstr "感谢您的订阅！"
+
+#: functions.php:1266
+#: inc/customizer.php:1004
+#: template-parts/content.php:65
+msgid "Read More"
+msgstr "了解更多"
+
+#: header.php:74
+msgid "Search"
+msgstr "搜索"
+
+#: header.php:113
+msgid "Primary Navigation"
+msgstr "主要导航"
+
+#: header.php:140
+#: header.php:150
+msgid "Account"
+msgstr "账户"
+
+#: header.php:144
+msgid "Cart"
+msgstr "购物车"
+
+#: header.php:156
+msgid "Menu"
+msgstr "菜单"
+
+#: header.php:172
+msgid "Close menu"
+msgstr "关闭菜单"
+
+#: header.php:205
+msgid "Close search"
+msgstr "关闭搜索"
+
+#: home.php:31
+#: inc/customizer.php:3018
+#: inc/customizer.php:3535
+msgid "Blog"
+msgstr "博客"
+
+#: home.php:38
+#: template-parts/section-blog.php:113
+msgid "Latest Updates"
+msgstr "最新更新"
+
+#: home.php:43
+msgid "Stay updated with our latest articles, tutorials, and industry insights."
+msgstr "随时了解我们的最新文章、教程和行业见解。"
+
+#: home.php:62
+#: inc/template-functions.php:362
+#: index.php:59
+msgid "Newer"
+msgstr "较新"
+
+#: home.php:63
+#: inc/template-functions.php:363
+#: index.php:60
+msgid "Older"
+msgstr "年长的"
+
+#: home.php:72
+#: index.php:68
+msgid "No Posts Found"
+msgstr "没有找到帖子"
+
+#: home.php:74
+#: index.php:70
+#: template-parts/content-none.php:34
+msgid "It seems we can\\'t find what you\\'re looking for. Perhaps searching can help."
+msgstr "我们似乎找不到您要找的东西。也许搜索会有所帮助。"
+
+#: inc/card-animations.php:17
+#: inc/card-animations.php:37
+#: inc/customizer.php:2824
+msgid "None"
+msgstr "无"
+
+#: inc/card-animations.php:18
+#: inc/customizer.php:2825
+#: inc/customizer.php:3274
+msgid "Glow Pulse Border"
+msgstr "发光脉冲边框"
+
+#: inc/card-animations.php:19
+#: inc/customizer.php:2826
+#: inc/customizer.php:3275
+msgid "Rotating Gradient Border"
+msgstr "旋转渐变边框"
+
+#: inc/card-animations.php:20
+#: inc/customizer.php:2827
+#: inc/customizer.php:3276
+msgid "Shimmer Sweep"
+msgstr "闪光扫"
+
+#: inc/card-animations.php:21
+#: inc/customizer.php:2828
+#: inc/customizer.php:3277
+msgid "Float / Levitate"
+msgstr "漂浮/悬浮"
+
+#: inc/card-animations.php:22
+#: inc/customizer.php:2829
+#: inc/customizer.php:3278
+msgid "Border Draw (Auto Loop)"
+msgstr "边框绘制（自动循环）"
+
+#: inc/card-animations.php:23
+#: inc/customizer.php:2830
+#: inc/customizer.php:3279
+msgid "Neon Dash Border"
+msgstr "霓虹灯破折号边框"
+
+#: inc/card-animations.php:24
+#: inc/customizer.php:2831
+#: inc/customizer.php:3280
+msgid "3D Rock / Tilt"
+msgstr "3D 摇滚/倾斜"
+
+#: inc/card-animations.php:25
+#: inc/customizer.php:2832
+#: inc/customizer.php:3281
+msgid "Pulse Ring"
+msgstr "脉冲环"
+
+#: inc/card-animations.php:26
+#: inc/customizer.php:2833
+#: inc/customizer.php:3282
+msgid "Corner Accents"
+msgstr "角点"
+
+#: inc/card-animations.php:27
+#: inc/customizer.php:2834
+#: inc/customizer.php:3283
+msgid "Gradient Border Flow"
+msgstr "梯度边界流"
+
+#: inc/card-animations.php:28
+#: inc/customizer.php:2835
+#: inc/customizer.php:3284
+msgid "Shooting Star (Trail)"
+msgstr "流星（轨迹）"
+
+#: inc/card-animations.php:38
+#: inc/customizer.php:2850
+#: inc/customizer.php:3289
+msgid "Ripple Tap"
+msgstr "波纹水龙头"
+
+#: inc/card-animations.php:39
+#: inc/customizer.php:2851
+#: inc/customizer.php:3290
+msgid "Press & Pop"
+msgstr "新闻与流行"
+
+#: inc/card-animations.php:40
+#: inc/customizer.php:2852
+#: inc/customizer.php:3291
+msgid "Flip Peek"
+msgstr "翻转窥视"
+
+#: inc/card-animations.php:41
+#: inc/customizer.php:2853
+#: inc/customizer.php:3292
+msgid "Glow Burst"
+msgstr "发光爆发"
+
+#: inc/card-animations.php:42
+#: inc/customizer.php:2854
+#: inc/customizer.php:3293
+msgid "Shake"
+msgstr "摇"
+
+#: inc/card-animations.php:43
+#: inc/customizer.php:2855
+#: inc/customizer.php:3294
+msgid "Rotate Pop"
+msgstr "旋转流行"
+
+#: inc/card-animations.php:44
+#: inc/customizer.php:2856
+#: inc/customizer.php:3295
+msgid "Border Flash"
+msgstr "边框闪光"
+
+#: inc/card-animations.php:45
+#: inc/customizer.php:2857
+#: inc/customizer.php:3296
+msgid "Bounce Up"
+msgstr "弹起"
+
+#: inc/card-animations.php:46
+#: inc/customizer.php:2858
+#: inc/customizer.php:3297
+msgid "Tilt Press"
+msgstr "倾斜压力机"
+
+#: inc/card-animations.php:47
+#: inc/customizer.php:2859
+#: inc/customizer.php:3298
+msgid "Spark Burst"
+msgstr "火花爆发"
+
+#: inc/card-animations.php:57
+msgid "Post Cards (Blog / Archive)"
+msgstr "明信片（博客/档案）"
+
+#: inc/card-animations.php:61
+msgid "Related Post Cards"
+msgstr "相关明信片"
+
+#: inc/card-animations.php:65
+msgid "Portfolio / Project Cards"
+msgstr "作品集/项目卡"
+
+#: inc/card-animations.php:69
+msgid "Topic / Category Cards"
+msgstr "主题/类别卡"
+
+#: inc/card-animations.php:73
+#: inc/customizer.php:1688
+msgid "Team Cards"
+msgstr "团队卡"
+
+#: inc/card-animations.php:77
+msgid "Shop / Product Cards"
+msgstr "商店/产品卡"
+
+#: inc/card-animations.php:81
+msgid "Forum / Topic Cards"
+msgstr "论坛/主题卡"
+
+#: inc/card-animations.php:85
+msgid "Resource / Doc Cards"
+msgstr "资源/文档卡"
+
+#: inc/card-animations.php:89
+#: inc/customizer.php:2098
+msgid "Member Cards"
+msgstr "会员卡"
+
+#: inc/card-animations.php:93
+#: inc/customizer.php:2601
+msgid "Archive Cards"
+msgstr "档案卡"
+
+#: inc/card-animations.php:330
+msgid "🎴 Card Animation (Baloch Diamond)"
+msgstr "🎴 卡牌动画（俾路支钻石）"
+
+#: inc/card-animations.php:355
+#: inc/card-animations.php:356
+msgid "— Use Section/Global Setting —"
+msgstr "— 使用部分/全局设置 —"
+
+#: inc/card-animations.php:359
+msgid "Animation"
+msgstr "动画"
+
+#: inc/card-animations.php:367
+msgid "Touch / Click Reaction"
+msgstr "触摸/点击反应"
+
+#: inc/card-animations.php:375
+msgid "Animation Speed (ms)"
+msgstr "动画速度（毫秒）"
+
+#: inc/card-animations.php:377
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use section/global animation speed."
+msgstr "动画持续时间以毫秒为单位（例如 1200）。 0 = 使用部分/全局动画速度。"
+
+#: inc/card-animations.php:380
+msgid "Reaction Speed (ms)"
+msgstr "反应速度（毫秒）"
+
+#: inc/card-animations.php:382
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use section/global reaction speed."
+msgstr "触摸/单击反应持续时间（以毫秒为单位）（例如 800）。 0 = 使用部分/全局反应速度。"
+
+#: inc/card-animations.php:385
+msgid "Color Mode"
+msgstr "色彩模式"
+
+#: inc/card-animations.php:387
+msgid "— Use Global Setting —"
+msgstr "— 使用全局设置 —"
+
+#: inc/card-animations.php:388
+#: inc/customizer.php:313
+msgid "Theme Palette (Primary/Secondary)"
+msgstr "主题调色板（小学/中学）"
+
+#: inc/card-animations.php:389
+#: inc/customizer.php:314
+#: inc/customizer.php:2900
+msgid "Custom Colors"
+msgstr "定制颜色"
+
+#: inc/card-animations.php:393
+msgid "Color Style"
+msgstr "颜色款式"
+
+#: inc/card-animations.php:395
+#: inc/customizer.php:2914
+#: inc/customizer.php:3378
+msgid "Gradient (2 Colors)"
+msgstr "渐变（2 种颜色）"
+
+#: inc/card-animations.php:396
+#: inc/customizer.php:2915
+#: inc/customizer.php:3379
+msgid "Single Color"
+msgstr "单色"
+
+#: inc/card-animations.php:400
+#: inc/customizer.php:3442
+msgid "Color 1"
+msgstr "颜色1"
+
+#: inc/card-animations.php:404
+msgid "Color 2 (Gradient)"
+msgstr "颜色 2（渐变）"
+
+#: inc/card-animations.php:407
+msgid "These settings apply to this post\\'s card wherever it appears."
+msgstr "这些设置适用于该帖子的卡片，无论它出现在何处。"
+
+#: inc/customizer.php:25
+msgid "💎 Baloch Diamond Settings"
+msgstr "💎 俾路支钻石镶嵌"
+
+#: inc/customizer.php:33
+msgid "🎨 Colors & Presets"
+msgstr "🎨 颜色和预设"
+
+#: inc/customizer.php:44
+msgid "Color Preset"
+msgstr "颜色预设"
+
+#: inc/customizer.php:48
+msgid "Default (Sky + Orange)"
+msgstr "默认（天空 + 橙色）"
+
+#: inc/customizer.php:49
+msgid "Ocean (Blue + Cyan)"
+msgstr "海洋（蓝色+青色）"
+
+#: inc/customizer.php:50
+msgid "Desert (Orange + Red)"
+msgstr "沙漠（橙+红）"
+
+#: inc/customizer.php:51
+msgid "Forest (Green)"
+msgstr "森林（绿色）"
+
+#: inc/customizer.php:52
+msgid "Royal (Purple + Pink)"
+msgstr "皇家色（紫色+粉色）"
+
+#: inc/customizer.php:53
+msgid "🎨 Custom Colors (Set Below)"
+msgstr "🎨 自定义颜色（如下设置）"
+
+#: inc/customizer.php:66
+msgid "Primary Color"
+msgstr "原色"
+
+#: inc/customizer.php:67
+msgid "Used for buttons, links, and accents."
+msgstr "用于按钮、链接和强调符号。"
+
+#: inc/customizer.php:81
+msgid "Secondary Color"
+msgstr "次要颜色"
+
+#: inc/customizer.php:82
+msgid "Used for hover states and highlights."
+msgstr "用于悬停状态和突出显示。"
+
+#: inc/customizer.php:96
+msgid "Slider Text Shadow Color"
+msgstr "滑块文本阴影颜色"
+
+#: inc/customizer.php:97
+msgid "Pick a custom shadow color for the main hero slider titles."
+msgstr "为主要英雄滑块标题选择自定义阴影颜色。"
+
+#: inc/customizer.php:108
+msgid "Enable Balochi Embroidery Decoration"
+msgstr "启用俾路支刺绣装饰"
+
+#: inc/customizer.php:109
+msgid "Decorates every gradient line, bar, and button across the site (buttons, dividers, badges, dark-mode toggle, pagination, etc.) with a traditional Baloch needlework stitch pattern."
+msgstr "使用传统的俾路支刺绣针迹图案装饰网站上的每条渐变线、条形图和按钮（按钮、分隔线、徽章、暗模式切换、分页等）。"
+
+#: inc/customizer.php:122
+msgid "Embroidery Thread Color 1"
+msgstr "绣花线颜色1"
+
+#: inc/customizer.php:123
+msgid "Primary stitch/thread color (used for the dashed running-stitch line)."
+msgstr "主要针迹/线颜色（用于虚线连续针迹线）。"
+
+#: inc/customizer.php:136
+msgid "Embroidery Thread Color 2"
+msgstr "绣花线颜色2"
+
+#: inc/customizer.php:137
+msgid "Secondary stitch color (used for the small diamond motifs)."
+msgstr "辅助针迹颜色（用于小菱形图案）。"
+
+#: inc/customizer.php:146
+msgid "🔤 Typography & Fonts"
+msgstr "🔤 版式和字体"
+
+#: inc/customizer.php:157
+msgid "Primary Font (Body Text)"
+msgstr "主要字体（正文）"
+
+#: inc/customizer.php:172
+#: inc/customizer.php:209
+#: inc/customizer.php:246
+msgid "Custom Upload (see below)"
+msgstr "自定义上传（见下文）"
+
+#: inc/customizer.php:185
+msgid "Upload Custom Primary Font"
+msgstr "上传自定义主要字体"
+
+#: inc/customizer.php:186
+msgid "Upload a .woff2 file for body text. Select \"Custom Upload\" above to use."
+msgstr "上传 .woff2 文件作为正文。选择上面的“自定义上传”即可使用。"
+
+#: inc/customizer.php:197
+msgid "Heading Font"
+msgstr "标题字体"
+
+#: inc/customizer.php:222
+msgid "Upload Custom Heading Font"
+msgstr "上传自定义标题字体"
+
+#: inc/customizer.php:223
+msgid "Upload a .woff2 file for headings. Select \"Custom Upload\" above to use."
+msgstr "上传 .woff2 文件作为标题。选择上面的“自定义上传”即可使用。"
+
+#: inc/customizer.php:234
+msgid "RTL Font (Persian / Arabic / Balochi)"
+msgstr "RTL 字体（波斯语/阿拉伯语/俾路支语）"
+
+#: inc/customizer.php:235
+msgid "Select the font family for Persian, Balochi, Arabic, and other Right-to-Left (RTL) scripts."
+msgstr "选择波斯语、俾路支语、阿拉伯语和其他从右到左 (RTL) 脚本的字体系列。"
+
+#: inc/customizer.php:259
+msgid "Upload Custom RTL Font"
+msgstr "上传自定义 RTL 字体"
+
+#: inc/customizer.php:260
+msgid "Upload your custom font file (recommended: .woff2). Only works if \"Custom Upload\" is selected above."
+msgstr "上传您的自定义字体文件（推荐：.woff2）。仅当选择上面的“自定义上传”时才有效。"
+
+#: inc/customizer.php:269
+msgid "🚀 Advanced Core Features"
+msgstr "🚀 高级核心功能"
+
+#: inc/customizer.php:280
+msgid "Enable Animated Needlework Patterns"
+msgstr "启用动画针线图案"
+
+#: inc/customizer.php:281
+msgid "Check to activate slow, elegant stitch background scroll animations."
+msgstr "选中以激活缓慢、优雅的缝合背景滚动动画。"
+
+#: inc/customizer.php:294
+msgid "Background Pattern Style"
+msgstr "背景图案风格"
+
+#: inc/customizer.php:295
+msgid "Choose the geometric motif pattern used in section backgrounds (.balochi-pattern areas like Portfolio/Team, and optionally all sections/page)."
+msgstr "选择部分背景中使用的几何图案图案（.balochi 图案区域，如投资组合/团队，以及可选的所有部分/页面）。"
+
+#: inc/customizer.php:308
+msgid "Pattern Color Mode"
+msgstr "图案颜色模式"
+
+#: inc/customizer.php:309
+msgid "Theme Palette uses your theme primary/secondary colors. Switch to Custom to pick pattern colors manually."
+msgstr "主题调色板使用您的主题主色/辅色。切换到“自定义”以手动选择图案颜色。"
+
+#: inc/customizer.php:328
+msgid "Pattern Color 1"
+msgstr "图案颜色1"
+
+#: inc/customizer.php:329
+#: inc/customizer.php:344
+msgid "Used when Pattern Color Mode is Custom."
+msgstr "当图案颜色模式为自定义时使用。"
+
+#: inc/customizer.php:343
+msgid "Pattern Color 2"
+msgstr "图案颜色2"
+
+#: inc/customizer.php:358
+msgid "Pattern Opacity (%)"
+msgstr "图案不透明度 (%)"
+
+#: inc/customizer.php:359
+msgid "0 = invisible, 100 = fully visible. Default 15% (subtle, same as original)."
+msgstr "0 = 不可见，100 = 完全可见。默认 15%（微妙，与原始值相同）。"
+
+#: inc/customizer.php:375
+msgid "Pattern Size (px)"
+msgstr "图案尺寸（像素）"
+
+#: inc/customizer.php:376
+msgid "Controls pattern scale/spacing (10–300px)."
+msgstr "控制图案比例/间距 (10–300px)。"
+
+#: inc/customizer.php:392
+msgid "Pattern Animation Speed (seconds)"
+msgstr "图案动画速度（秒）"
+
+#: inc/customizer.php:393
+msgid "Lower = faster. Used when Animated Needlework Patterns is enabled."
+msgstr "更低=更快。当启用动画刺绣图案时使用。"
+
+#: inc/customizer.php:409
+msgid "Apply Pattern To"
+msgstr "将图案应用到"
+
+#: inc/customizer.php:410
+msgid "Where the selected pattern appears."
+msgstr "所选图案出现的位置。"
+
+#: inc/customizer.php:414
+msgid "Pattern Sections Only (Portfolio/Team/default)"
+msgstr "仅模式部分（投资组合/团队/默认）"
+
+#: inc/customizer.php:415
+msgid "All Homepage Sections"
+msgstr "所有主页部分"
+
+#: inc/customizer.php:416
+msgid "Whole Page Background"
+msgstr "整页背景"
+
+#: inc/customizer.php:431
+msgid "Enable Skeleton Shimmer Loading"
+msgstr "启用骷髅微光加载"
+
+#: inc/customizer.php:432
+msgid "Simulate highly optimized content block transitions on slow networks."
+msgstr "在慢速网络上模拟高度优化的内容块转换。"
+
+#: inc/customizer.php:441
+msgid "📌 Header Settings"
+msgstr "📌 标题设置"
+
+#: inc/customizer.php:452
+msgid "Header Center Display"
+msgstr "标题中心显示"
+
+#: inc/customizer.php:456
+msgid "Site Icon Only"
+msgstr "仅网站图标"
+
+#: inc/customizer.php:457
+msgid "Icon + Site Title"
+msgstr "图标 + 站点标题"
+
+#: inc/customizer.php:458
+msgid "Icon + Title + Description"
+msgstr "图标+标题+描述"
+
+#: inc/customizer.php:459
+msgid "Title Only (No Icon)"
+msgstr "仅标题（无图标）"
+
+#: inc/customizer.php:460
+msgid "Title + Description (No Icon)"
+msgstr "标题 + 描述（无图标）"
+
+#: inc/customizer.php:470
+msgid "Header Background Type"
+msgstr "标题背景类型"
+
+#: inc/customizer.php:474
+msgid "Default (Theme Background)"
+msgstr "默认（主题背景）"
+
+#: inc/customizer.php:475
+msgid "Solid Color"
+msgstr "纯色"
+
+#: inc/customizer.php:476
+msgid "Gradient"
+msgstr "坡度"
+
+#: inc/customizer.php:477
+msgid "Custom Image"
+msgstr "自定义图像"
+
+#: inc/customizer.php:490
+msgid "Header Background Image"
+msgstr "标题背景图片"
+
+#: inc/customizer.php:491
+msgid "Used when \"Custom Image\" is selected above."
+msgstr "当上面选择“自定义图像”时使用。"
+
+#: inc/customizer.php:505
+msgid "Header Image Overlay Color"
+msgstr "标题图像叠加颜色"
+
+#: inc/customizer.php:506
+msgid "A semi-transparent tint placed over the header image to keep the logo/menu readable."
+msgstr "标题图像上放置半透明色调，以保持徽标/菜单的可读性。"
+
+#: inc/customizer.php:520
+msgid "Header Background Color"
+msgstr "标题背景颜色"
+
+#: inc/customizer.php:521
+msgid "Used when \"Solid Color\" is selected."
+msgstr "选择“纯色”时使用。"
+
+#: inc/customizer.php:535
+msgid "Gradient Color 1"
+msgstr "渐变色1"
+
+#: inc/customizer.php:536
+msgid "Used when \"Gradient\" is selected."
+msgstr "选择“渐变”时使用。"
+
+#: inc/customizer.php:550
+msgid "Gradient Color 2"
+msgstr "渐变色2"
+
+#: inc/customizer.php:561
+msgid "Gradient Direction"
+msgstr "渐变方向"
+
+#: inc/customizer.php:565
+msgid "Top to Bottom"
+msgstr "从上到下"
+
+#: inc/customizer.php:566
+msgid "Left to Right"
+msgstr "从左到右"
+
+#: inc/customizer.php:567
+msgid "Diagonal (↘)"
+msgstr "对角线 (↘)"
+
+#: inc/customizer.php:568
+msgid "Bottom to Top"
+msgstr "从下到上"
+
+#: inc/customizer.php:569
+msgid "Right to Left"
+msgstr "从右到左"
+
+#: inc/customizer.php:570
+msgid "Diagonal (↗)"
+msgstr "对角线 (↗)"
+
+#: inc/customizer.php:578
+msgid "🖼️ Hero Slider"
+msgstr "🖼️ 英雄滑块"
+
+#: inc/customizer.php:590
+msgid "Slider Height"
+msgstr "滑块高度"
+
+#: inc/customizer.php:591
+msgid "Choose a preset height for the hero slider (responsive and easy to use)."
+msgstr "选择英雄滑块的预设高度（响应灵敏且易于使用）。"
+
+#: inc/customizer.php:595
+msgid "Tiny — 120px"
+msgstr "很小——120px"
+
+#: inc/customizer.php:596
+msgid "Very Small — 180px"
+msgstr "非常小——180px"
+
+#: inc/customizer.php:597
+msgid "Small Fixed — 240px"
+msgstr "小固定 — 240px"
+
+#: inc/customizer.php:598
+msgid "Compact — 300px"
+msgstr "紧凑型 — 300px"
+
+#: inc/customizer.php:599
+msgid "Narrow — 360px"
+msgstr "窄 — 360px"
+
+#: inc/customizer.php:600
+msgid "Slim — 20% of screen"
+msgstr "纤薄——占屏幕的 20%"
+
+#: inc/customizer.php:601
+msgid "Short — 25% of screen"
+msgstr "短 - 屏幕的 25%"
+
+#: inc/customizer.php:602
+msgid "Mini — 30% of screen"
+msgstr "迷你型 — 屏幕的 30%"
+
+#: inc/customizer.php:603
+msgid "Small — 35% of screen"
+msgstr "小 — 屏幕的 35%"
+
+#: inc/customizer.php:604
+msgid "Medium-Small — 40% of screen"
+msgstr "中小 — 屏幕的 40%"
+
+#: inc/customizer.php:605
+msgid "Medium — 50% of screen"
+msgstr "中 — 屏幕的 50%"
+
+#: inc/customizer.php:606
+msgid "Default — 55% of screen"
+msgstr "默认 — 屏幕的 55%"
+
+#: inc/customizer.php:607
+msgid "Large — 65% of screen"
+msgstr "大 — 屏幕的 65%"
+
+#: inc/customizer.php:608
+msgid "Extra Large — 75% of screen"
+msgstr "超大 — 屏幕的 75%"
+
+#: inc/customizer.php:609
+msgid "Full Screen — 100% of screen"
+msgstr "全屏 — 100% 的屏幕"
+
+#: inc/customizer.php:610
+msgid "Fixed — 400 pixels"
+msgstr "固定 — 400 像素"
+
+#: inc/customizer.php:611
+msgid "Fixed — 500 pixels"
+msgstr "固定 — 500 像素"
+
+#: inc/customizer.php:612
+msgid "Fixed — 600 pixels"
+msgstr "固定 — 600 像素"
+
+#: inc/customizer.php:613
+msgid "Fixed — 700 pixels"
+msgstr "固定 — 700 像素"
+
+#: inc/customizer.php:624
+msgid "🎬 Slide Transition Effect"
+msgstr "🎬 幻灯片切换效果"
+
+#: inc/customizer.php:625
+msgid "Choose how slides change. You can preview the selected effect in the Customizer."
+msgstr "选择幻灯片的更改方式。您可以在定制器中预览所选效果。"
+
+#: inc/customizer.php:629
+msgid "Fade (classic)"
+msgstr "淡出（经典）"
+
+#: inc/customizer.php:630
+msgid "Slide Horizontal"
+msgstr "水平滑动"
+
+#: inc/customizer.php:631
+msgid "Slide Vertical"
+msgstr "垂直滑动"
+
+#: inc/customizer.php:632
+msgid "Zoom"
+msgstr "变焦"
+
+#: inc/customizer.php:633
+msgid "Book / Page Flip"
+msgstr "书籍/翻页"
+
+#: inc/customizer.php:634
+msgid "Cube 3D"
+msgstr "立方体3D"
+
+#: inc/customizer.php:635
+msgid "Cards"
+msgstr "卡片"
+
+#: inc/customizer.php:636
+msgid "Coverflow"
+msgstr "盖弗流"
+
+#: inc/customizer.php:637
+msgid "Parallax"
+msgstr "视差"
+
+#: inc/customizer.php:638
+msgid "Ken Burns + Fade"
+msgstr "肯·伯恩斯 + Fade"
+
+#: inc/customizer.php:648
+msgid "⏱️ Transition Speed (ms)"
+msgstr "⏱️ 转换速度（毫秒）"
+
+#: inc/customizer.php:649
+msgid "How fast the slide transition animation runs. Lower = faster."
+msgstr "幻灯片过渡动画运行的速度有多快。更低=更快。"
+
+#: inc/customizer.php:665
+msgid "▶️ Auto Play Slides"
+msgstr "▶️ 自动播放幻灯片"
+
+#: inc/customizer.php:676
+msgid "⏳ Auto Play Delay (ms)"
+msgstr "⏳ 自动播放延迟（毫秒）"
+
+#: inc/customizer.php:677
+msgid "How long each slide stays before switching (when Auto Play is on)."
+msgstr "每张幻灯片在切换前停留的时间（当自动播放打开时）。"
+
+#: inc/customizer.php:696
+msgid "🎨 Text Overlay Color"
+msgstr "🎨 文本叠加颜色"
+
+#: inc/customizer.php:697
+msgid "The gradient color behind the slide title/excerpt. Default is black; try your brand color for a tinted look."
+msgstr "幻灯片标题/摘录后面的渐变颜色。默认为黑色；尝试您的品牌颜色以获得有色外观。"
+
+#: inc/customizer.php:707
+msgid "🌫️ Text Overlay Strength (%)"
+msgstr "🌫️ 文字叠加强度 (%)"
+
+#: inc/customizer.php:708
+msgid "0 = fully transparent (no band at all), 100 = solid color. Default 80. Fine-tune freely — the title text shadow keeps text readable at low values."
+msgstr "0 = 完全透明（根本没有条带），100 = 纯色。默认 80。自由微调 - 标题文本阴影使文本在较低值下可读。"
+
+#: inc/customizer.php:724
+msgid "Slider Source"
+msgstr "滑块源"
+
+#: inc/customizer.php:728
+msgid "Recent Posts (with featured image)"
+msgstr "最近的帖子（带有特色图片）"
+
+#: inc/customizer.php:729
+msgid "Custom Selected Posts/Pages"
+msgstr "自定义选定的帖子/页面"
+
+#: inc/customizer.php:739
+msgid "Number of Slides (Recent)"
+msgstr "幻灯片数量（最新）"
+
+#: inc/customizer.php:740
+msgid "Max 7 slides."
+msgstr "最多 7 张幻灯片。"
+
+#: inc/customizer.php:756
+msgid "— Select a Post or Page —"
+msgstr "— 选择帖子或页面 —"
+
+#: inc/customizer.php:771
+msgid " (Page)"
+msgstr "（页码）"
+
+#: inc/customizer.php:778
+msgid "Slide %d — Choose Post/Page"
+msgstr "幻灯片 %d — 选择帖子/页面"
+
+#: inc/customizer.php:781
+msgid "Select any published post or page. Posts with featured images are preferred. ★ means it has an image."
+msgstr "选择任何已发布的帖子或页面。带有特色图片的帖子是首选。 ★ 表示有图像。"
+
+#: inc/customizer.php:792
+msgid "🛍️ Shop Showcase (WooCommerce)"
+msgstr "🛍️ 商店展示 (WooCommerce)"
+
+#: inc/customizer.php:800
+#: template-parts/section-shop.php:128
+msgid "Premium Marketplace"
+msgstr "优质市场"
+
+#: inc/customizer.php:801
+#: template-parts/section-shop.php:129
+msgid "Artisanal Collections"
+msgstr "手工收藏品"
+
+#: inc/customizer.php:802
+msgid "Explore hand-embroidered apparel, authentic Baloch crafts, and modern designer goods made with exquisite attention to detail."
+msgstr "探索手工刺绣服装、正宗的俾路支工艺品以及注重细节的现代设计师商品。"
+
+#: inc/customizer.php:811
+msgid "Product Display Style"
+msgstr "产品展示风格"
+
+#: inc/customizer.php:815
+msgid "Grid Layout (Cards)"
+msgstr "网格布局（卡片）"
+
+#: inc/customizer.php:816
+msgid "Horizontal Scrollable Slider (RTL / LTR friendly)"
+msgstr "水平滚动滑块（RTL / LTR 友好）"
+
+#: inc/customizer.php:817
+msgid "Single Large Card + Navigation Buttons"
+msgstr "单张大卡+导航按钮"
+
+#: inc/customizer.php:819
+msgid "Choose the main display. All layouts pull real product data (image, price, discount, rating)."
+msgstr "选择主显示。所有布局均提取真实的产品数据（图像、价格、折扣、评级）。"
+
+#: inc/customizer.php:828
+msgid "Product Showcase Filter"
+msgstr "产品展示过滤器"
+
+#: inc/customizer.php:832
+msgid "New Arrivals / Recent Products"
+msgstr "新品上市/近期产品"
+
+#: inc/customizer.php:833
+msgid "On Sale (Discounted Products)"
+msgstr "特价（折扣产品）"
+
+#: inc/customizer.php:834
+msgid "Featured Products (Recommended)"
+msgstr "特色产品（推荐）"
+
+#: inc/customizer.php:835
+msgid "Best Selling / Popular Products"
+msgstr "最畅销/热门产品"
+
+#: inc/customizer.php:845
+msgid "Number of Products to Show"
+msgstr "展示产品数量"
+
+#: inc/customizer.php:852
+msgid "— None / Empty —"
+msgstr "— 无/空 —"
+
+#: inc/customizer.php:867
+msgid "Custom Product %d"
+msgstr "定制产品%d"
+
+#: inc/customizer.php:868
+msgid "Select a product for this card position."
+msgstr "选择适合该卡位置的产品。"
+
+#: inc/customizer.php:882
+msgid "Discount Badge Style"
+msgstr "折扣徽章样式"
+
+#: inc/customizer.php:883
+msgid "Choose the discount badge shape/style shown on sale products."
+msgstr "选择促销产品上显示的折扣徽章形状/样式。"
+
+#: inc/customizer.php:887
+msgid "Bookmark (Current)"
+msgstr "书签（当前）"
+
+#: inc/customizer.php:888
+msgid "Diagonal Corner Ribbon"
+msgstr "对角丝带"
+
+#: inc/customizer.php:889
+msgid "Round Seal"
+msgstr "圆形密封件"
+
+#: inc/customizer.php:890
+msgid "Hang Tag"
+msgstr "吊牌"
+
+#: inc/customizer.php:891
+msgid "Starburst Sticker"
+msgstr "星爆贴纸"
+
+#: inc/customizer.php:892
+msgid "Pill Badge"
+msgstr "药丸徽章"
+
+#: inc/customizer.php:893
+msgid "Folded Corner"
+msgstr "折角"
+
+#: inc/customizer.php:894
+msgid "Ticket / Coupon"
+msgstr "门票/优惠券"
+
+#: inc/customizer.php:895
+msgid "Shield Badge"
+msgstr "盾牌徽章"
+
+#: inc/customizer.php:896
+msgid "Hanging Flag"
+msgstr "悬挂旗帜"
+
+#: inc/customizer.php:897
+msgid "Rosette / Medal"
+msgstr "花环/奖章"
+
+#: inc/customizer.php:907
+msgid "Discount Badge Position"
+msgstr "折扣徽章位置"
+
+#: inc/customizer.php:911
+msgid "Top Right"
+msgstr "右上"
+
+#: inc/customizer.php:912
+msgid "Top Left"
+msgstr "左上"
+
+#: inc/customizer.php:922
+msgid "Discount Badge Size (px)"
+msgstr "折扣徽章尺寸（像素）"
+
+#: inc/customizer.php:923
+msgid "Controls the badge size. Recommended: 40–80."
+msgstr "控制徽章大小。建议：40–80。"
+
+#: inc/customizer.php:935
+msgid "Discount Badge Color"
+msgstr "折扣徽章颜色"
+
+#: inc/customizer.php:945
+msgid "Discount Badge Text Color"
+msgstr "折扣徽章文字颜色"
+
+#: inc/customizer.php:955
+msgid "Discount Badge Accent Color"
+msgstr "折扣徽章强调色"
+
+#: inc/customizer.php:960
+msgid "Product Cards"
+msgstr "产品卡"
+
+#: inc/customizer.php:966
+msgid "📝 Blog Section"
+msgstr "📝 博客部分"
+
+#: inc/customizer.php:972
+msgid "Latest Insights"
+msgstr "最新见解"
+
+#: inc/customizer.php:973
+msgid "From the Studio"
+msgstr "来自工作室"
+
+#: inc/customizer.php:974
+msgid "Stories, tutorials, and inspiration from the world of Balochi art and modern design."
+msgstr "来自俾路支艺术和现代设计世界的故事、教程和灵感。"
+
+#: inc/customizer.php:983
+msgid "Show Section Badge"
+msgstr "显示部分徽章"
+
+#: inc/customizer.php:994
+msgid "Show Section Title"
+msgstr "显示章节标题"
+
+#: inc/customizer.php:1008
+msgid "\"Read More\" Button Text"
+msgstr "“阅读更多”按钮文本"
+
+#: inc/customizer.php:1020
+msgid "Show Featured Image"
+msgstr "显示特色图片"
+
+#: inc/customizer.php:1030
+msgid "Show Date Badge on Image"
+msgstr "在图像上显示日期徽章"
+
+#: inc/customizer.php:1040
+msgid "Show Author Name"
+msgstr "显示作者姓名"
+
+#: inc/customizer.php:1050
+msgid "Show Comment Count"
+msgstr "显示评论数"
+
+#: inc/customizer.php:1060
+msgid "Show Category Badge"
+msgstr "显示类别徽章"
+
+#: inc/customizer.php:1070
+msgid "Show Post Excerpt"
+msgstr "显示帖子摘录"
+
+#: inc/customizer.php:1080
+msgid "Show \"Read More\" Button"
+msgstr "显示“阅读更多”按钮"
+
+#: inc/customizer.php:1086
+msgid "Post Cards"
+msgstr "明信片"
+
+#: inc/customizer.php:1089
+#: template-parts/content-single.php:120
+msgid "Related Posts"
+msgstr "相关帖子"
+
+#: inc/customizer.php:1097
+msgid "📊 Blog Pagination Mode"
+msgstr "📊 博客分页模式"
+
+#: inc/customizer.php:1098
+msgid "Choose how visitors browse more posts in the blog section. \"Numbered\" is the standard WordPress way and needs no extra page — older posts are reachable at /page/2/, /page/3/ and so on."
+msgstr "选择访问者浏览博客部分中更多帖子的方式。 “编号”是标准的 WordPress 方式，不需要额外的页面 - 旧的帖子可以在 /page/2/、/page/3/ 等处访问。"
+
+#: inc/customizer.php:1102
+msgid "🔢 Numbered — Standard WordPress pagination on the front page (no extra page needed)"
+msgstr "🔢 Numbered — 首页上的标准 WordPress 分页（不需要额外的页面）"
+
+#: inc/customizer.php:1103
+msgid "🔗 Archive Link — Button links to the blog archive page (requires a Posts page in Settings → Reading)"
+msgstr "🔗 存档链接 — 指向博客存档页面的按钮链接（需要设置 → 阅读中的帖子页面）"
+
+#: inc/customizer.php:1104
+msgid "⚡ Load More — AJAX button loads more posts inline (no page refresh)"
+msgstr "⚡ 加载更多 — AJAX 按钮加载更多内联帖子（无页面刷新）"
+
+#: inc/customizer.php:1115
+msgid "Show \"View All Posts\" Link"
+msgstr "显示“查看所有帖子”链接"
+
+#: inc/customizer.php:1116
+msgid "Links to the blog archive page. Go to Settings → Reading and set a \"Posts page\" to configure the blog URL. A \"Blog\" page is created automatically on theme activation."
+msgstr "博客存档页面的链接。进入设置→阅读并设置“帖子页面”以配置博客 URL。主题激活时会自动创建“博客”页面。"
+
+#: inc/customizer.php:1124
+#: template-parts/section-blog.php:48
+msgid "View All Posts"
+msgstr "查看所有帖子"
+
+#: inc/customizer.php:1128
+msgid "\"View All Posts\" Link Text"
+msgstr "“查看所有帖子”链接文本"
+
+#: inc/customizer.php:1138
+#: template-parts/section-blog.php:63
+msgid "Load More Posts"
+msgstr "加载更多帖子"
+
+#: inc/customizer.php:1142
+msgid "\"Load More\" Button Text"
+msgstr "“加载更多”按钮文本"
+
+#: inc/customizer.php:1148
+#: template-parts/section-blog.php:64
+msgid "Loading..."
+msgstr "正在加载..."
+
+#: inc/customizer.php:1152
+msgid "\"Loading\" Text"
+msgstr "“正在加载”文本"
+
+#: inc/customizer.php:1158
+#: template-parts/section-blog.php:65
+msgid "No more posts to show"
+msgstr "没有更多帖子可显示"
+
+#: inc/customizer.php:1162
+msgid "\"No More Posts\" Message"
+msgstr "“没有更多帖子”消息"
+
+#: inc/customizer.php:1163
+msgid "Shown when all posts are loaded. An archive link appears below."
+msgstr "所有帖子加载完毕后显示。下面出现一个存档链接。"
+
+#: inc/customizer.php:1172
+msgid "🖼️ Portfolio Section"
+msgstr "🖼️ 投资组合部分"
+
+#: inc/customizer.php:1180
+msgid "Our Work"
+msgstr "我们的工作"
+
+#: inc/customizer.php:1181
+msgid "Masterpieces & Projects"
+msgstr "杰作与项目"
+
+#: inc/customizer.php:1182
+msgid "A curated selection of our finest handcrafted work and creative collaborations."
+msgstr "我们精选了我们最好的手工作品和创意合作作品。"
+
+#: inc/customizer.php:1191
+#: inc/customizer.php:1485
+#: inc/customizer.php:1713
+msgid "Layout Style"
+msgstr "布局风格"
+
+#: inc/customizer.php:1195
+#: inc/customizer.php:1717
+msgid "Grid (Cards)"
+msgstr "网格（卡片）"
+
+#: inc/customizer.php:1196
+msgid "Masonry (Pinterest-style)"
+msgstr "砌体（Pinterest 风格）"
+
+#: inc/customizer.php:1197
+#: inc/customizer.php:1490
+msgid "Horizontal Slider"
+msgstr "水平滑块"
+
+#: inc/customizer.php:1207
+#: inc/customizer.php:1501
+#: inc/customizer.php:1728
+msgid "Grid Columns"
+msgstr "网格列"
+
+#: inc/customizer.php:1211
+#: inc/customizer.php:1505
+#: inc/customizer.php:1732
+msgid "2 Columns"
+msgstr "2 列"
+
+#: inc/customizer.php:1212
+#: inc/customizer.php:1506
+#: inc/customizer.php:1733
+msgid "3 Columns (Default)"
+msgstr "3 列（默认）"
+
+#: inc/customizer.php:1213
+#: inc/customizer.php:1507
+#: inc/customizer.php:1734
+msgid "4 Columns"
+msgstr "4 列"
+
+#: inc/customizer.php:1223
+msgid "Number of Projects to Show"
+msgstr "展示项目数量"
+
+#: inc/customizer.php:1235
+msgid "Show Category Filter Tabs"
+msgstr "显示类别过滤器选项卡"
+
+#: inc/customizer.php:1236
+msgid "Display filter tabs to let visitors filter projects by category."
+msgstr "显示过滤器选项卡，让访问者按类别过滤项目。"
+
+#: inc/customizer.php:1247
+msgid "Show Hover Overlay on Cards"
+msgstr "在卡片上显示悬停叠加"
+
+#: inc/customizer.php:1248
+msgid "Show title/category overlay on card hover."
+msgstr "在卡片悬停时显示标题/类别叠加。"
+
+#: inc/customizer.php:1259
+msgid "Show \"View All\" Button"
+msgstr "显示“查看全部”按钮"
+
+#: inc/customizer.php:1266
+#: template-parts/section-portfolio.php:30
+msgid "View All Projects"
+msgstr "查看所有项目"
+
+#: inc/customizer.php:1270
+msgid "\"View All\" Button Text"
+msgstr "“查看全部”按钮文本"
+
+#: inc/customizer.php:1281
+msgid "\"View All\" Button URL"
+msgstr "“查看全部”按钮 URL"
+
+#: inc/customizer.php:1282
+msgid "Link for the View All button. Leave empty to use the portfolio page URL."
+msgstr "“查看全部”按钮的链接。留空以使用投资组合页面 URL。"
+
+#: inc/customizer.php:1296
+#: inc/customizer.php:1586
+#: inc/customizer.php:1747
+msgid "Section Background Color"
+msgstr "部分背景颜色"
+
+#: inc/customizer.php:1297
+msgid "Custom background color for the portfolio section. Leave empty to use the theme default."
+msgstr "投资组合部分的自定义背景颜色。留空以使用默认主题。"
+
+#: inc/customizer.php:1308
+#: inc/customizer.php:1517
+#: inc/customizer.php:2498
+msgid "Card Style"
+msgstr "卡片样式"
+
+#: inc/customizer.php:1312
+#: inc/customizer.php:1521
+msgid "Shadow Card (Elevated)"
+msgstr "暗影卡（高位）"
+
+#: inc/customizer.php:1313
+#: inc/customizer.php:1522
+msgid "Bordered Card"
+msgstr "边框卡"
+
+#: inc/customizer.php:1314
+msgid "Flat (No border/shadow)"
+msgstr "平面（无边框/阴影）"
+
+#: inc/customizer.php:1315
+#: inc/customizer.php:1524
+msgid "Glass Effect"
+msgstr "玻璃效果"
+
+#: inc/customizer.php:1325
+msgid "Image Aspect Ratio"
+msgstr "图像长宽比"
+
+#: inc/customizer.php:1329
+msgid "Square (1:1)"
+msgstr "正方形 (1:1)"
+
+#: inc/customizer.php:1330
+msgid "Landscape (4:3) — Default"
+msgstr "风景 (4:3) — 默认"
+
+#: inc/customizer.php:1331
+msgid "Widescreen (16:9)"
+msgstr "宽屏 (16:9)"
+
+#: inc/customizer.php:1332
+msgid "Portrait (3:4)"
+msgstr "肖像 (3:4)"
+
+#: inc/customizer.php:1342
+msgid "Show Project Title on Card"
+msgstr "在卡片上显示项目名称"
+
+#: inc/customizer.php:1353
+msgid "Show Project Category/Tag on Card"
+msgstr "在卡上显示项目类别/标签"
+
+#: inc/customizer.php:1364
+msgid "Show Project Excerpt/Description"
+msgstr "显示项目摘录/描述"
+
+#: inc/customizer.php:1377
+msgid "Portfolio Content Source"
+msgstr "作品集内容来源"
+
+#: inc/customizer.php:1378
+msgid "Choose \"Custom Items (Standalone)\" to define your own projects below — fully independent of WordPress posts. Choose \"WordPress Posts\" only if you want to pull published posts automatically."
+msgstr "选择“自定义项目（独立）”来定义您自己的项目 - 完全独立于 WordPress 帖子。仅当您想自动提取已发布的帖子时，才选择“WordPress 帖子”。"
+
+#: inc/customizer.php:1382
+msgid "✅ Custom Items — Defined Below (Standalone, Recommended)"
+msgstr "✅ 自定义项目 - 定义如下（独立，推荐）"
+
+#: inc/customizer.php:1383
+msgid "WordPress Posts (auto-pull published posts with featured image)"
+msgstr "WordPress 帖子（自动提取带有特色图像的已发布帖子）"
+
+#: inc/customizer.php:1395
+msgid "Item %d — Title"
+msgstr "Item %d — Title"
+
+#: inc/customizer.php:1406
+msgid "Item %d — Category / Tag"
+msgstr "Item %d — Category / Tag"
+
+#: inc/customizer.php:1417
+msgid "Item %d — Short Description"
+msgstr "Item %d — Short Description"
+
+#: inc/customizer.php:1431
+msgid "Item %d — Image"
+msgstr "Item %d — Image"
+
+#: inc/customizer.php:1442
+msgid "Item %d — Link URL"
+msgstr "Item %d — Link URL"
+
+#: inc/customizer.php:1453
+msgid "Item %d — Open Link in New Tab"
+msgstr "Item %d — Open Link in New Tab"
+
+#: inc/customizer.php:1460
+msgid "Project Cards"
+msgstr "Project Cards"
+
+#: inc/customizer.php:1466
+msgid "👥 Team Section"
+msgstr "👥 团队部分"
+
+#: inc/customizer.php:1474
+#: template-parts/section-team.php:83
+msgid "The Artisans"
+msgstr "The Artisans"
+
+#: inc/customizer.php:1475
+#: template-parts/section-team.php:84
+msgid "Meet Our Masters"
+msgstr "Meet Our Masters"
+
+#: inc/customizer.php:1476
+#: template-parts/section-team.php:85
+msgid "Talented craftspeople and designers behind every stitch and creation."
+msgstr "每一个缝线和创作背后都有才华横溢的工匠和设计师。"
+
+#: inc/customizer.php:1489
+msgid "Grid Cards"
+msgstr "Grid Cards"
+
+#: inc/customizer.php:1491
+msgid "List (Photo + Info)"
+msgstr "List (Photo + Info)"
+
+#: inc/customizer.php:1523
+msgid "Flat (Minimal)"
+msgstr "Flat (Minimal)"
+
+#: inc/customizer.php:1534
+msgid "Photo Shape"
+msgstr "Photo Shape"
+
+#: inc/customizer.php:1538
+msgid "Circle"
+msgstr "圆"
+
+#: inc/customizer.php:1539
+msgid "Square"
+msgstr "广场"
+
+#: inc/customizer.php:1540
+msgid "Rounded Rectangle"
+msgstr "Rounded Rectangle"
+
+#: inc/customizer.php:1550
+msgid "Show Role / Position"
+msgstr "Show Role / Position"
+
+#: inc/customizer.php:1561
+msgid "Show Short Bio"
+msgstr "Show Short Bio"
+
+#: inc/customizer.php:1572
+msgid "Show Social Links on Cards"
+msgstr "在卡片上显示社交链接"
+
+#: inc/customizer.php:1587
+msgid "Custom background color for the team section. Leave empty for theme default."
+msgstr "团队部分的自定义背景颜色。将主题默认留空。"
+
+#: inc/customizer.php:1600
+msgid "Member %d — Name"
+msgstr "成员 %d — 姓名"
+
+#: inc/customizer.php:1611
+msgid "Member %d — Role / Position"
+msgstr "成员 %d — 角色/职位"
+
+#: inc/customizer.php:1622
+msgid "Member %d — Short Bio"
+msgstr "Member %d — Short Bio"
+
+#: inc/customizer.php:1636
+msgid "Member %d — Photo"
+msgstr "Member %d — Photo"
+
+#: inc/customizer.php:1647
+msgid "Member %d — Twitter URL"
+msgstr "成员 %d — Twitter URL"
+
+#: inc/customizer.php:1658
+msgid "Member %d — LinkedIn URL"
+msgstr "会员 %d — LinkedIn URL"
+
+#: inc/customizer.php:1669
+msgid "Member %d — Instagram URL"
+msgstr "会员 %d — Instagram 网址"
+
+#: inc/customizer.php:1680
+msgid "Member %d — Profile/Portfolio URL"
+msgstr "成员 %d — 个人资料/作品集 URL"
+
+#: inc/customizer.php:1681
+msgid "Leave empty to make the card non-clickable."
+msgstr "留空以使该卡不可点击。"
+
+#: inc/customizer.php:1694
+msgid "📚 Resources Section"
+msgstr "📚 Resources Section"
+
+#: inc/customizer.php:1702
+msgid "Learn & Grow"
+msgstr "学习与成长"
+
+#: inc/customizer.php:1703
+msgid "Free Guides & Downloads"
+msgstr "Free Guides & Downloads"
+
+#: inc/customizer.php:1704
+msgid "Free tutorials, templates, and downloadable resources to help you master traditional and modern techniques."
+msgstr "免费教程、模板和可下载资源可帮助您掌握传统和现代技术。"
+
+#: inc/customizer.php:1718
+msgid "List (Icon + Text)"
+msgstr "List (Icon + Text)"
+
+#: inc/customizer.php:1748
+msgid "Leave empty for theme default."
+msgstr "将主题默认留空。"
+
+#: inc/customizer.php:1759
+msgid "Show Download/Link Button on Cards"
+msgstr "在卡片上显示下载/链接按钮"
+
+#: inc/customizer.php:1766
+#: template-parts/section-resources.php:22
+msgid "Read Documentation"
+msgstr "阅读文档"
+
+#: inc/customizer.php:1770
+msgid "Default Button Text"
+msgstr "默认按钮文本"
+
+#: inc/customizer.php:1771
+msgid "Used as the button label unless overridden per item."
+msgstr "用作按钮标签，除非每个项目都被覆盖。"
+
+#: inc/customizer.php:1784
+msgid "Resource %d — Title"
+msgstr "资源 %d — 标题"
+
+#: inc/customizer.php:1795
+msgid "Resource %d — Description"
+msgstr "资源 %d — 描述"
+
+#: inc/customizer.php:1806
+msgid "Resource %d — Icon"
+msgstr "资源 %d — 图标"
+
+#: inc/customizer.php:1810
+msgid "📖 Book"
+msgstr "📖 书"
+
+#: inc/customizer.php:1811
+msgid "💻 Code"
+msgstr "💻 代码"
+
+#: inc/customizer.php:1812
+msgid "🗂️ Layout"
+msgstr "🗂️布局"
+
+#: inc/customizer.php:1813
+msgid "🛡️ Shield"
+msgstr "🛡️盾牌"
+
+#: inc/customizer.php:1814
+msgid "⚡ Zap"
+msgstr "⚡ 电击"
+
+#: inc/customizer.php:1815
+msgid "🌐 Globe"
+msgstr "🌐 地球仪"
+
+#: inc/customizer.php:1816
+msgid "🖥️ CPU"
+msgstr "🖥️CPU"
+
+#: inc/customizer.php:1817
+msgid "❤️ Heart"
+msgstr "❤️ 心"
+
+#: inc/customizer.php:1818
+msgid "⭐ Star"
+msgstr "⭐ 星星"
+
+#: inc/customizer.php:1819
+msgid "📄 File"
+msgstr "📄 文件"
+
+#: inc/customizer.php:1820
+msgid "🎬 Video"
+msgstr "🎬 视频"
+
+#: inc/customizer.php:1821
+msgid "🎵 Music"
+msgstr "🎵 音乐"
+
+#: inc/customizer.php:1831
+msgid "Resource %d — Link URL"
+msgstr "资源 %d — 链接 URL"
+
+#: inc/customizer.php:1842
+msgid "Resource %d — Button Text (optional override)"
+msgstr "资源 %d — 按钮文本（可选覆盖）"
+
+#: inc/customizer.php:1843
+msgid "Leave empty to use the default button text above."
+msgstr "留空以使用上面的默认按钮文本。"
+
+#: inc/customizer.php:1854
+msgid "Resource %d — Open in New Tab"
+msgstr "资源 %d — 在新选项卡中打开"
+
+#: inc/customizer.php:1861
+msgid "Resource Cards"
+msgstr "资源卡"
+
+#: inc/customizer.php:1867
+msgid "💬 Community Section"
+msgstr "💬 社区部分"
+
+#: inc/customizer.php:1874
+#: inc/customizer.php:2081
+#: template-parts/section-forum.php:22
+msgid "Join the Circle"
+msgstr "加入圈子"
+
+#: inc/customizer.php:1875
+#: template-parts/section-forum.php:23
+msgid "Community Hub"
+msgstr "社区中心"
+
+#: inc/customizer.php:1876
+#: template-parts/section-forum.php:24
+msgid "Connect with fellow artisans, ask questions, and share your creations."
+msgstr "与其他工匠联系、提出问题并分享您的创作。"
+
+#: inc/customizer.php:1885
+msgid "Display Mode"
+msgstr "显示模式"
+
+#: inc/customizer.php:1889
+msgid "Latest Topics (List)"
+msgstr "最新主题（列表）"
+
+#: inc/customizer.php:1890
+msgid "Forum Categories Grid"
+msgstr "论坛类别网格"
+
+#: inc/customizer.php:1891
+msgid "Featured Discussions + Topics"
+msgstr "特色讨论 + 主题"
+
+#: inc/customizer.php:1892
+msgid "Live Stats + Quick Actions"
+msgstr "实时统计 + 快速操作"
+
+#: inc/customizer.php:1893
+msgid "Call to Action + Statistics"
+msgstr "号召性用语 + 统计数据"
+
+#: inc/customizer.php:1903
+msgid "Number of Topics / Items"
+msgstr "主题/项目数量"
+
+#: inc/customizer.php:1915
+msgid "Show Community Statistics"
+msgstr "显示社区统计数据"
+
+#: inc/customizer.php:1926
+msgid "Show Button 1"
+msgstr "显示按钮 1"
+
+#: inc/customizer.php:1932
+#: template-parts/section-forum.php:28
+msgid "Ask a Question"
+msgstr "问一个问题"
+
+#: inc/customizer.php:1936
+msgid "Button 1 — Text"
+msgstr "按钮 1 — 文本"
+
+#: inc/customizer.php:1946
+msgid "Button 1 — Link URL"
+msgstr "按钮 1 — 链接 URL"
+
+#: inc/customizer.php:1947
+msgid "Set the URL this button points to. Leave # to use the forum archive link."
+msgstr "设置该按钮指向的 URL。留下#以使用论坛存档链接。"
+
+#: inc/customizer.php:1957
+msgid "Button 1 — Open in New Tab"
+msgstr "按钮 1 — 在新选项卡中打开"
+
+#: inc/customizer.php:1968
+msgid "Show Button 2"
+msgstr "显示按钮 2"
+
+#: inc/customizer.php:1974
+#: template-parts/section-forum.php:33
+msgid "Share Your Pattern"
+msgstr "分享你的模式"
+
+#: inc/customizer.php:1978
+msgid "Button 2 — Text"
+msgstr "按钮 2 — 文本"
+
+#: inc/customizer.php:1988
+msgid "Button 2 — Link URL"
+msgstr "按钮 2 — 链接 URL"
+
+#: inc/customizer.php:1998
+msgid "Button 2 — Open in New Tab"
+msgstr "按钮 2 — 在新选项卡中打开"
+
+#: inc/customizer.php:2009
+msgid "Show Button 3"
+msgstr "显示按钮 3"
+
+#: inc/customizer.php:2015
+#: template-parts/section-forum.php:38
+msgid "Join Workshop"
+msgstr "加入工作坊"
+
+#: inc/customizer.php:2019
+msgid "Button 3 — Text"
+msgstr "按钮 3 — 文本"
+
+#: inc/customizer.php:2029
+msgid "Button 3 — Link URL"
+msgstr "按钮 3 — 链接 URL"
+
+#: inc/customizer.php:2039
+msgid "Button 3 — Open in New Tab"
+msgstr "按钮 3 — 在新选项卡中打开"
+
+#: inc/customizer.php:2046
+#: template-parts/section-forum.php:42
+msgid "Visit Full Community Forums →"
+msgstr "访问完整社区论坛 →"
+
+#: inc/customizer.php:2050
+msgid "Visit Full Forums — Link Text"
+msgstr "访问完整论坛 — 链接文本"
+
+#: inc/customizer.php:2053
+msgid "Text shown at the bottom of most modes to link to full forums."
+msgstr "大多数模式底部显示的文本可链接到完整论坛。"
+
+#: inc/customizer.php:2062
+msgid "Visit Full Forums — Link URL"
+msgstr "访问完整论坛 — 链接 URL"
+
+#: inc/customizer.php:2063
+msgid "Leave # to auto-link to bbPress forum archive."
+msgstr "保留 # 以自动链接到 bbPress 论坛存档。"
+
+#: inc/customizer.php:2069
+msgid "Forum Cards"
+msgstr "论坛卡"
+
+#: inc/customizer.php:2075
+msgid "👥 Community Members"
+msgstr "👥 社区成员"
+
+#: inc/customizer.php:2082
+#: template-parts/section-members.php:19
+msgid "Our Community"
+msgstr "我们的社区"
+
+#: inc/customizer.php:2083
+#: template-parts/section-members.php:105
+msgid "Meet some of the passionate artisans and creators in our growing community."
+msgstr "在我们不断发展的社区中认识一些充满热情的工匠和创造者。"
+
+#: inc/customizer.php:2091
+msgid "Number of Members to Show"
+msgstr "显示的成员数量"
+
+#: inc/customizer.php:2104
+msgid "✉️ Newsletter Section"
+msgstr "✉️时事通讯部分"
+
+#: inc/customizer.php:2111
+#: template-parts/section-newsletter.php:17
+msgid "Stay Connected"
+msgstr "保持联系"
+
+#: inc/customizer.php:2112
+msgid "Join Our Circle"
+msgstr "加入我们的圈子"
+
+#: inc/customizer.php:2113
+msgid "Get monthly inspiration, new patterns, exclusive discounts, and early access to new collections."
+msgstr "获取每月灵感、新图案、独家折扣以及抢先体验新系列。"
+
+#: inc/customizer.php:2117
+msgid "Your email address"
+msgstr "您的电子邮件地址"
+
+#: inc/customizer.php:2121
+msgid "Email Field Placeholder"
+msgstr "电子邮件字段占位符"
+
+#: inc/customizer.php:2130
+msgid "🦶 Footer Settings"
+msgstr "🦶 页脚设置"
+
+#: inc/customizer.php:2144
+msgid "Footer Logo"
+msgstr "页脚标志"
+
+#: inc/customizer.php:2145
+msgid "Upload a custom logo for the footer. Leave empty to use the site name."
+msgstr "上传页脚的自定义徽标。留空以使用站点名称。"
+
+#: inc/customizer.php:2156
+msgid "Footer About Text"
+msgstr "页脚关于文本"
+
+#: inc/customizer.php:2167
+msgid "Copyright Text"
+msgstr "版权文本"
+
+#: inc/customizer.php:2168
+msgid "Use {year} to auto-insert the current year."
+msgstr "使用 {year} 自动插入当前年份。"
+
+#: inc/customizer.php:2182
+msgid "Footer Background Color"
+msgstr "页脚背景颜色"
+
+#: inc/customizer.php:2183
+msgid "Leave empty for the theme default dark footer background. Ignored when a Footer Background Image is set below."
+msgstr "将主题默认的深色页脚背景留空。当下面设置页脚背景图像时将被忽略。"
+
+#: inc/customizer.php:2197
+msgid "Footer Background Image"
+msgstr "页脚背景图片"
+
+#: inc/customizer.php:2198
+msgid "Optional. Overrides the Footer Background Color above."
+msgstr "选修的。覆盖上面的页脚背景颜色。"
+
+#: inc/customizer.php:2211
+msgid "Footer Image Overlay Color"
+msgstr "页脚图像叠加颜色"
+
+#: inc/customizer.php:2212
+msgid "A semi-transparent tint placed over the footer image to keep text readable."
+msgstr "在页脚图像上放置半透明色调以保持文本可读。"
+
+#: inc/customizer.php:2226
+msgid "Footer Text Color"
+msgstr "页脚文字颜色"
+
+#: inc/customizer.php:2227
+msgid "Leave empty for the theme default."
+msgstr "将主题默认留空。"
+
+#: inc/customizer.php:2241
+msgid "Footer Link Color"
+msgstr "页脚链接颜色"
+
+#: inc/customizer.php:2242
+msgid "Color for hyperlinks inside the footer."
+msgstr "页脚内超链接的颜色。"
+
+#: inc/customizer.php:2253
+msgid "Footer Column Layout"
+msgstr "页脚列布局"
+
+#: inc/customizer.php:2257
+msgid "1 Column (Centered)"
+msgstr "1 列（居中）"
+
+#: inc/customizer.php:2259
+msgid "3 Columns"
+msgstr "3 列"
+
+#: inc/customizer.php:2260
+msgid "4 Columns (Default)"
+msgstr "4 列（默认）"
+
+#: inc/customizer.php:2261
+msgid "Wide About + 3 Narrow Columns"
+msgstr "宽约 + 3 窄列"
+
+#: inc/customizer.php:2271
+msgid "Column 2 Title (Quick Links)"
+msgstr "第 2 栏标题（快速链接）"
+
+#: inc/customizer.php:2281
+msgid "Column 3 Title (Categories)"
+msgstr "第 3 栏标题（类别）"
+
+#: inc/customizer.php:2291
+msgid "Column 4 Title (Social/Connect)"
+msgstr "第 4 栏标题（社交/连接）"
+
+#: inc/customizer.php:2299
+msgid "Twitter / X URL"
+msgstr "推特/X URL"
+
+#: inc/customizer.php:2300
+msgid "GitHub URL"
+msgstr "GitHub 网址"
+
+#: inc/customizer.php:2301
+msgid "LinkedIn URL"
+msgstr "领英网址"
+
+#: inc/customizer.php:2302
+msgid "Instagram URL"
+msgstr "Instagram 网址"
+
+#: inc/customizer.php:2303
+msgid "Facebook URL"
+msgstr "脸书网址"
+
+#: inc/customizer.php:2304
+msgid "YouTube URL"
+msgstr "YouTube 网址"
+
+#: inc/customizer.php:2305
+msgid "Telegram URL"
+msgstr "电报网址"
+
+#: inc/customizer.php:2306
+msgid "WhatsApp URL"
+msgstr "WhatsApp 网址"
+
+#: inc/customizer.php:2316
+msgid "Leave empty to hide this icon."
+msgstr "留空以隐藏此图标。"
+
+#: inc/customizer.php:2328
+msgid "Show Quick Links (Pages) Column"
+msgstr "显示快速链接（页面）栏"
+
+#: inc/customizer.php:2338
+msgid "Show Categories Column"
+msgstr "显示类别栏"
+
+#: inc/customizer.php:2348
+msgid "Show Social Links Column"
+msgstr "显示社交链接栏"
+
+#: inc/customizer.php:2359
+msgid "Show Footer Navigation Menu"
+msgstr "显示页脚导航菜单"
+
+#: inc/customizer.php:2360
+msgid "Assign a \"Footer\" menu in Appearance > Menus for this to appear."
+msgstr "在“外观”>“菜单”中分配一个“页脚”菜单以使其显示。"
+
+#: inc/customizer.php:2371
+msgid "Show \"Powered by WordPress\" Text"
+msgstr "显示“由 WordPress 提供支持”文本"
+
+#: inc/customizer.php:2382
+msgid "\"Powered by\" / Bottom Bar Text"
+msgstr "“由”/底部栏文本提供支持"
+
+#: inc/customizer.php:2383
+msgid "Custom text shown below the copyright line."
+msgstr "自定义文本显示在版权行下方。"
+
+#: inc/customizer.php:2394
+msgid "Show Separator Line Above Bottom Bar"
+msgstr "在底部栏上方显示分隔线"
+
+#: inc/customizer.php:2403
+msgid "⚙️ Advanced Options"
+msgstr "⚙️ 高级选项"
+
+#: inc/customizer.php:2413
+msgid "Show Dark/Light Mode Toggle"
+msgstr "显示暗/亮模式切换"
+
+#: inc/customizer.php:2424
+msgid "🌗 Default Theme Mode"
+msgstr "🌗 默认主题模式"
+
+#: inc/customizer.php:2425
+msgid "The mode first-time visitors see. Once a visitor uses the toggle, their own choice is remembered in their browser."
+msgstr "初次访问者看到的模式。一旦访问者使用切换按钮，他们自己的选择就会被记住在浏览器中。"
+
+#: inc/customizer.php:2429
+msgid "☀️ Light"
+msgstr "☀️ 光"
+
+#: inc/customizer.php:2430
+msgid "🌙 Dark"
+msgstr "🌙 黑暗"
+
+#: inc/customizer.php:2431
+msgid "🖥️ Auto — follow the visitor\\'s system preference"
+msgstr "🖥️ 自动 — 遵循访客的系统偏好"
+
+#: inc/customizer.php:2444
+msgid "🎨 Light Mode — Custom Background"
+msgstr "🎨 灯光模式 — 自定义背景"
+
+#: inc/customizer.php:2445
+msgid "Replace the white background with any color (e.g. cream, light blue). Card, border and text shades are derived automatically so text always stays readable. Leave empty for default white."
+msgstr "将白色背景替换为任何颜色（例如奶油色、浅蓝色）。卡片、边框和文本颜色是自动生成的，因此文本始终保持可读。留空默认白色。"
+
+#: inc/customizer.php:2459
+msgid "🎨 Dark Mode — Custom Background"
+msgstr "🎨 深色模式 — 自定义背景"
+
+#: inc/customizer.php:2460
+msgid "Replace the navy background with any dark color (e.g. deep green, warm charcoal). Derived shades keep contrast safe. Leave empty for the default."
+msgstr "将海军蓝背景替换为任何深色（例如深绿色、暖木炭色）。派生色调可确保对比度安全。默认为空。"
+
+#: inc/customizer.php:2469
+msgid "🏷️ Topics Section"
+msgstr "🏷️主题部分"
+
+#: inc/customizer.php:2477
+#: template-parts/section-topics.php:79
+msgid "Explore"
+msgstr "探索"
+
+#: inc/customizer.php:2478
+#: template-parts/section-topics.php:80
+msgid "Browse by Topic"
+msgstr "按主题浏览"
+
+#: inc/customizer.php:2479
+#: template-parts/section-topics.php:81
+msgid "Find the content you care about, organized by subject."
+msgstr "查找您关心的内容，按主题组织。"
+
+#: inc/customizer.php:2487
+msgid "Number of Topics"
+msgstr "主题数量"
+
+#: inc/customizer.php:2502
+msgid "Latest Post Image (icon fallback)"
+msgstr "最新帖子图片（图标后备）"
+
+#: inc/customizer.php:2503
+msgid "Icon Tiles"
+msgstr "图标瓷砖"
+
+#: inc/customizer.php:2512
+msgid "Show Post Count"
+msgstr "显示帖子数"
+
+#: inc/customizer.php:2522
+msgid "Order Topics By"
+msgstr "主题排序依据"
+
+#: inc/customizer.php:2526
+msgid "Most Posts First"
+msgstr "最多帖子优先"
+
+#: inc/customizer.php:2527
+msgid "Alphabetical"
+msgstr "按字母顺序"
+
+#: inc/customizer.php:2532
+msgid "Topic Cards"
+msgstr "主题卡"
+
+#: inc/customizer.php:2538
+msgid "🔖 Tags Section"
+msgstr "🔖 标签部分"
+
+#: inc/customizer.php:2546
+#: template-parts/section-tags.php:41
+msgid "Keywords"
+msgstr "关键词"
+
+#: inc/customizer.php:2547
+#: inc/customizer.php:2753
+#: inc/customizer.php:3024
+msgid "Popular Tags"
+msgstr "热门标签"
+
+#: inc/customizer.php:2548
+#: template-parts/section-tags.php:43
+msgid "Jump straight to the subjects everyone is reading about."
+msgstr "直接跳到每个人都在阅读的主题。"
+
+#: inc/customizer.php:2556
+msgid "Number of Tags"
+msgstr "标签数量"
+
+#: inc/customizer.php:2566
+msgid "🗄️ Archive Section"
+msgstr "🗄️档案部分"
+
+#: inc/customizer.php:2574
+#: template-parts/section-archive.php:70
+msgid "Time Machine"
+msgstr "时间机器"
+
+#: inc/customizer.php:2575
+#: inc/customizer.php:2754
+#: inc/customizer.php:3025
+msgid "Site Archive"
+msgstr "网站存档"
+
+#: inc/customizer.php:2576
+#: template-parts/section-archive.php:72
+msgid "Browse everything we have published, month by month."
+msgstr "逐月浏览我们发布的所有内容。"
+
+#: inc/customizer.php:2584
+msgid "Number of Months"
+msgstr "月数"
+
+#: inc/customizer.php:2595
+msgid "Show Site Statistics (posts, categories, tags, comments)"
+msgstr "显示网站统计信息（帖子、类别、标签、评论）"
+
+#: inc/customizer.php:2607
+msgid "🛡️ Comment Protection"
+msgstr "🛡️评论保护"
+
+#: inc/customizer.php:2608
+msgid "Extra filters applied on top of the WordPress core comment settings (Settings → Discussion)."
+msgstr "在 WordPress 核心评论设置之上应用额外的过滤器（设置 → 讨论）。"
+
+#: inc/customizer.php:2619
+msgid "Strip ALL HTML Tags from Comments"
+msgstr "从评论中删除所有 HTML 标签"
+
+#: inc/customizer.php:2620
+msgid "WordPress already removes dangerous tags; this removes EVERY tag (links, bold, images…) so comments are always plain text."
+msgstr "WordPress 已经删除了危险标签；这会删除所有标签（链接、粗体、图像……），因此评论始终是纯文本。"
+
+#: inc/customizer.php:2631
+msgid "Reject Comments Containing Links (URLs)"
+msgstr "拒绝包含链接 (URL) 的评论"
+
+#: inc/customizer.php:2632
+msgid "Comments that include http(s) URLs or www. addresses are rejected with a friendly error — a very effective anti-spam measure."
+msgstr "包含 http(s) URL 或 www 的评论。地址被拒绝并出现友好错误——这是一种非常有效的反垃圾邮件措施。"
+
+#: inc/customizer.php:2643
+msgid "Blocked Words / Characters"
+msgstr "被阻止的单词/字符"
+
+#: inc/customizer.php:2644
+msgid "One entry per line. Any comment containing one of these words or character sequences is rejected before it is saved."
+msgstr "每行一个条目。任何包含这些单词或字符序列之一的评论在保存之前都会被拒绝。"
+
+#: inc/customizer.php:2655
+msgid "Minimum Comment Length (characters)"
+msgstr "最小评论长度（字符）"
+
+#: inc/customizer.php:2656
+msgid "0 = disabled. Rejects ultra-short spam like \"nice\"."
+msgstr "0 = 禁用。拒绝诸如“nice”之类的超短垃圾邮件。"
+
+#: inc/customizer.php:2668
+msgid "Maximum Comment Length (characters)"
+msgstr "最大评论长度（字符）"
+
+#: inc/customizer.php:2669
+msgid "0 = disabled. Blocks wall-of-text spam floods."
+msgstr "0 = 禁用。阻止文本墙垃圾邮件泛滥。"
+
+#: inc/customizer.php:2681
+msgid "Also Apply Filters to Logged-in Users"
+msgstr "同时对登录用户应用过滤器"
+
+#: inc/customizer.php:2682
+msgid "By default administrators/editors are exempt. Users who can moderate comments are always exempt."
+msgstr "默认情况下，管理员/编辑是豁免的。可以审核评论的用户始终可以豁免。"
+
+#: inc/customizer.php:2691
+msgid "📄 Page Settings"
+msgstr "📄 页面设置"
+
+#: inc/customizer.php:2701
+msgid "Show Hero Slider on Pages"
+msgstr "在页面上显示英雄滑块"
+
+#: inc/customizer.php:2702
+msgid "Static pages only show the Hero Slider and Newsletter — no other front-page sections. The slider also respects its own global visibility setting."
+msgstr "静态页面仅显示英雄滑块和时事通讯 - 没有其他首页部分。滑块还尊重其自己的全局可见性设置。"
+
+#: inc/customizer.php:2712
+msgid "Show Newsletter on Pages"
+msgstr "在页面上显示新闻通讯"
+
+#: inc/customizer.php:2713
+msgid "Renders full-width above the footer. Also respects the global Newsletter visibility setting."
+msgstr "在页脚上方呈现全宽。还尊重全球时事通讯可见性设置。"
+
+#: inc/customizer.php:2722
+msgid "📋 Sections Order & Visibility"
+msgstr "📋 部分顺序和可见性"
+
+#: inc/customizer.php:2723
+msgid "The ONLY place to show/hide front-page sections: use the eye icon. Drag rows to reorder or move them into a sidebar column."
+msgstr "显示/隐藏首页部分的唯一位置：使用眼睛图标。拖动行以重新排序或将其移动到侧边栏列中。"
+
+#: inc/customizer.php:2735
+msgid "📑 Paged Views: Filter Sections"
+msgstr "📑 分页视图：过滤部分"
+
+#: inc/customizer.php:2736
+msgid "When visitors browse older posts (/page/2/ and beyond via Numbered pagination), show only the Blog grid plus the sections ticked below. Page 1 always shows the full layout. Untick to show everything on every page."
+msgstr "当访问者浏览旧帖子（/page/2/ 及通过编号分页的其他帖子）时，仅显示博客网格以及下面勾选的部分。第 1 页始终显示完整布局。取消勾选以显示每个页面上的所有内容。"
+
+#: inc/customizer.php:2744
+#: inc/customizer.php:3014
+#: inc/customizer.php:3531
+msgid "Hero Slider"
+msgstr "英雄滑块"
+
+#: inc/customizer.php:2745
+#: inc/customizer.php:3532
+msgid "Shop"
+msgstr "商店"
+
+#: inc/customizer.php:2746
+#: inc/customizer.php:3016
+msgid "Community / Forum"
+msgstr "社区/论坛"
+
+#: inc/customizer.php:2747
+#: inc/customizer.php:3017
+#: inc/customizer.php:3533
+msgid "Portfolio"
+msgstr "投资组合"
+
+#: inc/customizer.php:2749
+#: inc/customizer.php:3020
+#: inc/customizer.php:3537
+msgid "Team"
+msgstr "团队"
+
+#: inc/customizer.php:2750
+#: inc/customizer.php:3021
+#: inc/customizer.php:3538
+msgid "Newsletter"
+msgstr "时事通讯"
+
+#: inc/customizer.php:2751
+#: inc/customizer.php:3022
+msgid "Community Members"
+msgstr "社区成员"
+
+#: inc/customizer.php:2752
+#: inc/customizer.php:3540
+msgid "Topics"
+msgstr "主题"
+
+#: inc/customizer.php:2763
+msgid "Paged: show %s"
+msgstr "已分页：显示 %s"
+
+#: inc/customizer.php:2797
+msgid "Drag between columns — toggle eye to show/hide"
+msgstr "在列之间拖动 - 切换眼睛以显示/隐藏"
+
+#: inc/customizer.php:2808
+msgid "🎴 Card Animations"
+msgstr "🎴 卡片动画"
+
+#: inc/customizer.php:2809
+msgid "Global defaults for card animations and touch reactions. You can override these per section (Blog, Portfolio, Topics, etc.) and per post."
+msgstr "卡片动画和触摸反应的全局默认值。您可以按部分（博客、作品集、主题等）和每个帖子覆盖这些内容。"
+
+#: inc/customizer.php:2820
+msgid "Animation (Global Default)"
+msgstr "动画（全局默认）"
+
+#: inc/customizer.php:2845
+msgid "Touch / Click Reaction (Global Default)"
+msgstr "触摸/点击反应（全局默认）"
+
+#: inc/customizer.php:2869
+msgid "Animation Speed (ms) — Global"
+msgstr "动画速度（毫秒）— 全局"
+
+#: inc/customizer.php:2870
+msgid "Animation duration in milliseconds (e.g. 1200). Lower = faster, higher = slower."
+msgstr "动画持续时间以毫秒为单位（例如 1200）。越低=越快，越高=越慢。"
+
+#: inc/customizer.php:2882
+msgid "Reaction Speed (ms) — Global"
+msgstr "反应速度（毫秒）——全局"
+
+#: inc/customizer.php:2883
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). Lower = faster, higher = slower."
+msgstr "触摸/单击反应持续时间（以毫秒为单位）（例如 800）。越低=越快，越高=越慢。"
+
+#: inc/customizer.php:2895
+msgid "Color Mode (Global)"
+msgstr "颜色模式（全局）"
+
+#: inc/customizer.php:2899
+#: inc/customizer.php:3362
+msgid "Theme Palette (uses theme Primary/Secondary)"
+msgstr "主题调色板（使用主题主要/次要）"
+
+#: inc/customizer.php:2910
+msgid "Custom Color Style (Global)"
+msgstr "自定义颜色样式（全球）"
+
+#: inc/customizer.php:2928
+msgid "Color 1 (Global)"
+msgstr "颜色 1（全球）"
+
+#: inc/customizer.php:2941
+msgid "Color 2 / Gradient End (Global)"
+msgstr "颜色 2/渐变端（全局）"
+
+#: inc/customizer.php:3015
+msgid "Shop (WooCommerce)"
+msgstr "商店 (WooCommerce)"
+
+#: inc/customizer.php:3023
+msgid "Topics (Categories)"
+msgstr "主题（类别）"
+
+#: inc/customizer.php:3055
+#: inc/customizer.php:3233
+msgid "Drop sections here to activate this sidebar"
+msgstr "将部分拖放到此处以激活此侧边栏"
+
+#: inc/customizer.php:3139
+msgid "Drag to reorder or move between columns"
+msgstr "拖动以重新排序或在列之间移动"
+
+#: inc/customizer.php:3144
+msgid "This section always stays in the main column"
+msgstr "此部分始终保留在主栏中"
+
+#: inc/customizer.php:3149
+msgid "Click to hide"
+msgstr "点击隐藏"
+
+#: inc/customizer.php:3149
+msgid "Click to show"
+msgstr "点击显示"
+
+#: inc/customizer.php:3210
+msgid "Left Sidebar"
+msgstr "左侧边栏"
+
+#: inc/customizer.php:3211
+msgid "Main Column"
+msgstr "主栏目"
+
+#: inc/customizer.php:3212
+msgid "Right Sidebar"
+msgstr "右侧边栏"
+
+#: inc/customizer.php:3216
+msgid "⠿ Drag rows to reorder — or drag them into the Left/Right sidebar boxes to create a 2- or 3-column layout."
+msgstr "⠿ 拖动行进行重新排序 - 或将它们拖动到左侧/右侧边栏框中以创建 2 列或 3 列布局。"
+
+#: inc/customizer.php:3217
+msgid "👁 Click the eye icon to show or hide a section."
+msgstr "👁 单击眼睛图标可显示或隐藏某个部分。"
+
+#: inc/customizer.php:3218
+msgid "🔒 Locked sections (Hero Slider, Newsletter, Blog) always stay in the main column."
+msgstr "🔒 锁定部分（英雄滑块、时事通讯、博客）始终保留在主栏中。"
+
+#: inc/customizer.php:3272
+#: inc/customizer.php:3287
+#: inc/customizer.php:3361
+msgid "— Global Default —"
+msgstr "— 全球默认 —"
+
+#: inc/customizer.php:3307
+msgid "Card Animation"
+msgstr "卡牌动画"
+
+#: inc/customizer.php:3319
+msgid "Card Touch/Click Reaction"
+msgstr "卡触摸/点击反应"
+
+#: inc/customizer.php:3331
+msgid "Card Animation Speed (ms)"
+msgstr "卡片动画速度（毫秒）"
+
+#: inc/customizer.php:3332
+msgid "Animation duration in milliseconds (e.g. 1200). 0 = use global animation speed."
+msgstr "动画持续时间以毫秒为单位（例如 1200）。 0 = 使用全局动画速度。"
+
+#: inc/customizer.php:3344
+msgid "Card Reaction Speed (ms)"
+msgstr "卡片反应速度（毫秒）"
+
+#: inc/customizer.php:3345
+msgid "Touch/click reaction duration in milliseconds (e.g. 800). 0 = use global reaction speed."
+msgstr "触摸/单击反应持续时间（以毫秒为单位）（例如 800）。 0 = 使用全局反应速度。"
+
+#: inc/customizer.php:3357
+msgid "Card Color Mode"
+msgstr "卡片颜色模式"
+
+#: inc/customizer.php:3373
+msgid "Custom Color Style"
+msgstr "定制颜色风格"
+
+#: inc/customizer.php:3392
+msgid "Card Color 1"
+msgstr "卡牌颜色1"
+
+#: inc/customizer.php:3405
+msgid "Card Color 2 / Gradient End"
+msgstr "卡色2/渐变端"
+
+#: inc/customizer.php:3417
+#: inc/dividers.php:14
+msgid "None (Disabled)"
+msgstr "无（禁用）"
+
+#: inc/customizer.php:3428
+msgid "Style"
+msgstr "风格"
+
+#: inc/customizer.php:3429
+msgid "Choose an animated divider style. Set to None to disable."
+msgstr "选择动画分隔线样式。设置为“无”以禁用。"
+
+#: inc/customizer.php:3456
+msgid "Color 2"
+msgstr "颜色2"
+
+#: inc/customizer.php:3470
+msgid "Height (px)"
+msgstr "高度（像素）"
+
+#: inc/customizer.php:3491
+msgid "Speed (seconds, lower = faster)"
+msgstr "速度（秒，越低=越快）"
+
+#: inc/customizer.php:3507
+msgid "Opacity (%)"
+msgstr "不透明度 (%)"
+
+#: inc/customizer.php:3520
+msgid "✨ Dividers / Animated Separators"
+msgstr "✨ 分隔符/动画分隔符"
+
+#: inc/customizer.php:3521
+msgid "Animated dividers for global positions. Per-section dividers are inside each section\\'s own settings (Top/Bottom Divider)."
+msgstr "全球位置的动画分隔线。每个部分的分隔线位于每个部分自己的设置内（顶部/底部分隔线）。"
+
+#: inc/customizer.php:3526
+#: inc/dividers.php:54
+msgid "Under Header (Global)"
+msgstr "标题下（全球）"
+
+#: inc/customizer.php:3527
+#: inc/dividers.php:55
+msgid "Above Footer (Global)"
+msgstr "页脚上方（全球）"
+
+#: inc/customizer.php:3534
+msgid "Forum"
+msgstr "论坛"
+
+#: inc/customizer.php:3539
+#: template-parts/section-forum.php:83
+msgid "Members"
+msgstr "会员"
+
+#: inc/customizer.php:3541
+#: template-parts/section-archive.php:55
+msgid "Tags"
+msgstr "标签"
+
+#: inc/customizer.php:3545
+msgid "Top Divider (Before %s)"
+msgstr "顶部分隔符（%s 之前）"
+
+#: inc/customizer.php:3546
+msgid "Bottom Divider (After %s)"
+msgstr "底部分隔线（%s 之后）"
+
+#: inc/customizer.php:3562
+msgid "Badge Text"
+msgstr "徽章文字"
+
+#: inc/customizer.php:3573
+msgid "Section Title"
+msgstr "章节标题"
+
+#: inc/customizer.php:3584
+msgid "Show Description"
+msgstr "显示说明"
+
+#: inc/customizer.php:3595
+msgid "Section Description"
+msgstr "章节描述"
+
+#: inc/dividers.php:15
+msgid "Gradient Shimmer Line"
+msgstr "渐变微光线"
+
+#: inc/dividers.php:16
+msgid "Neon Pulse Glow"
+msgstr "霓虹灯脉冲发光"
+
+#: inc/dividers.php:17
+msgid "Soft Wave (SVG)"
+msgstr "软波 (SVG)"
+
+#: inc/dividers.php:18
+msgid "Double Wave Parallax"
+msgstr "双波视差"
+
+#: inc/dividers.php:19
+msgid "Marching Dots"
+msgstr "行进点"
+
+#: inc/dividers.php:20
+msgid "Marching Dashes"
+msgstr "行进冲刺"
+
+#: inc/dividers.php:21
+msgid "Balochi Diamond Strip"
+msgstr "俾路支钻石带"
+
+#: inc/dividers.php:22
+msgid "Sweeping Light Beam"
+msgstr "扫掠光束"
+
+#: inc/dividers.php:23
+msgid "Equalizer Bars"
+msgstr "均衡器条"
+
+#: inc/dividers.php:24
+msgid "Twinkle Starfield"
+msgstr "闪烁星空"
+
+#: inc/dividers.php:25
+msgid "Moving Slanted Stripes"
+msgstr "移动倾斜条纹"
+
+#: inc/dividers.php:26
+msgid "Animated Zigzag"
+msgstr "动画之字形"
+
+#: inc/dividers.php:27
+msgid "Floating Bokeh Bubbles"
+msgstr "漂浮的散景气泡"
+
+#: inc/dividers.php:28
+msgid "Aurora Glow"
+msgstr "极光辉光"
+
+#: inc/dividers.php:29
+msgid "Embroidery Stitch (Dashed)"
+msgstr "刺绣针迹（虚线）"
+
+#: inc/dividers.php:30
+msgid "Scanner Line"
+msgstr "扫描线"
+
+#: inc/dividers.php:31
+msgid "Pulse / Heartbeat Line"
+msgstr "脉搏/心跳线"
+
+#: inc/dividers.php:32
+msgid "Comet Trail"
+msgstr "彗星踪迹"
+
+#: inc/dividers.php:33
+msgid "Sparkle Drift"
+msgstr "闪光漂移"
+
+#: inc/dividers.php:34
+msgid "Pixel Blocks Run"
+msgstr "像素块运行"
+
+#: inc/dividers.php:35
+msgid "Ribbon Fold"
+msgstr "丝带折叠"
+
+#: inc/dividers.php:36
+msgid "Morphing Blob Edge"
+msgstr "变形斑点边缘"
+
+#: inc/dividers.php:37
+msgid "Electric Arc"
+msgstr "电弧"
+
+#: inc/dividers.php:38
+msgid "Flowing Arrows"
+msgstr "流动的箭"
+
+#: inc/dividers.php:39
+msgid "Contour Lines Drift"
+msgstr "轮廓线漂移"
+
+#: inc/dividers.php:40
+msgid "Rotating Geometric Shapes"
+msgstr "旋转几何形状"
+
+#: inc/dividers.php:41
+msgid "Orbital Dots (Ping-Pong)"
+msgstr "轨道点（乒乓球）"
+
+#: inc/dividers.php:42
+msgid "Minimal Gradient Fade"
+msgstr "最小渐变淡入淡出"
+
+#: inc/dividers.php:43
+msgid "Layered Hills (Parallax)"
+msgstr "分层山丘（视差）"
+
+#: inc/dividers.php:44
+msgid "Rising Sparks"
+msgstr "火花四溅"
+
+#: inc/dividers.php:60
+msgid "Shop Section"
+msgstr "商店部分"
+
+#: inc/dividers.php:61
+msgid "Forum Section"
+msgstr "论坛版块"
+
+#: inc/dividers.php:62
+#: template-parts/section-portfolio.php:97
+msgid "Portfolio Section"
+msgstr "投资组合部分"
+
+#: inc/dividers.php:63
+msgid "Blog Section"
+msgstr "博客部分"
+
+#: inc/dividers.php:64
+msgid "Topics Section"
+msgstr "主题部分"
+
+#: inc/dividers.php:65
+msgid "Tags Section"
+msgstr "标签部分"
+
+#: inc/dividers.php:66
+msgid "Archive Section"
+msgstr "档案部分"
+
+#: inc/dividers.php:67
+msgid "Resources Section"
+msgstr "资源部分"
+
+#: inc/dividers.php:68
+msgid "Team Section"
+msgstr "团队部分"
+
+#: inc/dividers.php:69
+msgid "Newsletter Section"
+msgstr "时事通讯部分"
+
+#: inc/dividers.php:70
+msgid "Members Section"
+msgstr "会员专区"
+
+#: inc/dividers.php:75
+msgid "Before %s"
+msgstr "%s 之前"
+
+#: inc/dividers.php:79
+msgid "After %s"
+msgstr "%s 之后"
+
+#: inc/template-functions.php:18
+msgid "Balochi Diamonds (Default)"
+msgstr "俾路支钻石（默认）"
+
+#: inc/template-functions.php:19
+msgid "Diamond Grid"
+msgstr "钻石网格"
+
+#: inc/template-functions.php:20
+msgid "Dots"
+msgstr "点"
+
+#: inc/template-functions.php:21
+msgid "Polka Dots (Large)"
+msgstr "圆点（大）"
+
+#: inc/template-functions.php:22
+msgid "Grid Lines"
+msgstr "网格线"
+
+#: inc/template-functions.php:23
+msgid "Crosshatch"
+msgstr "十字线"
+
+#: inc/template-functions.php:24
+msgid "Diagonal Lines"
+msgstr "对角线"
+
+#: inc/template-functions.php:25
+msgid "Chevron / Zigzag"
+msgstr "V 形/锯齿形"
+
+#: inc/template-functions.php:26
+msgid "Hexagons"
+msgstr "六边形"
+
+#: inc/template-functions.php:27
+msgid "Triangles"
+msgstr "三角形"
+
+#: inc/template-functions.php:28
+msgid "Plus Signs"
+msgstr "加号"
+
+#: inc/template-functions.php:29
+msgid "Squares"
+msgstr "正方形"
+
+#: inc/template-functions.php:30
+msgid "Rings / Circles"
+msgstr "戒指/圆圈"
+
+#: inc/template-functions.php:31
+msgid "Stars"
+msgstr "星星"
+
+#: inc/template-functions.php:32
+msgid "Waves"
+msgstr "波浪"
+
+#: inc/template-functions.php:33
+msgid "Scales"
+msgstr "秤"
+
+#: inc/template-functions.php:34
+msgid "Cross Stitch"
+msgstr "十字绣"
+
+#: inc/template-functions.php:35
+msgid "Confetti Shapes"
+msgstr "五彩纸屑形状"
+
+#: inc/template-functions.php:36
+msgid "Isometric Cubes"
+msgstr "等距立方体"
+
+#: inc/template-functions.php:37
+msgid "Houndstooth"
+msgstr "千鸟格"
+
+#: inc/template-functions.php:38
+msgid "Herringbone"
+msgstr "人字形"
+
+#: inc/template-functions.php:39
+msgid "Checkerboard"
+msgstr "棋盘格"
+
+#: inc/template-functions.php:40
+msgid "Trellis / Moroccan"
+msgstr "格子 / 摩洛哥"
+
+#: inc/template-functions.php:41
+msgid "Quatrefoil"
+msgstr "四叶形"
+
+#: inc/template-functions.php:42
+msgid "Lattice"
+msgstr "格子"
+
+#: inc/template-functions.php:43
+msgid "Brick"
+msgstr "砖"
+
+#: inc/template-functions.php:44
+msgid "Weave / Basket"
+msgstr "编织/篮子"
+
+#: inc/template-functions.php:45
+msgid "Overlapping Circles"
+msgstr "重叠的圆圈"
+
+#: inc/template-functions.php:46
+msgid "Four-Point Stars"
+msgstr "四点星"
+
+#: inc/template-functions.php:47
+msgid "Argyle"
+msgstr "阿盖尔"
+
+#: inc/template-functions.php:48
+msgid "Japanese Seigaiha Waves"
+msgstr "日本青贝波"
+
+#: inc/template-functions.php:49
+msgid "Leaves"
+msgstr "叶子"
+
+#: inc/template-functions.php:50
+msgid "Rosettes / Flowers"
+msgstr "玫瑰花结/鲜花"
+
+#: inc/template-functions.php:51
+msgid "Zigzag (Vertical)"
+msgstr "之字形（垂直）"
+
+#: inc/template-functions.php:304
+msgid "Uncategorized"
+msgstr "未分类"
+
+#: inc/template-functions.php:514
+msgid "%d%% off"
+msgstr "%d%% 折扣"
+
+#: inc/template-functions.php:531
+#: inc/template-functions.php:534
+#: inc/template-functions.php:536
+msgid "OFF"
+msgstr "关闭"
+
+#: inc/template-functions.php:625
+msgid "View Details"
+msgstr "查看详情"
+
+#: inc/template-functions.php:666
+msgid "Admin"
+msgstr "管理员"
+
+#: inc/template-functions.php:674
+msgid "%1$s at %2$s"
+msgstr "%1$s 在 %2$s"
+
+#: inc/template-functions.php:684
+msgid "Your comment is awaiting moderation."
+msgstr "您的评论正在等待审核。"
+
+#: inc/template-functions.php:697
+msgid "Reply"
+msgstr "回复"
+
+#: index.php:39
+msgid "Latest Posts"
+msgstr "最新帖子"
+
+#: search.php:19
+msgid "Search Results"
+msgstr "搜索结果"
+
+#: search.php:25
+msgid "Results for: %s"
+msgstr "结果：%s"
+
+#: search.php:122
+msgid "View"
+msgstr "查看"
+
+#: searchform.php:21
+#: searchform.php:33
+msgid "Search for:"
+msgstr "搜索："
+
+#: searchform.php:26
+msgid "Search posts, pages..."
+msgstr "搜索帖子、页面..."
+
+#: searchform.php:37
+msgid "Search..."
+msgstr "搜索..."
+
+#: single.php:34
+msgid "Previous"
+msgstr "上一页"
+
+#: single.php:49
+msgid "Next"
+msgstr "下一步"
+
+#: template-parts/content-none.php:19
+msgid "No Results Found"
+msgstr "没有找到结果"
+
+#: template-parts/content-none.php:24
+msgid "Sorry, no results were found for \"%s\". Try different keywords."
+msgstr "抱歉，没有找到“%s”的结果。尝试不同的关键词。"
+
+#: template-parts/content-none.php:31
+msgid "Nothing Found"
+msgstr "未找到任何内容"
+
+#: template-parts/content-single.php:39
+msgid "By %s"
+msgstr "作者：%s"
+
+#: template-parts/hero-slider.php:132
+msgid "Previous slide"
+msgstr "上一张幻灯片"
+
+#: template-parts/hero-slider.php:135
+msgid "Next slide"
+msgstr "下一张幻灯片"
+
+#: template-parts/section-archive.php:45
+msgid "Posts"
+msgstr "帖子"
+
+#: template-parts/section-archive.php:60
+msgid "Comments"
+msgstr "评论"
+
+#: template-parts/section-blog.php:114
+msgid "Stay updated with our latest articles, tutorials, and industry insights. Fresh content delivered regularly."
+msgstr "随时了解我们的最新文章、教程和行业见解。定期提供新鲜内容。"
+
+#: template-parts/section-blog.php:238
+msgid "Blog posts"
+msgstr "博客文章"
+
+#: template-parts/section-forum.php:46
+msgid "Featured Discussions"
+msgstr "专题讨论"
+
+#: template-parts/section-forum.php:84
+#: template-parts/section-forum.php:91
+msgid "Discussions"
+msgstr "讨论"
+
+#: template-parts/section-forum.php:85
+#: template-parts/section-forum.php:335
+msgid "Replies"
+msgstr "回复"
+
+#: template-parts/section-forum.php:86
+msgid "Forums"
+msgstr "论坛"
+
+#: template-parts/section-forum.php:90
+msgid "Artisans"
+msgstr "工匠"
+
+#: template-parts/section-forum.php:92
+msgid "Patterns Shared"
+msgstr "模式共享"
+
+#: template-parts/section-forum.php:93
+msgid "Help Rate"
+msgstr "帮助率"
+
+#: template-parts/section-forum.php:131
+msgid "Secret meaning of different needlework stitches"
+msgstr "不同针法的秘密含义"
+
+#: template-parts/section-forum.php:131
+#: template-parts/section-forum.php:164
+msgid "Art & History"
+msgstr "艺术与历史"
+
+#: template-parts/section-forum.php:131
+msgid "2 hours ago"
+msgstr "2小时前"
+
+#: template-parts/section-forum.php:132
+msgid "How to clean vintage hand-woven fabrics safely"
+msgstr "如何安全地清洁复古手工编织面料"
+
+#: template-parts/section-forum.php:132
+#: template-parts/section-forum.php:165
+msgid "Fabric Care"
+msgstr "织物护理"
+
+#: template-parts/section-forum.php:132
+msgid "1 day ago"
+msgstr "1 天前"
+
+#: template-parts/section-forum.php:133
+msgid "Upcoming local artisans exhibition in Quetta 2026"
+msgstr "Upcoming local artisans exhibition in Quetta 2026"
+
+#: template-parts/section-forum.php:133
+#: template-parts/section-forum.php:168
+msgid "Exhibitions"
+msgstr "展览"
+
+#: template-parts/section-forum.php:133
+msgid "3 days ago"
+msgstr "3天前"
+
+#: template-parts/section-forum.php:134
+msgid "Which colored threads work best with navy fabrics?"
+msgstr "Which colored threads work best with navy fabrics?"
+
+#: template-parts/section-forum.php:134
+#: template-parts/section-forum.php:135
+#: template-parts/section-forum.php:166
+msgid "Design Help"
+msgstr "设计帮助"
+
+#: template-parts/section-forum.php:134
+msgid "1 week ago"
+msgstr "1 周前"
+
+#: template-parts/section-forum.php:135
+msgid "Best Balochi patterns for summer clothing"
+msgstr "夏季服装的最佳俾路支图案"
+
+#: template-parts/section-forum.php:135
+msgid "2 weeks ago"
+msgstr "2 周前"
+
+#: template-parts/section-forum.php:136
+msgid "How to start your first Balochi embroidery project"
+msgstr "How to start your first Balochi embroidery project"
+
+#: template-parts/section-forum.php:136
+#: template-parts/section-forum.php:167
+msgid "Tutorials"
+msgstr "教程"
+
+#: template-parts/section-forum.php:136
+msgid "3 weeks ago"
+msgstr "3周前"
+
+#: template-parts/section-forum.php:169
+msgid "Workshops"
+msgstr "工作坊"
+
+#: template-parts/section-forum.php:233
+msgid "topics"
+msgstr "主题"
+
+#: template-parts/section-forum.php:307
+msgid "replies"
+msgstr "回复"
+
+#: template-parts/section-members.php:46
+msgid "%1$s topics · %2$s replies"
+msgstr "%1$s 个主题 · %2$s 个回复"
+
+#: template-parts/section-members.php:73
+msgid "Member"
+msgstr "会员"
+
+#: template-parts/section-members.php:83
+#: template-parts/section-team.php:65
+msgid "Master Artisan"
+msgstr "工匠大师"
+
+#: template-parts/section-members.php:84
+#: template-parts/section-team.php:66
+msgid "Pattern Designer"
+msgstr "图案设计师"
+
+#: template-parts/section-members.php:85
+#: template-parts/section-team.php:67
+msgid "Embroidery Expert"
+msgstr "刺绣专家"
+
+#: template-parts/section-members.php:86
+msgid "Textile Artist"
+msgstr "纺织艺术家"
+
+#: template-parts/section-members.php:87
+msgid "Workshop Leader"
+msgstr "车间主任"
+
+#: template-parts/section-members.php:88
+msgid "Community Moderator"
+msgstr "社区版主"
+
+#: template-parts/section-members.php:132
+msgid "Meet All Members →"
+msgstr "认识所有成员 →"
+
+#: template-parts/section-newsletter.php:18
+msgid "Subscribe to our newsletter and never miss an update. Get exclusive content, project news, and insights delivered to your inbox."
+msgstr "订阅我们的时事通讯，不错过任何更新。将独家内容、项目新闻和见解发送到您的收件箱。"
+
+#: template-parts/section-newsletter.php:19
+msgid "Enter your email..."
+msgstr "输入您的电子邮件..."
+
+#: template-parts/section-newsletter.php:20
+msgid "Subscribe"
+msgstr "订阅"
+
+#: template-parts/section-portfolio.php:33
+msgid "More Info"
+msgstr "更多信息"
+
+#: template-parts/section-portfolio.php:98
+msgid "No items yet. Go to Appearance → Customize → 🖼️ Portfolio Section and add your projects (Title, Image, Link)."
+msgstr "还没有商品。转到外观 → 自定义 → 🖼️ 作品集部分并添加您的项目（标题、图像、链接）。"
+
+#: template-parts/section-portfolio.php:125
+msgid "Our Portfolio"
+msgstr "我们的产品组合"
+
+#: template-parts/section-portfolio.php:126
+msgid "Featured Projects"
+msgstr "特色项目"
+
+#: template-parts/section-portfolio.php:127
+msgid "Showcasing our finest work blending tradition with innovation. Each project tells a unique story of creativity and craftsmanship."
+msgstr "展示我们融合传统与创新的最佳作品。每个项目都讲述了一个独特的创造力和工艺故事。"
+
+#: template-parts/section-portfolio.php:139
+msgid "All"
+msgstr "全部"
+
+#: template-parts/section-resources.php:69
+msgid "Project Documentation"
+msgstr "项目文档"
+
+#: template-parts/section-resources.php:70
+msgid "Comprehensive documentation to help you get started and make the most of our projects."
+msgstr "全面的文档可帮助您开始并充分利用我们的项目。"
+
+#: template-parts/section-shop.php:130
+msgid "Discover authentic Balochi crafts and modern designer goods."
+msgstr "探索正宗的俾路支工艺品和现代设计师商品。"
+
+#: template-parts/section-shop.php:170
+msgid "View Product"
+msgstr "查看产品"
+
+#: template-parts/section-shop.php:381
+msgid "Browse Full Store"
+msgstr "浏览完整商店"

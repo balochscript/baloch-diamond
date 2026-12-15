@@ -71,9 +71,26 @@ if ( ! $slider_query->have_posts() ) {
 
 $slide_index = 0;
 $total_slides = $slider_query->post_count;
+
+$slider_effect   = get_theme_mod( 'bd_slider_effect', 'fade' );
+$allowed_effects = array( 'fade', 'slide', 'slidev', 'zoom', 'book', 'cube', 'cards', 'cover', 'parallax', 'ken' );
+if ( ! in_array( $slider_effect, $allowed_effects, true ) ) {
+    $slider_effect = 'fade';
+}
+$slider_speed    = absint( get_theme_mod( 'bd_slider_transition_speed', 800 ) );
+$slider_speed    = min( 3000, max( 200, $slider_speed ) );
+$slider_autoplay = (bool) get_theme_mod( 'bd_slider_autoplay', true );
+$slider_delay    = absint( get_theme_mod( 'bd_slider_autoplay_delay', 5000 ) );
+$slider_delay    = min( 15000, max( 1500, $slider_delay ) );
 ?>
 
-<section class="hero-slider" id="heroSlider" data-total="<?php echo esc_attr( $total_slides ); ?>">
+<section class="hero-slider bd-fx-<?php echo esc_attr( $slider_effect ); ?>" id="heroSlider"
+    data-total="<?php echo esc_attr( $total_slides ); ?>"
+    data-effect="<?php echo esc_attr( $slider_effect ); ?>"
+    data-speed="<?php echo esc_attr( $slider_speed ); ?>"
+    data-delay="<?php echo esc_attr( $slider_delay ); ?>"
+    data-autoplay="<?php echo $slider_autoplay ? '1' : '0'; ?>"
+    style="--bd-slider-speed: <?php echo esc_attr( $slider_speed ); ?>ms;">
 
     <?php while ( $slider_query->have_posts() ) : $slider_query->the_post(); ?>
 

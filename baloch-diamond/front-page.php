@@ -176,7 +176,11 @@ if ( $bd_current_page > 1
 // ---- Small helper: render a list of section keys ----
 $bd_render_zone = function( $keys ) use ( $bd_section_callbacks ) {
     foreach ( $keys as $key ) {
+        if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'before_' . $key ); }
+        echo '<div class="bd-fp-section bd-fp-section--' . esc_attr( $key ) . '" data-bd-section="' . esc_attr( $key ) . '">';
         call_user_func( $bd_section_callbacks[ $key ] );
+        echo '</div>';
+        if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'after_' . $key ); }
     }
 };
 
@@ -204,7 +208,11 @@ $bd_render_zone = function( $keys ) use ( $bd_section_callbacks ) {
     // column and render it above the grid.
     $bd_slider_pos = array_search( 'slider', $bd_zones['main'], true );
     if ( false !== $bd_slider_pos ) {
+        if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'before_slider' ); }
+        echo '<div class="bd-fp-section bd-fp-section--slider" data-bd-section="slider">';
         call_user_func( $bd_section_callbacks['slider'] );
+        echo '</div>';
+        if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'after_slider' ); }
         unset( $bd_zones['main'][ $bd_slider_pos ] );
         $bd_zones['main'] = array_values( $bd_zones['main'] );
     }
@@ -252,7 +260,11 @@ $bd_render_zone = function( $keys ) use ( $bd_section_callbacks ) {
     <?php
     // Newsletter renders full-width below the multi-column grid.
     if ( $bd_newsletter_after ) {
+        if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'before_newsletter' ); }
+        echo '<div class="bd-fp-section bd-fp-section--newsletter" data-bd-section="newsletter">';
         call_user_func( $bd_section_callbacks['newsletter'] );
+        echo '</div>';
+        if ( function_exists( 'bd_render_divider' ) ) { bd_render_divider( 'after_newsletter' ); }
     }
     ?>
 

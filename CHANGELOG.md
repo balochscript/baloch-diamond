@@ -6,6 +6,62 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [1.7.2] - 2026-12-13
+
+### Changed
+- **Footer credit fixed (non-editable)** — the "Powered by WordPress & Baloch Diamond Theme." line is now hardcoded in the footer template (Customizer text control removed) and **Baloch Diamond Theme** links to `https://balochscript.com/balochdiamond` (opens in a new tab).
+- **Theme icon/banner updated** for v1.7.2 (`icon.png`).
+
+---
+
+## [1.7.1] - 2026-12-13
+
+### Added
+- **Hero slider transition effects** — 10 selectable slider effects (Customizer).
+- **Card animation system** — 11 card animation styles plus 10 touch/hover reaction styles for blog/portfolio/shop cards, with per-context controls, speed, and color settings.
+- **Product discount badge styles** — 11 visual discount badge styles for product-card contexts.
+- **Animated dividers** — 30 divider styles across 26 placement locations (header/footer/front-page sections), rendered with transparent/no-overlap styling.
+- **Geometric background patterns** — 35 pattern styles with global controls (style, theme/custom colors, opacity, size, animation type/speed, apply to sections/all/page) and per-section front-page overrides (12 sections) including per-section animation controls.
+- **Translations** — 31 locale translations added/refreshed (`ar, bn_BD, cs_CZ, de_DE, el, es_ES, es_MX, fa_IR, fr_FR, he_IL, hi_IN, hu_HU, id_ID, it_IT, ja, ko_KR, ms_MY, nl_NL, pl_PL, pt_BR, pt_PT, ro_RO, ru_RU, sv_SE, th, tr_TR, uk, ur, vi, zh_CN, zh_TW`) and POT refreshed.
+
+### Fixed
+- **Raw/default link styling** — footer block widgets now use a safe generic link style (archives/categories/calendar/tag-cloud/rss/latest posts/comments/loginout etc.) with `has-bg-image` footer overrides.
+- **Post/member card links** — normalized post-card image-wrapper anchors and member-card link colors to prevent browser-default link colors.
+- **Pagination markup/styling** — `bd_pagination()` now outputs standard `page-numbers` classes/ARIA; `wp_link_pages()` pagination is styled as buttons and excluded from the content-link underline rule.
+- **Comment links** — added `.comment-respond` link fallback styling and a styled `must_log_in` comment form message.
+- **Background pattern visibility** — per-section/global patterns now render over sections that have their own background (e.g. newsletter gradient) via `> *::before` with isolation/z-index.
+
+---
+
+## [1.6.3] - 2026-07-08
+
+### Changed
+- **Release packaging / README refresh** for the v1.6.2 Theme Check Compliance codebase (published as GitHub release `V1.6.3`).
+- README and release presentation updated.
+
+---
+
+## [1.6.2] - 2026-07-08
+
+### Added
+- **GPL copyright notice** in `style.css` header.
+- **Footer widget areas** (Footer Column 1–3) rendered via `dynamic_sidebar()` above the footer bottom bar, with responsive styling.
+- `add_theme_support( 'wp-block-styles' )`, editor stylesheet (`add_editor_style`), a custom block style (Diamond Gradient button, Embroidered quote), and a Diamond CTA Banner block pattern.
+- `.gallery-caption` and `.bypostauthor` CSS classes.
+
+### Changed
+- **Header search overlay** now uses `get_search_form()` (filterable by plugins) with an overlay context; `searchform.php` gained screen-reader labels.
+- **Comment form** now uses the standard `comment_form()` function so plugins can hook into it (also removes `site_url()` usage).
+
+### Fixed
+- **Screenshot** regenerated at the required 1200×900 (4:3) size.
+- **i18n** — translation calls in the Customizer social-links loop no longer contain PHP variables (literal strings per i18n guidelines).
+
+### Removed
+- Leftover `CHANGELOG-PAGINATION.md` from the theme folder.
+
+---
+
 ## [1.6.1] - 2026-07-08
 
 ### Added
